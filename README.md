@@ -1,2 +1,4 @@
-# ml26-project
-Predicting mathematics performance on PISA data 
+# Predicting mathematics performance on PISA data 
+
+Project in Machine Learning (MTAT.03.227)
+
