@@ -4,7 +4,90 @@ Part of the team project *Predicting mathematics performance on PISA data*.
 This folder holds the **regularized linear regression** model family (Ridge, Lasso, ElasticNet), with OLS and a
 mean-predictor baseline for comparison. Author of this part: Nikolai.
 
-## TL;DR
+**Contents:** [Overview in plain words](#overview-in-plain-words) ·
+[Technical summary](#technical-summary) · [How to run](#how-to-run) · [Pipeline](#pipeline) ·
+[Results](#results) · [Output files](#output-files) · [Notes / decisions log](#notes--decisions-log)
+
+---
+
+## Overview in plain words
+
+### What we built
+A model that **guesses a student's PISA math score from their questionnaire answers**: how confident they feel
+about math, how many lessons they have, whether they repeated a grade, how they use computers at school, how they
+feel at school, and so on.
+
+It is a **regularized linear regression**. Each answer gets a weight ("more math confidence → more points",
+"repeated a grade → fewer points"), and the weights are added up into a predicted score. *Regularized* means the
+model is penalised for making the weights too large, so it does not memorise noise. We tried three versions of that
+penalty:
+
+- **Ridge** – shrinks all weights a little;
+- **Lasso** – can switch useless features off completely;
+- **ElasticNet** – a mix of the two.
+
+### How we did it
+1. **Data:** 613,744 students from PISA 2022, 292 questionnaire features.
+2. **Split:** 70 % of students to learn from, 15 % to tune the settings, and 15 % kept hidden until the very
+   end for an honest final score (team rule, `random_state=7`).
+3. **Missing answers:** the plan was to drop students with missing answers, but **every single student had
+   something missing**. PISA gives each student only part of the questionnaire, and some countries skip whole
+   sections. So we filled the gaps with typical values and added a flag that says "this one was missing".
+4. **Tuning:** we tried ~270 penalty settings and kept the one that did best on the tuning group.
+5. **Retraining:** we re-trained on the learning + tuning groups together and scored the model on the hidden 15 %.
+
+### How good is it?
+
+| | Average miss (RMSE) |
+|---|---|
+| Guessing the average score for everyone | **102 points** |
+| **Our model** | **62 points** |
+| Team goal | under 50 points |
+
+- The model **cuts the error by about 40 %** compared with guessing, and explains **63 %** of the differences
+  between students.
+- A typical prediction is off by about **49 points** (MAE). For scale, most PISA scores fall between about 250 and 650.
+- **We did not reach the goal of 50.**
+
+### Why not better?
+1. **The score itself is fuzzy.** PISA does not give one exact score per student; it gives 10 "plausible" scores,
+   and they differ by about **26 points** for the same student. Even a perfect model would miss by around 26–29.
+2. **The model is the limit, not the amount of data.** It scores the same on data it learned from and on hidden data
+   (62 vs 62), so it is not overfitting. That is also why Ridge, Lasso and ElasticNet all came out identical: there
+   was nothing for the penalty to fix. A straight-line model simply cannot capture effects like "this matters only for
+   some students". Tree-based models (gradient boosting, EBM) can, so they are likely to do better.
+3. **The strongest predictors were left out on purpose.** The team chose only school-related features, so family
+   wealth / parents' education (`ESCS`) and the country (`CNT`) are not included. In PISA these are usually the biggest
+   factors.
+
+### What matters most for math scores
+
+| Effect | Feature |
+|---|---|
+| ⬆ strongest positive | **Math self-efficacy**: believing you can do math (about +14 points per step) |
+| ⬆ positive | more lesson time per week |
+| ⬆ positive | being in a higher grade than usual for your age |
+| ⬆ positive | creative, engaging classrooms and exposure to real math tasks |
+| ⬆ positive | ICT available at school |
+| ⬇ negative | having repeated a grade |
+
+**Three things to keep in mind:**
+- **Some features secretly mean "which country".** Country of birth, and the "missing answer" flags (which mostly
+  show which optional sections a country ran), stand in for country. Japan, Korea and Singapore come out positive,
+  some Latin American countries negative. They help accuracy but do not show what schools do. Removing them costs
+  about 3 points of accuracy and leaves a cleaner picture of school factors.
+- **These are links, not proof of cause.** For example, teacher support comes out slightly negative. That probably
+  does not mean support hurts; more likely, teachers help weaker classes more.
+- **Lasso can drop about 40 % of the features** and lose almost nothing, which shows that many questions overlap.
+
+### In one sentence
+> An honest linear baseline: about **40 % better than guessing**, but short of the 50-point goal, mostly because of
+> noise in the scores and the limits of a straight-line model. The non-linear models should do better, and adding
+> family background or country would help most.
+
+---
+
+## Technical summary
 
 | | value |
 |---|---|
