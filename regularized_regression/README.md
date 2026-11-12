@@ -1,0 +1,200 @@
+# Regularized regression – PISA 2022 math score
+
+Part of the team project *Predicting mathematics performance on PISA data*.
+This folder holds the **regularized linear regression** model family (Ridge, Lasso, ElasticNet), with OLS and a
+mean-predictor baseline for comparison. Author of this part: Nikolai.
+
+## TL;DR
+
+| | value |
+|---|---|
+| Target | `PV1MATH` (plausible value 1, as decided in the project plan) |
+| Data | 613,744 students, 292 raw features → 697 model features |
+| Split | 70 / 15 / 15 → 429,620 train · 92,062 validation · 92,062 test (`random_state=7, shuffle=True`) |
+| Selected model | **Lasso**, alpha = 0.0051 (lowest validation RMSE) |
+| **Test RMSE** (retrained on train+val) | **62.13** points (mean-predictor baseline: 102.16) |
+| **Test MAE** | **49.01** points (baseline: 83.48) |
+| Test R² | 0.630 |
+| Project goal RMSE < 50 | **not reached** with a linear model on this feature set (see *Why ~62*) |
+
+Ridge, Lasso, ElasticNet and plain OLS all land within **0.01 points** of each other. With 430k rows and
+~700 features the linear model does not overfit (train RMSE 62.08 vs test RMSE 62.13), so the penalty
+buys no accuracy. The value of regularization here is **interpretation**: Lasso drops features, and a sparse
+Lasso keeps 409 of 699 features for only +0.44 RMSE.
+
+## How to run
+
+```bash
+cd regularized_regression
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python src/train.py --tag main                          # main run (~9 min, ~10 GB RAM)
+.venv/bin/python src/train.py --drop COBN_S --tag no_cobn         # ablation: without country of birth
+.venv/bin/python src/train.py --no-missing-flags --tag no_flags   # ablation: without missing-value flags
+.venv/bin/python src/report.py main no_cobn no_flags              # re-label coefficient tables / plots only
+```
+
+**Data is not in git.** Put (or symlink) `new_output_file_2022.csv` and `PISA2022_jamata_codebook_puhastatud.xlsx`
+into `regularized_regression/data/`, or point to them with environment variables:
+
+```bash
+PISA_CSV=/path/to/new_output_file_2022.csv PISA_CODEBOOK=/path/to/codebook.xlsx .venv/bin/python src/train.py
+```
+
+The first run caches the CSV as `data/pisa2022.parquet`, so later reads take ~1 s instead of ~25 s. The codebook is
+optional and only used for the descriptions in the coefficient tables.
+
+## Pipeline
+
+1. **Load** the team CSV (383 columns: 90 plausible-value columns + 293 predictors).
+2. **Predictors:** every non-PV column, except
+   - `ST330D10WA` dropped: a country-specific text code, ~80 % sentinel values (9999999 / 9999997);
+   - `COBN_S == 999999` treated as missing.
+   - All `PV*` columns are excluded from the predictors (target + subscales would leak the answer).
+3. **Split** 70/15/15 in two steps, both with `train_test_split(..., random_state=7, shuffle=True)`:
+   70 % train vs 30 % rest, then the rest 50/50 into validation and test.
+4. **Preprocessing** (fitted on the training set only, inside an sklearn `Pipeline`):
+   - numeric + ordinal (Likert codes, WLE indices, counts): median imputation **+ a missing-indicator column**
+     for every feature that has missing values;
+   - nominal `ISCEDP`, `IMMIG`, `COBN_S`: one-hot encoded (categories with fewer than 500 students merged into "infrequent");
+   - `StandardScaler` on **all** output columns, so the penalty treats features equally and coefficients mean
+     *"math points per 1 SD of the feature"*.
+5. **Tuning on the validation set:**
+   - Ridge: 31 alphas, 1e-1 … 3e6;
+   - Lasso / ElasticNet: full regularization path, 40 alphas each, for `l1_ratio ∈ {1.0 (Lasso), 0.9, 0.7, 0.5, 0.3, 0.1}`;
+   - best = lowest validation RMSE; `Lasso_sparse` = fewest features within +0.5 RMSE of the best Lasso.
+6. **Test, two ways** for every model:
+   - *train-only*: fitted on train, scored on test;
+   - *retrained*: preprocessing and model re-fitted on train+validation with the chosen hyperparameters, scored on test.
+     Ridge alpha is scaled by n(train+val)/n(train) so the regularization strength stays the same.
+     These are the reported final numbers.
+7. **Robustness:** test predictions are also scored against all 10 plausible values.
+
+### Why no row dropping?
+The project plan said rows with missing entries would be removed. **That is impossible here: not a single student
+has all 293 features.** On average 49 % of the cells are missing, because PISA rotates questionnaire items and the
+FL, ICT and well-being modules are optional per country (73–83 % missing). Imputation plus missing indicators keeps all
+613,744 students.
+
+## Results
+
+### Validation (tuning) – main run
+
+| model | best hyperparameters | val RMSE | val MAE | val R² | train RMSE | non-zero coefs |
+|---|---|---|---|---|---|---|
+| mean baseline | – | 101.74 | – | 0 | – | – |
+| OLS | – | 62.00 | 48.82 | 0.629 | 62.11 | 697 |
+| Ridge | alpha = 562 | 62.00 | 48.82 | 0.629 | 62.11 | 697 |
+| **Lasso** | alpha = 0.0051 | **61.995** | **48.817** | 0.629 | 62.11 | 674 |
+| ElasticNet | alpha = 0.0045, l1_ratio = 0.9 | 61.996 | 48.818 | 0.629 | 62.11 | 675 |
+| Lasso_sparse | alpha = 0.28 | 62.43 | 49.15 | 0.624 | 62.56 | 412 |
+
+### Test – train-only vs retrained (main run)
+
+| model | test RMSE train-only | test RMSE **retrained** | test MAE retrained | test R² | non-zero | RMSE over PV1…PV10 (min–max) | retrain fit time |
+|---|---|---|---|---|---|---|---|
+| mean baseline | 102.16 | – | 83.48 | 0.000 | – | – | – |
+| OLS | 62.136 | 62.130 | 49.010 | 0.6301 | 699 | 62.09–62.27 | 82 s |
+| Ridge | 62.134 | 62.128 | 49.008 | 0.6302 | 699 | 62.09–62.27 | 38 s |
+| **Lasso** | 62.135 | **62.128** | **49.008** | 0.6302 | 677 | 62.09–62.27 | 39 s |
+| ElasticNet | 62.134 | 62.128 | 49.008 | 0.6302 | 681 | 62.09–62.27 | 43 s |
+| Lasso_sparse | 62.571 | 62.566 | 49.336 | 0.6249 | 409 | 62.53–62.69 | 39 s |
+
+Retraining on train+validation improves test RMSE by only ~0.006, as expected with this much data.
+The model trained on PV1 scores almost the same against every plausible value (62.09–62.27). That supports the
+plan's decision to use only PV1. Against the *average* of the 10 PVs the test RMSE is **56.5**, because the average
+contains less measurement noise.
+
+### Ablations (test, retrained, best regularized model)
+
+| run | what changed | model features | test RMSE | test MAE | R² |
+|---|---|---|---|---|---|
+| `main` | all team features | 697 | **62.13** | **49.01** | 0.630 |
+| `no_cobn` | without country of birth `COBN_S` | 587 | 64.73 | 51.12 | 0.599 |
+| `no_flags` | without missing-value indicators | 409 | 65.02 | 51.29 | 0.595 |
+
+- Country of birth is worth **~2.6 RMSE points**; the missing flags are worth **~2.9 points**.
+- Without the flags, school and instruction variables move up the ranking. Top coefficients in
+  `no_flags` (ElasticNet): MATHEFF +14.4, CREATSCH (creative school/class environment) +9.6, total class periods +9.1,
+  EXPOFA (exposure to formal & applied math tasks) +7.7, ICTAVSCH (ICT availability at school) +7.2, REPEAT −6.2, GRADE +6.0.
+  For the "which school factors matter" question, **the `no_flags` coefficients are the easier ones to read**, at a cost
+  of ~3 RMSE points.
+
+### Why ~62 and not < 50?
+- **The target is noisy.** One student's 10 plausible values have a within-student SD of **26 points**.
+  So even a perfect model trained on PV1 has an RMSE floor around 26–29. 50 is reachable in principle,
+  but not by a linear model on these features.
+- **No overfitting, so the limit is the model and the features.** Train and test RMSE are equal and regularization changes
+  nothing. Better accuracy needs non-linear models (the team's EBM / gradient-boosting tracks),
+  interactions, or stronger predictors. The team excluded socio-economic status (ESCS, parents' education) and the country
+  identifier (CNT) by design ("only features that relate to what happens inside school"); these are normally the
+  strongest PISA predictors.
+
+### Most influential features (Lasso, main run)
+Coefficients are in **math points per 1 SD of the feature**, holding the other features fixed. Full tables are in
+`outputs/<run>/coefficients_<model>.csv`; plots are in `outputs/<run>/figures/top_coefficients_*.png`.
+
+| feature | coef | meaning |
+|---|---|---|
+| MATHEFF | +13.7 | math self-efficacy (formal & applied math) |
+| TEACHSUP | −10.3 | math teacher support (negative once other factors are controlled; one possible reading: teachers give more support to weaker classes) |
+| ST059Q02JA | +10.1 | total class periods per week |
+| COBN_S = Japan / Taiwan / Hong Kong / Korea / Singapore | +5 … +8 | country of birth (country proxy) |
+| COBN_S = Argentina / Peru / Paraguay / Pakistan / Cambodia | −5 … −6 | country of birth (country proxy) |
+| ISCEDP = 344 | +6.2 | in an upper-secondary general programme |
+| IC173Q04JA | +6.3 | digital resources used in computer-science lessons |
+| EFFORT2 | +5.1 | effort the student would have invested |
+| REPEAT | −4.9 | has repeated a grade |
+| GRADE | +4.8 | grade relative to the country's modal grade |
+| BSMJ | +4.6 | expected occupational status |
+
+**Interpretation caveats, important for the team:**
+1. **Missing-value flags carry a lot of weight** (e.g. `PSYCHSYM [missing]`, `ICTSCH [missing]`, `LIFESAT [missing]`).
+   They mostly encode *which optional questionnaire module the student's country ran*, so they act as country
+   proxies, not student behaviour. When `COBN_S` is removed they become even larger (`PSYCHSYM [missing]` +16). The `no_flags` ablation gives a cleaner view.
+2. **Correlated features share credit.** WLE indices built from the same items split the effect between them, so
+   individual signs (e.g. TEACHSUP) are less stable than overall accuracy. The sparse Lasso and Ridge tables are
+   useful cross-checks.
+3. These are associations, not causal effects.
+
+## Output files
+
+```
+outputs/
+  run_history.csv                    every run × model, appended per run (training & retraining stats)
+  models/<run>_<model>.joblib        fitted sklearn Pipelines (preprocessing + model), retrained on train+val  [git-ignored]
+  <run>/
+    train_log.txt                    timestamped log of the run
+    metrics.json                     everything: split sizes/stats, baselines, best hyperparameters, test results
+    tuning_validation.csv            every (model, l1_ratio, alpha) tried: train/val RMSE, val MAE/R², #non-zero
+    test_results.csv                 train-only vs retrained test metrics, PV1..PV10 robustness, fit times
+    coefficients_<model>.csv         standardized coefficients + codebook description, sorted by |coef|
+    test_predictions.csv             test-set truth + predictions of every model  [git-ignored, 9 MB each]
+    figures/
+      validation_curves.png          RMSE vs alpha (Ridge; Lasso/ElasticNet per l1_ratio)
+      lasso_sparsity.png             validation RMSE vs number of features kept
+      pred_vs_actual_residuals.png   selected model on the test set
+      top_coefficients_<model>.png   25 largest coefficients
+      model_comparison.png           test RMSE / MAE per model vs the 50-point target
+```
+
+Loading a saved model:
+```python
+import joblib, pandas as pd
+model = joblib.load("outputs/models/main_Lasso.joblib")
+pred = model.predict(X_new)   # X_new: DataFrame with the same predictor columns as the team CSV (minus PV*, ST330D10WA)
+```
+
+## Notes / decisions log
+- 2026-11-12: first full version. Target PV1MATH; median imputation + missing flags (row dropping was impossible);
+  nominal one-hot for ISCEDP / IMMIG / COBN_S; Likert items kept ordinal-numeric; all columns standardized.
+- 2026-11-12: `ST330D10WA` dropped (country-specific text code, mostly sentinels); `COBN_S` code 999999 set to missing.
+- 2026-11-12: ablations `no_cobn` and `no_flags` added to separate the country / module-participation effects.
+- One student has `PV1MATH = 0` (PV2 = 46, PV3 = 63). Kept as is; it has no visible effect.
+- Survey weights (`W_FSTUWT`) and the country / school IDs are not in the team CSV, so the model is unweighted.
+
+## Possible next steps
+- Add country (`CNT`) as a fixed effect, or fit per-country models, to separate *within-country* effects from country
+  differences. Needs the `CNT` column, which is not in the current CSV.
+- Group-level importance (drop a whole block such as ICT, well-being or teacher practices and measure the RMSE
+  increase), which is easier to read than ~700 coefficients.
+- Use these coefficients as the linear benchmark for the EBM / gradient-boosting comparison.
