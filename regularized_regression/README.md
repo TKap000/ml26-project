@@ -110,6 +110,8 @@ Lasso keeps 409 of 699 features for only +0.44 RMSE.
 ```bash
 cd regularized_regression
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python src/train.py --tag shared_full                          # shared team prep, all features (~5 min)
+.venv/bin/python src/train.py --feature-set school --tag shared_school   # shared team prep, school-only features
 .venv/bin/python src/train.py --tag main                          # main run (~9 min, ~10 GB RAM)
 .venv/bin/python src/train.py --drop COBN_S --tag no_cobn         # ablation: without country of birth
 .venv/bin/python src/train.py --no-missing-flags --tag no_flags   # ablation: without missing-value flags
@@ -123,7 +125,9 @@ into `regularized_regression/data/`, or point to them with environment variables
 PISA_CSV=/path/to/new_output_file_2022.csv PISA_CODEBOOK=/path/to/codebook.xlsx .venv/bin/python src/train.py
 ```
 
-The first run caches the CSV as `data/pisa2022.parquet`, so later reads take ~1 s instead of ~25 s. The codebook is
+`train.py` loads, cleans, splits and scores the data through the shared team module `../common/team_prep.py`. Its
+parquet cache is written next to the CSV. The first run caches the CSV as a parquet file, so later reads take ~1 s
+instead of ~25 s. The codebook is
 optional and only used for the descriptions in the coefficient tables.
 
 ## Pipeline
@@ -159,6 +163,66 @@ FL, ICT and well-being modules are optional per country (73–83 % missing). Imp
 613,744 students.
 
 ## Results
+
+### Update 2026-11-26: retrained with the shared team data prep
+
+The model now loads its data through the team module [`common/team_prep.py`](../common/README.md), so it uses
+the same cleaning, split and scoring as the other team models. It also follows the agreed testing rule: train on the
+training set → tune on validation → score the test set once, with **no retraining on train+val**. Two feature sets
+were run:
+
+- `full`: all 292 features
+- `school`: the draft list without features a school cannot change (`COBN_S`, `IMMIG`, `AGE`, `MATHEFF`,
+  `MATHEF21`)
+
+**Test set, best regularized model (Lasso):**
+
+| Run | Data prep | Features (raw → model) | Val RMSE | **Test RMSE** | **Test MAE** | Test R² | RMSE avg. over 10 PVs |
+|---|---|---|---|---|---|---|---|
+| `main` (before, retrained on train+val) | own `data_prep.py` | 292 → 697 | 61.995 | 62.128 | 49.008 | 0.630 | 62.19 |
+| **`shared_full`** (train only) | shared `team_prep.py` | 292 → 697 | 61.995 | **62.135** | **49.008** | 0.630 | 62.20 |
+| **`shared_school`** (train only) | shared `team_prep.py` | 287 → 578 | 65.875 | **65.978** | **52.104** | 0.583 | 66.02 |
+| baseline: predict the train median | – | – | – | 102.52 | 83.30 | – | 102.45 |
+
+All five models in both runs:
+
+| Model | `shared_full` RMSE / MAE | `shared_school` RMSE / MAE | Non-zero coef. (full / school) |
+|---|---|---|---|
+| OLS | 62.136 / 49.010 | 65.980 / 52.107 | 699 / 578 |
+| Ridge | 62.134 / 49.008 | 65.980 / 52.106 | 699 / 578 |
+| Lasso (selected) | 62.135 / 49.008 | 65.978 / 52.104 | 677 / 562 |
+| ElasticNet | 62.134 / 49.008 | 65.977 / 52.104 | 681 / 567 |
+| Lasso_sparse | 62.571 / 49.336 | 66.419 / 52.423 | 409 / 352 |
+
+**What this shows:**
+1. **`full` reproduces the old result exactly** (62.13 / 49.01). The shared module uses the same cleaning that this
+   model already had (median + missing flags, one-hot codes, sentinels removed). This confirms that the shared prep
+   is correct. The accuracy gain from it goes to the *other* models, not this one.
+2. **Retraining on train+val is not needed.** Train-only and retrained differ by **0.007 RMSE**, so the agreed
+   train-only rule costs nothing.
+3. **The `school` feature set costs ~3.8 RMSE points** (62.1 → 66.0, R² 0.63 → 0.58). Removing 5 columns that a
+   school cannot change, mainly math self-efficacy and country of birth, loses about 4 points of accuracy.
+4. **In `school`, missing-value flags move to the top.** With country of birth gone, the flags take over its role
+   as the "which country" signal: `PSYCHSYM`, `STRESAGR`, `LIFESAT`, `ICTSCH` missing. Some country information is
+   therefore still in the `school` model.
+
+**Most influential real features (Lasso, flags and category dummies excluded, points per 1 SD):**
+
+| `shared_full` | `shared_school` |
+|---|---|
+| Math self-efficacy `MATHEFF` +13.8 | Math teacher support `TEACHSUP` −12.6 |
+| Math teacher support `TEACHSUP` −10.4 | Class periods per week `ST059Q02JA` +12.5 |
+| Class periods per week `ST059Q02JA` +10.0 | Digital resources in ICT lessons `IC173Q04JA` +6.8 |
+| Digital resources in ICT lessons `IC173Q04JA` +6.4 | Grade repetition `REPEAT` −5.5 |
+| Test effort `EFFORT2` +5.2 | Teacher gives extra help when needed `ST270Q02JA` −5.4 |
+| Grade repetition `REPEAT` −5.0 | Test effort `EFFORT2` +4.9 |
+| Grade `GRADE` +4.8 | Familiarity with math concepts `FAMCON` +4.8 |
+
+Outputs: `outputs/shared_full/` and `outputs/shared_school/` (same files as the other runs, see
+[Output files](#output-files)). The saved models `outputs/models/shared_*.joblib` are the **train-only** pipelines.
+
+**For the slide table** (shared prep, team testing rule): **Regularized regression: RMSE 62.1, MAE 49.0**. In
+the school-only version: **RMSE 66.0, MAE 52.1**.
 
 ### Validation (tuning) – main run
 
@@ -272,6 +336,9 @@ pred = model.predict(X_new)   # X_new: DataFrame with the same predictor columns
   nominal one-hot for ISCEDP / IMMIG / COBN_S; Likert items kept ordinal-numeric; all columns standardized.
 - 2026-11-12: `ST330D10WA` dropped (country-specific text code, mostly sentinels); `COBN_S` code 999999 set to missing.
 - 2026-11-12: ablations `no_cobn` and `no_flags` added to separate the country / module-participation effects.
+- 2026-11-26: switched to the shared team data prep (`common/team_prep.py`, merged from branch `dataprep`). Final
+  numbers now come from the train-only model (team testing rule). Retraining on train+val is kept as an extra check
+  in `test_results.csv`. New runs: `shared_full` and `shared_school`.
 - One student has `PV1MATH = 0` (PV2 = 46, PV3 = 63). Kept as is; it has no visible effect.
 - Survey weights (`W_FSTUWT`) and the country / school IDs are not in the team CSV, so the model is unweighted.
 

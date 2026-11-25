@@ -1,6 +1,11 @@
 """Train, tune and retrain regularized linear regression models on PISA 2022 math scores.
 
+Data cleaning, split, encoding and scoring come from the team module common/team_prep.py,
+so the numbers are comparable with the other models (see common/README.md).
+
 Usage (from the regularized_regression/ folder):
+    .venv/bin/python src/train.py --tag shared_full                          # shared prep, all features
+    .venv/bin/python src/train.py --feature-set school --tag shared_school   # without non-school features
     .venv/bin/python src/train.py                    # main run, all team features
     .venv/bin/python src/train.py --drop COBN_S --tag no_cobn   # ablation without country of birth
     .venv/bin/python src/train.py --no-missing-flags --tag no_flags   # ablation without missing-value flags
@@ -10,9 +15,10 @@ Stages
   2. baselines: mean predictor, OLS (no penalty)
   3. tune Ridge / Lasso / ElasticNet hyper-parameters on the VALIDATION set
      (preprocessing is fitted on TRAIN only)
-  4. evaluate every tuned model on TEST           -> "train-only" stats
+  4. evaluate every tuned model on TEST           -> "train-only" stats (final numbers,
+     the agreed team protocol: train -> tune on validation -> test once)
   5. RETRAIN each tuned model on TRAIN+VALIDATION (preprocessing re-fitted) and
-     evaluate on TEST                              -> "retrained" stats (final numbers)
+     evaluate on TEST                              -> "retrained" stats (extra check only)
   6. robustness: score test predictions against all 10 plausible values
   7. save metrics, tuning tables, coefficients, plots, fitted pipelines
 """
@@ -35,7 +41,11 @@ from sklearn.pipeline import Pipeline
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-import data_prep as dp  # noqa: E402
+import data_prep as dp  # noqa: E402  (codebook / feature descriptions)
+
+import sys  # noqa: E402
+sys.path.insert(0, str(dp.ROOT.parent / "common"))
+import team_prep as tp  # noqa: E402  (shared team data prep)
 from report import plot_top_coefficients  # noqa: E402
 
 # palette (dataviz reference instance, light mode)
@@ -70,6 +80,8 @@ def main():
     ap.add_argument("--target", default=dp.TARGET)
     ap.add_argument("--drop", nargs="*", default=[], help="extra feature columns to drop")
     ap.add_argument("--tag", default="main", help="name of this run (output sub-folder)")
+    ap.add_argument("--feature-set", default="full", choices=list(tp.FEATURE_SETS),
+                    help="team feature set from common/team_prep.py")
     ap.add_argument("--no-missing-flags", action="store_true", help="do not add missing-value indicator columns")
     args = ap.parse_args()
 
@@ -79,13 +91,12 @@ def main():
     fh = open(out / "train_log.txt", "w")
     t_start = time.time()
     res: dict = {"run": args.tag, "timestamp": datetime.now().isoformat(timespec="seconds"),
-                 "target": args.target, "dropped_extra": args.drop, "missing_flags": not args.no_missing_flags}
+                 "target": args.target, "dropped_extra": args.drop, "feature_set": args.feature_set, "missing_flags": not args.no_missing_flags}
 
     # ---------------------------------------------------------------- 1. data + split
-    df = dp.load_raw()
-    X, y, pv = dp.build_xy(df, args.target, args.drop)
-    del df
-    (X_tr, y_tr, pv_tr), (X_va, y_va, pv_va), (X_te, y_te, pv_te) = dp.split(X, y, pv)
+    X, y, pv = tp.load_data(dp.RAW_CSV, feature_set=args.feature_set, target=args.target)
+    X = X.drop(columns=args.drop, errors="ignore")
+    (X_tr, y_tr, pv_tr), (X_va, y_va, pv_va), (X_te, y_te, pv_te) = tp.split(X, y, pv)
     res["data"] = {
         "n_rows": len(X), "n_raw_features": X.shape[1],
         "split": {k: {"n": len(v), "target_mean": float(v.mean()), "target_std": float(v.std())}
@@ -96,7 +107,7 @@ def main():
 
     # ---------------------------------------------------------------- 2. preprocessing (train only)
     t0 = time.time()
-    prep = dp.make_preprocessor(X_tr, not args.no_missing_flags)
+    prep = tp.make_encoder(X_tr, "linear", missing_flags=not args.no_missing_flags)
     A_tr = prep.fit_transform(X_tr)
     A_va, A_te = prep.transform(X_va), prep.transform(X_te)
     feat = prep.named_steps["ct"].get_feature_names_out()
@@ -190,15 +201,18 @@ def main():
         t_fit1 = time.time() - t0
         # retrained on train+validation, full pipeline (preprocessing refit)
         t0 = time.time()
-        m2 = Pipeline([("prep", dp.make_preprocessor(X_trva, not args.no_missing_flags)),
+        m2 = Pipeline([("prep", tp.make_encoder(X_trva, "linear", missing_flags=not args.no_missing_flags)),
                        ("model", LinearRegression() if name == "OLS" else make_model(name, hp, n_ratio))])
         m2.fit(X_trva, y_trva)
         p2 = m2.predict(X_te)
         t_fit2 = time.time() - t0
         coef = m2.named_steps["model"].coef_
+        shared = tp.evaluate(p1, pv_te)  # team scoring of the FINAL (train-only) model
         row = {"model": name, "alpha": hp.get("alpha"), "l1_ratio": hp.get("l1_ratio"),
                "val_rmse": hp.get("val_rmse", res["baseline_ols"]["validation"]["rmse"]),
                **{f"test_trainonly_{k}": v for k, v in metrics(y_te, p1).items()},
+               "test_trainonly_rmse_pv_mean": shared["rmse_pv_mean"],
+               "test_trainonly_mae_pv_mean": shared["mae_pv_mean"],
                **{f"test_retrained_{k}": v for k, v in metrics(y_te, p2).items()},
                "train_retrained_rmse": metrics(y_trva, m2.predict(X_trva))["rmse"],
                "n_nonzero_retrained": int((np.abs(coef) > 1e-10).sum()), "n_features": int(coef.size),
@@ -210,10 +224,11 @@ def main():
         row["test_retrained_rmse_PV1_10_max"] = float(np.max(pv_rmse))
         row["test_retrained_rmse_vs_PVavg"] = float(root_mean_squared_error(pv_te.mean(axis=1), p2))
         test_rows.append(row)
-        preds[name] = p2
-        final[name] = m2
-        joblib.dump(m2, dp.ROOT / "outputs" / "models" / f"{args.tag}_{name}.joblib", compress=3)
-        log(f"{name:12s} test RMSE train-only={row['test_trainonly_rmse']:.3f} retrained={row['test_retrained_rmse']:.3f} "
+        preds[name] = p1
+        final[name] = Pipeline([("prep", prep), ("model", m1)])  # train-only = final model
+        joblib.dump(final[name], dp.ROOT / "outputs" / "models" / f"{args.tag}_{name}.joblib", compress=3)
+        log(f"{name:12s} test RMSE train-only={row['test_trainonly_rmse']:.3f} "
+            f"MAE={row['test_trainonly_mae']:.3f} (PV-mean {shared['rmse_pv_mean']:.3f}) | retrained={row['test_retrained_rmse']:.3f} "
             f"MAE={row['test_retrained_mae']:.3f} R2={row['test_retrained_r2']:.4f} nonzero={row['n_nonzero_retrained']}", fh)
 
     test_df = pd.DataFrame(test_rows)
@@ -271,7 +286,7 @@ def main():
     hb = ax[0].hexbin(y_te, p, gridsize=70, cmap="Blues", mincnt=1, bins="log")
     lim = [min(y_te.min(), p.min()), max(y_te.max(), p.max())]
     ax[0].plot(lim, lim, color=INK2, linewidth=1)
-    ax[0].set(xlabel="actual PV1MATH", ylabel="predicted", title=f"{best_name} (retrained): test set")
+    ax[0].set(xlabel="actual PV1MATH", ylabel="predicted", title=f"{best_name} (train-only): test set")
     fig.colorbar(hb, ax=ax[0], label="students (log)")
     ax[1].hist(resid, bins=80, color=BLUE, edgecolor=SURF, linewidth=0.5)
     ax[1].set(xlabel="residual (actual - predicted)", ylabel="students",
@@ -285,13 +300,13 @@ def main():
     # model comparison
     fig, ax = plt.subplots(figsize=(7, 4))
     names = ["mean"] + list(test_df.model)
-    rm = [res["baseline_mean"]["test"]["rmse"]] + list(test_df.test_retrained_rmse)
-    ma = [res["baseline_mean"]["test"]["mae"]] + list(test_df.test_retrained_mae)
+    rm = [res["baseline_mean"]["test"]["rmse"]] + list(test_df.test_trainonly_rmse)
+    ma = [res["baseline_mean"]["test"]["mae"]] + list(test_df.test_trainonly_mae)
     xx = np.arange(len(names))
     ax.bar(xx - 0.2, rm, 0.38, color=BLUE, label="RMSE")
     ax.bar(xx + 0.2, ma, 0.38, color=ORANGE, label="MAE")
     ax.axhline(50, color=INK2, linewidth=1, linestyle="--"); ax.text(len(names) - 0.5, 51, "target RMSE 50", ha="right", color=INK2)
-    ax.set_xticks(xx, names, rotation=20); ax.set(ylabel="points (test set)", title="Test error by model (retrained)")
+    ax.set_xticks(xx, names, rotation=20); ax.set(ylabel="points (test set)", title="Test error by model (train-only)")
     ax.legend(frameon=False); ax.grid(axis="x", visible=False)
     fig.tight_layout(); fig.savefig(fig_dir / "model_comparison.png"); plt.close(fig)
 
@@ -301,7 +316,7 @@ def main():
     # append to the cross-run history
     hist = dp.ROOT / "outputs" / "run_history.csv"
     h = test_df.assign(run=args.tag, timestamp=res["timestamp"], dropped=" ".join(args.drop), missing_flags=not args.no_missing_flags,
-                       n_model_features=res["data"]["n_model_features"])
+                       feature_set=args.feature_set, n_model_features=res["data"]["n_model_features"])
     if hist.exists():  # concat (not raw append) so new columns never misalign old rows
         h = pd.concat([pd.read_csv(hist), h], ignore_index=True)
     h.to_csv(hist, index=False)

@@ -1,0 +1,698 @@
+feature,coef_points_per_SD,description
+MATHEFF,14.51782259374873,Mathematics self-efficacy: formal and applied mathematics - response options reversed in 2022 (WLE)
+ST059Q02JA,10.552779386124838,"Total number of [class periods] per week for all subjects, including mathematics"
+missingindicator_ST059Q02JA,-7.609384252549167,"[MISSING flag] Total number of [class periods] per week for all subjects, including mathematics"
+COBN_S_39200.0,6.705989609172221,Student's county of birth = 39200.0 (Japan)
+IC173Q04JA,6.569497295143624,"How often use [digital resources] in lessons in: [Computer science], [information technology], [informatics] or similar lessons."
+ISCEDP_344.0,5.779194241086984,Levels of education programmes (ISCED 2011) = 344.0
+missingindicator_EFFORT2,-5.777849875426007,[MISSING flag] How much effort would you have invested? (after cognitive assessment)
+missingindicator_EMPATAGR,-5.727746331962879,[MISSING flag] Empathy (agreement) (WLE)
+COBN_S_15801.0,5.713848273906262,"Student's county of birth = 15801.0 (Taiwan, Province of China)"
+COBN_S_18800.0,-5.473726230724648,Student's county of birth = 18800.0 (Costa Rica)
+REPEAT,-5.448834633004407,Grade repetition
+EFFORT2,5.118889803573443,How much effort would you have invested? (after cognitive assessment)
+GRADE,5.1049203171420965,Grade compared to modal grade in country
+COBN_S_3200.0,-5.065323817759675,Student's county of birth = 3200.0 (Argentina)
+COBN_S_34401.0,4.932441173261582,Student's county of birth = 34401.0 (Hong Kong)
+missingindicator_ST297Q03JA,4.907958557427388,[MISSING flag] [Additional math instruction] received: Internet or computer tutoring with a programme or application
+BSMJ,4.45267095275153,Expected occupation status (free response)- 4 digits
+COBN_S_70200.0,4.264749742414941,Student's county of birth = 70200.0 (Singapore)
+STUDYHMW,-4.157450273595091,Studying for school or homework before or after school
+ST297Q01JA,-4.1429617628363005,[Additional math instruction] received: One-on-one tutoring with a person
+missingindicator_STRESAGR,-4.0997050052351325,[MISSING flag] Stress resistance (agreement) (WLE)
+COBN_S_41000.0,4.070817277007796,"Student's county of birth = 41000.0 (Korea, Republic of)"
+ISCEDP_354.0,-4.047936149349212,Levels of education programmes (ISCED 2011) = 354.0
+missingindicator_REPEAT,4.040038129736097,[MISSING flag] Grade repetition
+missingindicator_BELONG,-3.9403461047997728,[MISSING flag] Sense of belonging (WLE)
+IC174Q02JA,3.896227137213059,"How often used [digital resources] to: Write or edit text for a school assignment (e.g. using [Google® Docs™], [Microsoft® Word])"
+EXPECEDU,3.853022202705908,Highest expected educational level
+missingindicator_ST297Q01JA,3.8152469329837055,[MISSING flag] [Additional math instruction] received: One-on-one tutoring with a person
+COBN_S_11600.0,-3.7935035604031535,Student's county of birth = 11600.0 (Cambodia)
+ST322Q01JA,3.7267446473326893,How often: I turn off notifications from social networks and apps on my [digital devices] during class.
+COBN_S_58610.0,-3.704745946407016,Student's county of birth = 58610.0 (Pakistan)
+COBN_S_60400.0,-3.657373567077285,Student's county of birth = 60400.0 (Peru)
+missingindicator_ICTSUBJ,-3.651423159170505,[MISSING flag] Subject-related ICT Use During Lessons (WLE)
+COBN_S_70400.0,3.619561706709716,Student's county of birth = 70400.0 (Viet Nam)
+CURIOAGR,3.6057894875778325,Curiosity (agreement) (WLE)
+COBN_S_60000.0,-3.6033902845783556,Student's county of birth = 60000.0 (Paraguay)
+COBN_S_44601.0,3.56565065217725,Student's county of birth = 44601.0 (Macao)
+COBN_S_12400.0,3.4918131015144227,Student's county of birth = 12400.0 (Canada)
+COBN_S_7600.0,-3.479422223062835,Student's county of birth = 7600.0 (Brazil)
+missingindicator_MATHEF21,-3.427545191394862,[MISSING flag] Mathematics self-efficacy: mathematical reasoning and 21st century skills (WLE)
+COOPAGR,-3.376350258347247,Cooperation (agreement) (WLE)
+ST289Q06JA,3.3595706649525963,How familiar are you with the following mathematical terms: Pythagorean theorem
+COBN_S_21810.0,-3.2485102589355646,Student's county of birth = 21810.0 (Ecuador)
+IC174Q03JA,3.2147707003793498,"How often used [digital resources] to: Find information online about real-world problems or phenomena (e.g. climate change, oil spills, measuring the height of a building)"
+COBN_S_59100.0,-3.1813461050790584,Student's county of birth = 59100.0 (Panama)
+ST293Q04JA,-3.1520221208395474,"This school year, how often: I gave up when I did not understand the mathematics material that was being taught."
+TEACHSUP,-3.09324295175267,Mathematics Teacher Support (WLE)
+ST349Q01JA,-3.0793473291138422,"During COVID closures, which of the following digital devices did you use most often for your school work?"
+CREATSCH,-3.0583005756292625,Creative school and class environment (WLE)
+COBN_S_21400.0,-3.0004839558767284,Student's county of birth = 21400.0 (Dominican Republic)
+missingindicator_PERSEVAGR,-2.9903418114144733,[MISSING flag] Perseverance (agreement) (WLE)
+ST289Q11WA,-2.9805486165140516,How familiar are you with the following mathematical terms: [Declarative fraction]
+COBN_S_39800.0,2.9800967694450162,Student's county of birth = 39800.0 (Kazakhstan)
+COBN_S_86000.0,-2.938817605292407,Student's county of birth = 86000.0 (Uzbekistan)
+COBN_S_15600.0,2.9014928348895395,Student's county of birth = 15600.0 (China)
+PQMCAR,2.899293343826779,Mathematics Career (WLE)
+missingindicator_SCHSUST,-2.898726055232119,[MISSING flag] School actions/activities to sustain learning  (WLE)
+CREATEFF,-2.83167859120859,Creative self-efficacy (WLE)
+COBN_S_23300.0,2.831117667651042,Student's county of birth = 23300.0 (Estonia)
+ST272Q01JA,2.805497173411593,"On 1-10 scale, rate quality of mathematics instruction this school year? Quality of mathematics instruction?"
+ST275Q05WA,-2.7646457666793127,How often at school: Solving an equation like 6x[sup]2[/sup]+5 = 29
+MISSSC,-2.753653755283511,Missing school for more than 3 months
+COBN_S_75200.0,2.7421812155908634,Student's county of birth = 75200.0 (Sweden)
+COBN_S_75600.0,2.7347274539596316,Student's county of birth = 75600.0 (Switzerland)
+GROSAGR,2.7164280312422298,Growth Mindset (WLE)
+CREATAS,-2.6851638486746885,Creative Activities at school (WLE)
+SKIPPING,-2.654582086827809,Skipping classes or days of school
+COBN_S_15200.0,-2.6519619591850105,Student's county of birth = 15200.0 (Chile)
+COBN_S_30000.0,-2.6432524577463803,Student's county of birth = 30000.0 (Greece)
+COBN_S_5600.0,2.597039280671383,Student's county of birth = 5600.0 (Belgium)
+ST351Q03JA,2.5964382267450485,"During COVID closures, how often use: Real-time lessons by a teacher from my school on a video communication program (e.g. ZoomTM, SkypeTM, Google® Meet™, Microsoft® Teams)"
+ST289Q02JA,2.489243404069684,How familiar are you with the following mathematical terms: Area of a circle
+FEELSAFE,2.4265218608111168,Feeling safe (WLE)
+FCFMLRTY,2.3881233032600027,Familiarity with concepts of finance
+IC176Q06JA,-2.383283165911176,How often used [digital resources] to: Communicate with my teacher
+missingindicator_ST272Q01JA,2.363149327567645,"[MISSING flag] On 1-10 scale, rate quality of mathematics instruction this school year? Quality of mathematics instruction?"
+ST350Q01JA,-2.355514409262726,"During COVID closures, how much learned compared to typical week of in person school?"
+missingindicator_EXPECEDU,-2.3544960265729515,[MISSING flag] Highest expected educational level
+COBN_S_68200.0,-2.3530026201770244,Student's county of birth = 68200.0 (Saudi Arabia)
+COBN_S_970200.0,2.3523211089522147,Student's county of birth = 970200.0 (unknown code)
+ST275Q07WA,-2.3112732726754355,How often at school: Solving an equation like 2(x+3) = (x+3)(x-3)
+MATHPREF,2.30739744044291,Preference of Math over other core subjects
+COBN_S_978400.0,2.2922679679107274,Student's county of birth = 978400.0 (unknown code)
+COBN_S_40000.0,-2.2921900993926445,Student's county of birth = 40000.0 (Jordan)
+COBN_S_20300.0,2.267971985562507,Student's county of birth = 20300.0 (Czechia)
+ST292Q03JA,2.2533264741224937,Agree/disagree: I get very nervous doing mathematics problems.
+FL150Q01TA,2.2363602770257014,"Have you learned to manage money in a course: At school, in a subject or course specifically about managing your money"
+ST351Q08JA,-2.222018103292277,"During COVID closures, how often use: Lessons broadcast over television or radio"
+ICTAVSCH,2.2176256351424475,Availability and Usage of ICT at School
+COBN_S_52800.0,2.216184078299496,Student's county of birth = 52800.0 (Netherlands)
+MATHEASE,2.195995443008857,Perception of Mathematics as easier than other subjects
+COBN_S_61600.0,2.1933636482932592,Student's county of birth = 61600.0 (Poland)
+COBN_S_17000.0,-2.1645898091457805,Student's county of birth = 17000.0 (Colombia)
+ST348Q08JA,-2.155699043208058,"During COVID closures, how often: Checked in with you to ask how you were feeling"
+ST275Q06WA,2.147970841611497,"How often at school: Finding the actual distance between two places on a map with a 1?10,000 scale"
+ST283Q02JA,-2.1423004651632334,How often: The teacher showed us how mathematics can be useful in our everyday lives.
+ST292Q04JA,2.122968227193743,Agree/disagree: I feel helpless when doing a mathematics problem.
+ST059Q01TA,-2.089701765860264,Number of [class periods] per week in mathematics
+ST289Q03WA,-2.073157083694201,How familiar are you with the following mathematical terms: [Subjunctive scaling]
+COBN_S_64200.0,-2.052850833549941,Student's county of birth = 64200.0 (Romania)
+MATHEF21,2.046619533097568,Mathematics self-efficacy: mathematical reasoning and 21st century skills (WLE)
+IC174Q05JA,-2.0349729792152855,How often: used [digital resources] to: Analyse data that you have collected yourself (e.g. using [Microsoft® Excel™])
+COBN_S_32000.0,-2.0332048305270725,Student's county of birth = 32000.0 (Guatemala)
+COBN_S_26800.0,-2.031288307199372,Student's county of birth = 26800.0 (Georgia)
+ST289Q05WA,2.0261701518792834,How familiar are you with the following mathematical terms: Linear equation
+COGACMCO,-1.9863315045673404,Cognitive activation in mathematics: Encourage mathematical thinking Version B (WLE)
+ST292Q01JA,1.9430292463194279,Agree/disagree: I often worry that it will be difficult for me in mathematics classes.
+ST289Q10WA,1.9139359415553525,How familiar are you with the following mathematical terms: Probability
+FAMCON,1.8864695207806932,Subjective familiarity with mathematics concepts (WLE)
+ST348Q05JA,1.8418815336068368,"During COVID closures, how often: Offered live virtual classes on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+COBN_S_3100.0,1.8381573728491123,Student's county of birth = 3100.0 (Azerbaijan)
+IC176Q04JA,1.8237203250270586,How often used [digital resources] to: Receive or download assignments or instructions (via [digital resources]) from my teacher
+IC175Q03JA,-1.790033899591007,How often used [digital resources] to: Read or listen to feedback automatically selected for me by an educational software or app
+IMMIG_-1.0,-1.785444462988432,Index on immigrant background (OECD definition) = -1.0
+missingindicator_MATHPERS,-1.767030902045532,[MISSING flag] Effort and Persistence in Mathematics  (WLE)
+ST276Q08JA,1.7472381874198206,How often at school: Coding/programming computers
+COBN_S_39190.0,-1.72523149379219,Student's county of birth = 39190.0 (unknown code)
+COBN_S_57800.0,1.690610154134182,Student's county of birth = 57800.0 (Norway)
+EMOCOAGR,1.6740769753634819,Emotional control (agreement) (WLE)
+COBN_S_800.0,-1.6283141110316905,Student's county of birth = 800.0 (Albania)
+missingindicator_ST351Q08JA,-1.6202725349235405,"[MISSING flag] During COVID closures, how often use: Lessons broadcast over television or radio"
+COBN_S_38100.0,-1.6099701843471446,Student's county of birth = 38100.0 (unknown code)
+ST285Q02JA,1.6065449404099592,How often: The teacher asked us to explain how we solved a mathematics problem.
+FL164Q08HA,-1.6057673497366072,"In school lessons in last 12 months, have you heard of or learnt about: Diversification"
+ST324Q14JA,-1.596962574295728,Agree/disagree: I feel well-prepared for my future path after [the final year of compulsory education].
+COBN_S_37600.0,1.5756100948050078,Student's county of birth = 37600.0 (Israel)
+ST275Q09WA,-1.5634768986830905,How often at school: Solving an equation like 3x+5=17
+missingindicator_ST322Q01JA,-1.5530629494059955,[MISSING flag] How often: I turn off notifications from social networks and apps on my [digital devices] during class.
+ST351Q02JA,1.5373314804000837,"During COVID closures, how often use: Digital textbooks, workbooks, or worksheets"
+WB031Q01NA,-1.524213650821965,"This school year, on average, on how many days do you attend physical education classes each week?"
+IC175Q02JA,-1.4725373869700695,How often used [digital resources] to: Read or listen to feedback sent by other students on my work
+missingindicator_FL150Q02TA,-1.4720629941456358,[MISSING flag] Have you learned to manage money in a course: At school as part of another subject or course
+DURECEC,1.4528619259384716,Duration in early childhood education and care
+missingindicator_SKIPPING,-1.4507076895326805,[MISSING flag] Skipping classes or days of school
+ST285Q04JA,1.441833340347214,How often: The teacher asked us to explain our reasoning when solving a mathematics problem.
+ST289Q04JA,1.4339505154181662,How familiar are you with the following mathematical terms: Congruent figures
+COBN_S_36000.0,-1.4318994384637738,Student's county of birth = 36000.0 (Indonesia)
+ST292Q06JA,1.4195443510923678,Agree/disagree: I feel anxious about failing in mathematics.
+missingindicator_ST275Q05WA,-1.4193963024442229,[MISSING flag] How often at school: Solving an equation like 6x[sup]2[/sup]+5 = 29
+FL164Q01HA,1.4167948123381853,"In school lessons in last 12 months, have you heard of or learnt about: Interest payment"
+missingindicator_EXPO21ST,-1.4068192047420978,[MISSING flag] Exposure to Mathematical Reasoning and 21st century mathematics tasks (WLE)
+ST289Q01WA,1.4000434433228992,How familiar are you with the following mathematical terms: Divisor
+ST355Q01JA,1.3920441392951812,"Confident can do in future: Using a learning management system or school learning platform (e.g. Blackboard®, Edmodo®, Moodle®, Google® Classroom™)"
+ST270Q02JA,-1.385675164515895,How often: The teacher gives extra help when students need it.
+ST348Q01JA,1.3671767908493395,"During COVID closures, how often: Sent you learning materials to study on your own"
+ST226Q01JA,-1.3441945064340686,How long have you been enrolled at this school?
+ST354Q05JA,-1.339597240619804,"During COVID closures, agree/disagree: I was motivated to learn."
+ICTFEED,-1.3238714760914474,Support or feedback via ICT  (WLE)
+ST273Q03JA,1.3057361849982922,How often: The teacher has to wait a long time for students to quiet down.
+ST276Q06JA,-1.3043004068999815,"How often at school: Representing a situation mathematically using variables, symbols, or diagrams"
+ASSERAGR,1.2955755689715736,Assertiveness (agreement) (WLE)
+IC170Q05JA,1.266229860381655,"How often use at school: School portal (to consult timetable, absences, etc.)"
+COBN_S_25000.0,1.2626092843100964,Student's county of birth = 25000.0 (France)
+ST289Q14JA,1.226771507159807,How familiar are you with the following mathematical terms: 3-dimensional geometry
+COBN_S_70500.0,1.2249050978057787,Student's county of birth = 70500.0 (Slovenia)
+COBN_S_78400.0,-1.2169079302413315,Student's county of birth = 78400.0 (United Arab Emirates)
+ST297Q07JA,-1.205707473148768,[Additional math instruction] received: Large group study or practice (8 or more students)
+COBN_S_50400.0,-1.1991876761913227,Student's county of birth = 50400.0 (Morocco)
+IC176Q02JA,1.185376272411285,How often used [digital resources] to: Browse the Internet for schoolwork (e.g. for preparing an essay or presentation)
+ST348Q07JA,-1.176048834726059,"During COVID closures, how often: Gave you helpful tips about how to study on your own"
+COBN_S_24600.0,1.1701134602262098,Student's county of birth = 24600.0 (Finland)
+ST275Q08WA,1.1651543010136438,How often at school: Calculating the power consumption of an electronic appliance per week
+COBN_S_55400.0,1.1389054796320488,Student's county of birth = 55400.0 (New Zealand)
+missingindicator_COGACMCO,-1.125683768880052,[MISSING flag] Cognitive activation in mathematics: Encourage mathematical thinking Version B (WLE)
+missingindicator_ST275Q07WA,-1.1222101801968354,[MISSING flag] How often at school: Solving an equation like 2(x+3) = (x+3)(x-3)
+WB162Q08HA,-1.1203124261617958,How easy is it for you to talk to the following people about things that really bother you: Your teachers
+missingindicator_PSYCHSYM,1.1147967382074981,[MISSING flag] Psychosomatic Symptoms (WLE)
+ST292Q02JA,1.1057269145570836,Agree/disagree: I get very tense when I have to do mathematics homework.
+ICTENQ,-1.1041707610100424,Use of ICT in enquiry-based learning activities (WLE)
+IC176Q07JA,1.0997781729115572,How often used [digital resources] to: Communicate with other students about schoolwork
+IC170Q06JA,-1.096153577069589,"How often use at school: Educational software, games or apps, other learning tools (e.g. [CK-12™] or [Mathalicious®] online support)"
+ST297Q03JA,-1.0923975965604515,[Additional math instruction] received: Internet or computer tutoring with a programme or application
+ST275Q03WA,-1.0618910989092119,How often at school: Calculating how many square metres of tiles you need to cover a floor
+ST283Q08JA,-1.0609773801501843,How often: The teacher encouraged us to think about how a problem from everyday life could be solved using mathematics.
+IC174Q06JA,-1.0539769715821676,How often used [digital resources] to: Report or share your results from your own experiments or investigations
+ST330Q01WA,1.0413722316459035,"To learn about future study/work, have you: I did an internship."
+missingindicator_ST351Q02JA,-1.0307000089397194,"[MISSING flag] During COVID closures, how often use: Digital textbooks, workbooks, or worksheets"
+missingindicator_IC174Q10JA,-1.027705340121109,"[MISSING flag] How often used [digital resources] to: Play digital learning games (e.g. [Atlantis Remixed], [Duolingo®])"
+ST348Q03JA,1.0236523374458337,"During COVID closures, how often: Uploaded material on a learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+COBN_S_48400.0,-0.9979403736407666,Student's county of birth = 48400.0 (Mexico)
+ST285Q07JA,-0.9899141663822781,How often: The teacher encouraged us to think about how to solve mathematics problems in different ways than demonstrated in class.
+ST297Q06JA,-0.9852839481532051,[Additional math instruction] received: Small group study or practice (2 to 7 students)
+ST356Q01JA,0.9843012431431044,"Overall, how prepared feel for learning on own if school building closed again for extended period the future?"
+ISCEDP_254.0,-0.9760157972694395,Levels of education programmes (ISCED 2011) = 254.0
+COBN_S_85800.0,-0.9604865011480265,Student's county of birth = 85800.0 (Uruguay)
+missingindicator_IC174Q05JA,-0.9512212179428018,[MISSING flag] How often: used [digital resources] to: Analyse data that you have collected yourself (e.g. using [Microsoft® Excel™])
+COBN_S_63400.0,-0.9481311226969451,Student's county of birth = 63400.0 (Qatar)
+SCHRISK,-0.934259170729526,School safety risks (WLE)
+IC172Q02JA,0.933204057007621,Agree/disagree: There are enough digital devices with access to the Internet at my school.
+missingindicator_GRADE,0.9211756504469826,[MISSING flag] Grade compared to modal grade in country
+missingindicator_RELATST,-0.9202562010672635,[MISSING flag] Quality of student-teacher relationships (WLE)
+ST276Q03JA,0.9114927069908706,How often at school: Using the concept of statistical variation to make a decision
+STRESAGR,0.8938984433511539,Stress resistance (agreement) (WLE)
+ST322Q04JA,-0.8700499074188995,How often:  I have my [digital device] open in class so I can take notes or search for information.
+missingindicator_ANXMAT,-0.8699190350254128,[MISSING flag] Mathematics Anxiety (WLE)
+ST297Q09JA,0.8639933150124315,[Additional math instruction] received: I do not participate in [additional mathematics instruction]
+IC173Q02JA,-0.8593706887532394,How often use [digital resources] in lessons in: [Mathematics]
+IC184Q03JA,-0.8527957007561251,"How often: I use [digital resources] for simulations and modelling (e.g. [GeoGebra], [NetLogo]), virtual laboratories (e.g. [Labster])."
+IC175Q01JA,0.8509974766458308,How often used [digital resources] to: Read or listen to feedback sent by my teachers regarding my work and academic results
+COBN_S_27600.0,0.8383424317011984,Student's county of birth = 27600.0 (Germany)
+ST293Q09JA,-0.8307113057655997,"This school year, how often: I started my work on mathematics assignments right away."
+missingindicator_ST289Q11WA,-0.8238503177147267,[MISSING flag] How familiar are you with the following mathematical terms: [Declarative fraction]
+COBN_S_34800.0,-0.8198885001101448,Student's county of birth = 34800.0 (Hungary)
+COBN_S_972400.0,-0.818014225422914,Student's county of birth = 972400.0 (unknown code)
+IC174Q10JA,-0.7910172127308766,"How often used [digital resources] to: Play digital learning games (e.g. [Atlantis Remixed], [Duolingo®])"
+missingindicator_ST337Q08JA,-0.786717562533719,"[MISSING flag] In your school, how often participate in: Computer programming classes/activities"
+missingindicator_FAMCON,-0.7725160016805931,[MISSING flag] Subjective familiarity with mathematics concepts (WLE)
+COBN_S_35200.0,-0.7680324322659774,Student's county of birth = 35200.0 (Iceland)
+WB166Q02HA,0.7623536976978829,How did you feel the last time you attended a mathematics class at school: Challenged
+missingindicator_IC174Q06JA,-0.7621700102888457,[MISSING flag] How often used [digital resources] to: Report or share your results from your own experiments or investigations
+COBN_S_912400.0,0.7620867923593777,Student's county of birth = 912400.0 (unknown code)
+missingindicator_ST351Q05JA,-0.7515948623168524,"[MISSING flag] During COVID closures, how often use: Learning material my teachers sent via SMS or WhatsApp™"
+ST348Q02JA,0.744501141371475,"During COVID closures, how often: Sent you assignments"
+missingindicator_SISCO,-0.735424229062325,[MISSING flag] Clear idea about future job
+ST275Q01WA,0.7341163104407844,How often at school: Working out from a [train timetable] how long it would take to get from one place to another
+missingindicator_ST351Q04JA,-0.7328981326804281,"[MISSING flag] During COVID closures, how often use: Real time lessons by a private tutor on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+COBN_S_963400.0,0.7321776080574643,Student's county of birth = 963400.0 (unknown code)
+ST324Q12JA,-0.7259824947223036,Agree/disagree: School has helped give me confidence to make decisions.
+ST351Q04JA,-0.7257957405020017,"During COVID closures, how often use: Real time lessons by a private tutor on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+ST352Q03JA,-0.70859111710626,"During COVID closures, how often problems with: Problems with access to school supplies (e.g. paper, pencil)"
+ST261Q06JA,0.7082878619641336,"Why miss school for 3+ months: I had to help with work at home, the family business, or on the family land."
+COBN_S_72405.0,-0.7056376267613823,Student's county of birth = 72405.0 (Spain)
+ST296Q01JA,-0.6998992329539043,How much time spent on homework in: Mathematics homework
+ST296Q04JA,0.6966520738879828,"How much time spent on homework in: Total time for all homework in all subjects, including subjects not listed above"
+ST261Q05JA,0.6891918774605342,Why miss school for 3+ months: I had to take care of a family member.
+COBN_S_42800.0,0.6823303040525508,Student's county of birth = 42800.0 (Latvia)
+missingindicator_WB166Q02HA,-0.6799217019859342,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Challenged
+missingindicator_EXPOFA,-0.6785044128831373,[MISSING flag] Exposure to Formal and Applied Mathematics Tasks (WLE)
+ST273Q07JA,0.6545304819310958,"How often: Students get distracted by other students who are using [digital resources] (e.g. smartphones, websites, apps)."
+ST351Q05JA,-0.6502073396395647,"During COVID closures, how often use: Learning material my teachers sent via SMS or WhatsApp™"
+ST289Q09WA,0.6416437213683861,How familiar are you with the following mathematical terms: Exponential function
+ST293Q01JA,0.6388273431105961,"This school year, how often: I actively participated in group discussions during mathematics class."
+COBN_S_4000.0,0.6342510083547805,Student's county of birth = 4000.0 (Austria)
+COBN_S_62000.0,0.6322806856901521,Student's county of birth = 62000.0 (Portugal)
+WB166Q03HA,-0.6293385955923317,How did you feel the last time you attended a mathematics class at school: Nervous or tense
+COBN_S_infrequent_sklearn,-0.6270813612227619,Student's county of birth = infrequent_sklearn (infrequent/other)
+SOCCON,-0.6245296554171587,Social Connections: Ease of Communication About Worries and Concerns (WLE)
+FL164Q11HA,-0.6211668007176276,"In school lessons in last 12 months, have you heard of or learnt about: Pension plan"
+ST354Q08JA,-0.6177804520785132,"During COVID closures, agree/disagree: My teachers were well prepared to provide instruction remotely."
+IC180Q04JA,-0.6077425292176156,Agree/disagree: I discuss the accuracy of online information with my teachers or in class.
+ST270Q01JA,0.6068849666616973,How often: The teacher shows an interest in every student's learning.
+IC172Q08JA,-0.5980808009655788,Agree/disagree: Teachers at my school have the necessary skills to use digital devices during instruction.
+FL164Q04HA,0.5977910265031381,"In school lessons in last 12 months, have you heard of or learnt about: Depreciation"
+COBN_S_47000.0,-0.5923943674884393,Student's county of birth = 47000.0 (Malta)
+EXPWB,-0.5908115407764123,Experienced Well-being (Previous Day) (WLE)
+missingindicator_ST292Q04JA,-0.5870254717436545,[MISSING flag] Agree/disagree: I feel helpless when doing a mathematics problem.
+ST276Q01JA,-0.5687750659227935,"How often at school: Extracting mathematical information from diagrams, graphs, or simulations"
+ST324Q10JA,0.5614699236489582,Agree/disagree: School has done little to prepare me for adult life when I leave school.
+LIFESAT,-0.552927180562959,Students' Life Satisfaction across Domains (WLE)
+missingindicator_ST293Q04JA,-0.5507304878425634,"[MISSING flag] This school year, how often: I gave up when I did not understand the mathematics material that was being taught."
+missingindicator_ST351Q06JA,-0.5448817663204438,"[MISSING flag] During COVID closures, how often use: Recorded lessons or other digital material provided by teachers from my school"
+COBN_S_75700.0,-0.5423304816739517,Student's county of birth = 75700.0 (unknown code)
+missingindicator_MATHEFF,-0.5399918506795371,[MISSING flag] Mathematics self-efficacy: formal and applied mathematics - response options reversed in 2022 (WLE)
+ST285Q01JA,-0.5307460021725741,How often: The teacher asked us to solve mathematics problems without computing anything.
+missingindicator_ST351Q07JA,-0.5267529101940248,"[MISSING flag] During COVID closures, how often use: Recorded lessons or other digital material from other sources (e.g. Khan Academy®, Coursera®)"
+ST348Q06JA,0.5246741662996456,"During COVID closures, how often: Asked you to submit completed school assignments"
+ST351Q01JA,0.5236432910601613,"During COVID closures, how often use: Paper textbooks, workbooks, or worksheets"
+ST285Q08JA,0.520201353464285,How often: The teacher told us to keep trying even when we face difficulties with a mathematics task.
+ST351Q07JA,-0.5167123633493025,"During COVID closures, how often use: Recorded lessons or other digital material from other sources (e.g. Khan Academy®, Coursera®)"
+FL164Q03HA,0.5050302022934168,"In school lessons in last 12 months, have you heard of or learnt about: Exchange rate"
+COBN_S_70300.0,0.502406969955097,Student's county of birth = 70300.0 (Slovakia)
+ICTSCH,-0.4940664448979247,ICT availability at school  (WLE)
+COBN_S_72408.0,0.4828758207635147,Student's county of birth = 72408.0 (Spain)
+ST352Q01JA,-0.48127003427597376,"During COVID closures, how often problems with: Problems with access to a digital device when I needed it"
+IC184Q02JA,-0.4757264952056285,How often: I use [digital resources] to solve equations.
+missingindicator_ST292Q03JA,-0.4753730740657933,[MISSING flag] Agree/disagree: I get very nervous doing mathematics problems.
+COBN_S_80700.0,-0.4748285282444957,Student's county of birth = 80700.0 (North Macedonia)
+ST283Q05JA,0.47146818230238885,How often: The teacher showed us how some problems that look difficult can be solved more easily by understanding how the number system is organized.
+ST275Q04WA,0.467384224984981,How often at school: Understanding scientific tables presented in an article
+ST289Q07JA,0.4613812558913109,How familiar are you with the following mathematical terms: Linear inequalities
+COBN_S_78411.0,0.4579033964582778,Student's county of birth = 78411.0 (United Arab Emirates)
+MATHPERS,-0.4522664417858169,Effort and Persistence in Mathematics  (WLE)
+WB166Q04HA,-0.4463193634611424,How did you feel the last time you attended a mathematics class at school: Motivated or inspired
+missingindicator_ST296Q04JA,-0.44132791713481734,"[MISSING flag] How much time spent on homework in: Total time for all homework in all subjects, including subjects not listed above"
+WB165Q01HA,-0.44085307790314743,When was the last time you attended a mathematics class at school?
+missingindicator_ST322Q04JA,-0.43927058541577507,[MISSING flag] How often:  I have my [digital device] open in class so I can take notes or search for information.
+IC184Q04JA,-0.4343264673978818,"How often: I use [digital resources] for coding or algorithm activities (e.g. using [Scratch], etc.)"
+ST261Q07JA,0.4275935913141192,Why miss school for 3+ months: I had to get work to bring money home.
+ST293Q03JA,0.42306177921491317,"This school year, how often: I put effort into my assignments for mathematics class."
+missingindicator_IC176Q03JA,-0.42168458995853936,[MISSING flag] How often used [digital resources] to: Browse the Internet to follow up lessons (e.g. for finding explanations)
+IC170Q01JA,0.41983448613444696,How often use at school: Desktop or laptop computer
+COBN_S_41001.0,0.4179605753318329,"Student's county of birth = 41001.0 (Korea, Republic of)"
+missingindicator_ST261Q08JA,0.41754779197969794,[MISSING flag] Why miss school for 3+ months: I was sick.
+ST283Q07JA,-0.40787996661314063,How often: The teacher asked us how different topics are connected to a bigger mathematical idea.
+missingindicator_IC174Q08JA,-0.40703729299428354,[MISSING flag] How often used [digital resources] to: Track the progress of your own work projects
+ST293Q02JA,0.3977219015910088,"This school year, how often: I paid attention when my mathematics teacher was speaking."
+ST330Q03WA,0.39669742195894514,"To learn about future study/work, have you: I visited a [job fair]."
+IC170Q07JA,0.3894826730009712,"How often use at school: A learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+COBN_S_72414.0,-0.38687972607868537,Student's county of birth = 72414.0 (Spain)
+WB171Q04HA,-0.3834226063285337,Now think of the last time you had a break between classes at school: How did you feel: Full of energy
+missingindicator_IC176Q06JA,-0.38111071448343664,[MISSING flag] How often used [digital resources] to: Communicate with my teacher
+ST352Q02JA,0.38074381278310737,"During COVID closures, how often problems with: Problems with Internet access"
+ST276Q10JA,0.3805765811858641,How often at school: Calculating the properties of an irregularly shaped object
+IC176Q05JA,0.3787303346508653,How often used [digital resources] to: Upload my work (e.g. documents or presentations) to a school portal or another platform to share materials with my teacher and/or students
+missingindicator_IC176Q04JA,-0.37787453640232976,[MISSING flag] How often used [digital resources] to: Receive or download assignments or instructions (via [digital resources]) from my teacher
+ST330Q04WA,0.3762843807510118,"To learn about future study/work, have you: I spoke to a [career advisor] at my school."
+missingindicator_ST324Q14JA,0.37336350029572885,[MISSING flag] Agree/disagree: I feel well-prepared for my future path after [the final year of compulsory education].
+ST293Q07JA,-0.3681766795983888,"This school year, how often: I lost interest during mathematics lessons."
+ST293Q08JA,0.3587409868810196,"This school year, how often:  I tried to connect new material to what I have learned in previous mathematics lessons."
+IC174Q04JA,-0.3586243667569403,"How often used [digital resources] to: Collect and record data (e.g. using data loggers, [Microsoft® Access™], [Google® Forms], spreadsheets)"
+missingindicator_ST354Q05JA,-0.3512206772628269,"[MISSING flag] During COVID closures, agree/disagree: I was motivated to learn."
+COBN_S_72409.0,-0.3410666937556064,Student's county of birth = 72409.0 (Spain)
+ST283Q03JA,0.3385194191532231,How often: The teacher encouraged us to 'think mathematically'.
+missingindicator_ST348Q07JA,-0.33681113581767325,"[MISSING flag] During COVID closures, how often: Gave you helpful tips about how to study on your own"
+IC172Q03JA,-0.31820819719571014,Agree/disagree: The school's Internet speed is sufficient.
+missingindicator_ST352Q03JA,-0.303908280157208,"[MISSING flag] During COVID closures, how often problems with: Problems with access to school supplies (e.g. paper, pencil)"
+ST330Q11WA,0.30205633351454747,"To learn about future study/work, have you: I researched information on student financing (e.g. student loans or grants)."
+IC172Q01JA,0.29975989005445347,Agree/disagree: There are enough [digital resources] for every student at my school.
+missingindicator_ST226Q01JA,0.2942600771641294,[MISSING flag] How long have you been enrolled at this school?
+ST354Q04JA,0.29266148404407166,"During COVID closures, agree/disagree: I felt anxious about school work."
+missingindicator_ST275Q09WA,-0.2906863476628469,[MISSING flag] How often at school: Solving an equation like 3x+5=17
+missingindicator_DISCLIM,-0.2878131154491664,[MISSING flag] Disciplinary climate in mathematics (WLE)
+IC172Q09JA,0.2870449465928464,Agree/disagree: Teachers at my school are willing to use [digital resources] for teaching.
+missingindicator_IC170Q05JA,-0.2793730230635567,"[MISSING flag] How often use at school: School portal (to consult timetable, absences, etc.)"
+ST285Q09JA,0.2651413456557599,How often: The teacher taught us to memorize rules and apply them to solve mathematics problems.
+COBN_S_72404.0,-0.2650064284293768,Student's county of birth = 72404.0 (Spain)
+ST276Q02JA,-0.26212313421036676,How often at school: Interpreting mathematical solutions in the context of a real-life challenge
+ST348Q04JA,-0.2591416565982711,"During COVID closures, how often: Checked in with you to ensure that you were completing your assignments"
+missingindicator_ST348Q03JA,-0.25863069869450034,"[MISSING flag] During COVID closures, how often: Uploaded material on a learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+missingindicator_MISSSC,0.2550536642143788,[MISSING flag] Missing school for more than 3 months
+missingindicator_ST275Q08WA,-0.2526544382860459,[MISSING flag] How often at school: Calculating the power consumption of an electronic appliance per week
+COBN_S_82620.0,-0.2520229425178184,Student's county of birth = 82620.0 (United Kingdom)
+COBN_S_79200.0,-0.24776627659917982,Student's county of birth = 79200.0 (Türkiye)
+ST293Q05JA,-0.24243804667581897,"This school year, how often: I made time to learn the material for mathematics class."
+ST270Q04JA,0.2408918557931068,How often: The teacher continues teaching until the students understand.
+IMMIG_3.0,0.24047627314408887,Index on immigrant background (OECD definition) = 3.0
+missingindicator_ST337Q02JA,-0.23681055877001814,"[MISSING flag] In your school, how often participate in: Creative writing classes/activities"
+BELONG,-0.23003351459995366,Sense of belonging (WLE)
+missingindicator_ST276Q08JA,-0.22876119314330295,[MISSING flag] How often at school: Coding/programming computers
+ST354Q07JA,0.22192564455626299,"During COVID closures, agree/disagree: I improved my skills in using digital devices for learning purposes."
+missingindicator_ST292Q05JA,-0.22143917051249606,[MISSING flag] Agree/disagree: I worry that I will get poor [marks] in mathematics.
+PSYCHSYM,-0.21768580633596007,Psychosomatic Symptoms (WLE)
+EMPATAGR,-0.21613781327755693,Empathy (agreement) (WLE)
+missingindicator_IC176Q08JA,-0.21520347435710277,[MISSING flag] How often used [digital resources] to: Search for information on school-related activities or assignments
+missingindicator_IC176Q02JA,-0.2082893800984917,[MISSING flag] How often used [digital resources] to: Browse the Internet for schoolwork (e.g. for preparing an essay or presentation)
+FL164Q16HA,-0.20400891028277496,"In school lessons in last 12 months, have you heard of or learnt about: Income tax"
+ST330Q06WA,-0.20279989476997373,"To learn about future study/work, have you: I completed a questionnaire to find out about my interests and abilities."
+IC172Q04JA,0.1972788063320117,Agree/disagree: [Digital resources] function properly at my school.
+missingindicator_COGACRCO,-0.1941847153766839,[MISSING flag] Cognitive activation in mathematics: Foster reasoning Version B (WLE)
+COBN_S_10000.0,-0.19189307087087068,Student's county of birth = 10000.0 (Bulgaria)
+missingindicator_ST348Q06JA,-0.19118123040811955,"[MISSING flag] During COVID closures, how often: Asked you to submit completed school assignments"
+ST273Q06JA,-0.18968289797042168,"How often: Students get distracted by using [digital resources] (e.g. smartphones, websites, apps)."
+ST283Q06JA,-0.1762720944393579,How often: The teacher gave problems from everyday life involving numbers and asked us to make a decision about the situation.
+ISCEDP_341.0,0.17549887971032715,Levels of education programmes (ISCED 2011) = 341.0
+ST337Q07JA,0.17371692896495933,"In your school, how often participate in: Science [club]"
+missingindicator_IC174Q07JA,-0.17294254911949491,"[MISSING flag] How often used [digital resources] to: Plan and manage work or projects (e.g. dividing tasks, managing deadlines)"
+missingindicator_ST292Q02JA,-0.16718082306256596,[MISSING flag] Agree/disagree: I get very tense when I have to do mathematics homework.
+ST285Q05JA,0.15858021228292526,How often: The teacher asked us to defend our answer to a mathematics problem.
+FL174Q01JA,-0.15789172857733552,Encountered these during: During your mathematics class
+missingindicator_ST289Q05WA,-0.15485163097198468,[MISSING flag] How familiar are you with the following mathematical terms: Linear equation
+missingindicator_ST289Q07JA,-0.14955836046938611,[MISSING flag] How familiar are you with the following mathematical terms: Linear inequalities
+missingindicator_ST351Q01JA,-0.14579139631553062,"[MISSING flag] During COVID closures, how often use: Paper textbooks, workbooks, or worksheets"
+missingindicator_ST355Q01JA,-0.14395674458186875,"[MISSING flag] Confident can do in future: Using a learning management system or school learning platform (e.g. Blackboard®, Edmodo®, Moodle®, Google® Classroom™)"
+ST276Q05JA,0.14058825689416019,How often at school: Identifying constraints and assumptions behind mathematical modelling
+missingindicator_ST285Q08JA,-0.1399523095721807,[MISSING flag] How often: The teacher told us to keep trying even when we face difficulties with a mathematics task.
+missingindicator_ST289Q08WA,-0.12578278891730726,[MISSING flag] How familiar are you with the following mathematical terms: Complex number
+IC176Q03JA,-0.124327743647818,How often used [digital resources] to: Browse the Internet to follow up lessons (e.g. for finding explanations)
+missingindicator_ASSERAGR,-0.11797203369034745,[MISSING flag] Assertiveness (agreement) (WLE)
+missingindicator_ST275Q06WA,0.11673623429798602,"[MISSING flag] How often at school: Finding the actual distance between two places on a map with a 1?10,000 scale"
+ST335Q01JA,-0.11584232878210568,Agree/disagree: My teachers give me enough time to come up with creative solutions on assignments.
+COBN_S_72401.0,-0.11568889622311616,Student's county of birth = 72401.0 (Spain)
+ST337Q06JA,-0.1143457131383798,"In your school, how often participate in: Publications (e.g. newspaper, [yearbooks], literary magazine)"
+missingindicator_ST285Q05JA,-0.11430740811051038,[MISSING flag] How often: The teacher asked us to defend our answer to a mathematics problem.
+ST276Q09JA,0.1137013977918882,"How often at school: Working with computer mathematics systems (e.g. spreadsheets, programming software, graphing calculators)"
+missingindicator_DURECEC,-0.10798286515773028,[MISSING flag] Duration in early childhood education and care
+ST335Q07JA,0.10538185885869657,"Agree/disagree: At school, I am given a chance to express my ideas."
+ST337Q08JA,0.10330465837052653,"In your school, how often participate in: Computer programming classes/activities"
+missingindicator_IC170Q06JA,-0.10055223227209643,"[MISSING flag] How often use at school: Educational software, games or apps, other learning tools (e.g. [CK-12™] or [Mathalicious®] online support)"
+IMMIG_2.0,-0.09863013070549481,Index on immigrant background (OECD definition) = 2.0
+IC174Q01JA,-0.09726417339761784,"How often used [digital resources] to: Create a multi-media presentation with pictures, sound or video"
+ST337Q05JA,-0.09537602543492635,"In your school, how often participate in: Dramatics, theatre class/activities"
+COBN_S_72402.0,0.09238642045577393,Student's county of birth = 72402.0 (Spain)
+missingindicator_ST352Q07JA,-0.09224513986642219,"[MISSING flag] During COVID closures, how often problems with: Problems with understanding my school assignments"
+missingindicator_ST289Q03WA,-0.0917698990751153,[MISSING flag] How familiar are you with the following mathematical terms: [Subjunctive scaling]
+missingindicator_ST348Q01JA,-0.0897662965167371,"[MISSING flag] During COVID closures, how often: Sent you learning materials to study on your own"
+ST293Q06JA,-0.0877574049063185,"This school year, how often: I asked questions when I did not understand the mathematics material that was being taught."
+ST337Q02JA,0.08405938057380219,"In your school, how often participate in: Creative writing classes/activities"
+missingindicator_ST289Q10WA,-0.08384635088669341,[MISSING flag] How familiar are you with the following mathematical terms: Probability
+ST354Q06JA,0.07725697871202047,"During COVID closures, agree/disagree: I fell behind in my school work."
+missingindicator_ST351Q03JA,-0.07156219369590365,"[MISSING flag] During COVID closures, how often use: Real-time lessons by a teacher from my school on a video communication program (e.g. ZoomTM, SkypeTM, Google® Meet™, Microsoft® Teams)"
+COBN_S_72412.0,0.07063002196961554,Student's county of birth = 72412.0 (Spain)
+ST352Q04JA,0.07009391183127323,"During COVID closures, how often problems with: Problems with finding a quiet place to study"
+missingindicator_IC170Q07JA,-0.06738153750819123,"[MISSING flag] How often use at school: A learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+missingindicator_ST352Q04JA,-0.0664284229692154,"[MISSING flag] During COVID closures, how often problems with: Problems with finding a quiet place to study"
+missingindicator_ST348Q05JA,-0.06307097716949267,"[MISSING flag] During COVID closures, how often: Offered live virtual classes on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+BULLIED,0.06242248413435981,Being bullied (WLE)
+ST297Q05JA,0.05820297815697826,[Additional math instruction] received: Video-recorded instruction by a person
+WB171Q03HA,-0.053515485334498285,Now think of the last time you had a break between classes at school: How did you feel: Nervous or tense
+SISCO,-0.05342145507359522,Clear idea about future job
+ST261Q02JA,0.05302054520665389,"Why miss school for 3+ months: I was suspended for something (e.g. violence, aggression, use of drugs, drug dealing)."
+COBN_S_9600.0,-0.04891352979821693,Student's county of birth = 9600.0 (Brunei Darussalam)
+COBN_S_82600.0,0.048503878879384496,Student's county of birth = 82600.0 (United Kingdom)
+COBN_S_45800.0,0.04756748865768367,Student's county of birth = 45800.0 (Malaysia)
+missingindicator_ST276Q01JA,-0.04432289349963044,"[MISSING flag] How often at school: Extracting mathematical information from diagrams, graphs, or simulations"
+missingindicator_ST273Q03JA,-0.03707046054595119,[MISSING flag] How often: The teacher has to wait a long time for students to quiet down.
+COBN_S_72415.0,0.0337939852326532,Student's county of birth = 72415.0 (Spain)
+COBN_S_72417.0,-0.03209937885605985,Student's county of birth = 72417.0 (Spain)
+ICTREG,-0.029366837696583502,Views of regulated ICT use in school (WLE)
+missingindicator_ST283Q04JA,-0.02714444821449777,[MISSING flag] How often: The teacher taught us how to use mathematical logic when approaching new situations.
+COBN_S_72403.0,0.02648937392038653,Student's county of birth = 72403.0 (Spain)
+COBN_S_72416.0,0.02552355897088115,Student's county of birth = 72416.0 (Spain)
+COBN_S_72413.0,0.012061357490466633,Student's county of birth = 72413.0 (Spain)
+IC170Q02JA,0.009781603777992282,How often use at school: Smartphone (i.e. mobile phone with internet access)
+missingindicator_ST348Q08JA,-0.008576718128969929,"[MISSING flag] During COVID closures, how often: Checked in with you to ask how you were feeling"
+missingindicator_ST335Q03JA,-0.007577251214437649,[MISSING flag] Agree/disagree: The activities we do in my classes help me think about new ways to solve problems.
+FL164Q07HA,-0.005226586281720723,"In school lessons in last 12 months, have you heard of or learnt about: Dividend"
+missingindicator_ST275Q03WA,-0.004174965490978348,[MISSING flag] How often at school: Calculating how many square metres of tiles you need to cover a floor
+WB155Q09HA,0.0037998820624407285,How satisfied are you with each of the following: Your relationship with your teachers
+missingindicator_WB166Q01HA,-0.0,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Bored
+missingindicator_WB166Q03HA,-0.0,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Nervous or tense
+missingindicator_WB166Q04HA,-0.0,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Motivated or inspired
+missingindicator_WB171Q01HA,-0.0,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Happy
+missingindicator_WB171Q02HA,-0.0,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Lonely
+missingindicator_WB171Q03HA,-0.0,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Nervous or tense
+missingindicator_WB171Q04HA,-0.0,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Full of energy
+missingindicator_WB031Q01NA,0.0,"[MISSING flag] This school year, on average, on how many days do you attend physical education classes each week?"
+missingindicator_WB165Q01HA,0.0,[MISSING flag] When was the last time you attended a mathematics class at school?
+WB155Q10HA,0.0,How satisfied are you with each of the following: Your life at school
+WB166Q01HA,0.0,How did you feel the last time you attended a mathematics class at school: Bored
+ISCEDP_244.0,-0.0,Levels of education programmes (ISCED 2011) = 244.0
+missingindicator_WB162Q08HA,0.0,[MISSING flag] How easy is it for you to talk to the following people about things that really bother you: Your teachers
+IC174Q09JA,0.0,"How often used [digital resources] to: Collaborate with other students to create digital content (e.g. presentation, etc.)"
+IC174Q08JA,-0.0,How often used [digital resources] to: Track the progress of your own work projects
+IC174Q07JA,-0.0,"How often used [digital resources] to: Plan and manage work or projects (e.g. dividing tasks, managing deadlines)"
+WB171Q01HA,0.0,Now think of the last time you had a break between classes at school: How did you feel: Happy
+ICTSUBJ,0.0,Subject-related ICT Use During Lessons (WLE)
+ICTQUAL,-0.0,Quality of access to ICT (WLE)
+IC184Q01JA,-0.0,How often: I use [digital resources] for simple calculations.
+IC176Q08JA,-0.0,How often used [digital resources] to: Search for information on school-related activities or assignments
+COBN_S_3600.0,0.0,Student's county of birth = 3600.0 (Australia)
+COBN_S_-1.0,0.0,Student's county of birth = -1.0 (unknown code)
+IMMIG_1.0,0.0,Index on immigrant background (OECD definition) = 1.0
+ISCEDP_infrequent_sklearn,-0.0,Levels of education programmes (ISCED 2011) = infrequent_sklearn
+missingindicator_ST261Q02JA,0.0,"[MISSING flag] Why miss school for 3+ months: I was suspended for something (e.g. violence, aggression, use of drugs, drug dealing)."
+missingindicator_ST261Q01JA,0.0,[MISSING flag] Why miss school for 3+ months: I was bored.
+WB155Q03HA,-0.0,How satisfied are you with each of the following: What you learn at school
+missingindicator_IC175Q02JA,-0.0,[MISSING flag] How often used [digital resources] to: Read or listen to feedback sent by other students on my work
+missingindicator_IC175Q03JA,-0.0,[MISSING flag] How often used [digital resources] to: Read or listen to feedback automatically selected for me by an educational software or app
+missingindicator_IC175Q05JA,-0.0,[MISSING flag] How often used [digital resources] to: Work on drill and practice exercises using an educational software or app
+missingindicator_IC176Q01JA,-0.0,[MISSING flag] How often used [digital resources] to: See my grades or results from specific assignments (e.g. homework or tests)
+missingindicator_IC176Q05JA,-0.0,[MISSING flag] How often used [digital resources] to: Upload my work (e.g. documents or presentations) to a school portal or another platform to share materials with my teacher and/or students
+missingindicator_IC176Q07JA,-0.0,[MISSING flag] How often used [digital resources] to: Communicate with other students about schoolwork
+missingindicator_IC184Q01JA,-0.0,[MISSING flag] How often: I use [digital resources] for simple calculations.
+missingindicator_IC184Q02JA,-0.0,[MISSING flag] How often: I use [digital resources] to solve equations.
+missingindicator_WB155Q03HA,-0.0,[MISSING flag] How satisfied are you with each of the following: What you learn at school
+missingindicator_IC184Q04JA,-0.0,"[MISSING flag] How often: I use [digital resources] for coding or algorithm activities (e.g. using [Scratch], etc.)"
+missingindicator_IC180Q04JA,-0.0,[MISSING flag] Agree/disagree: I discuss the accuracy of online information with my teachers or in class.
+missingindicator_ICTSCH,-0.0,[MISSING flag] ICT availability at school  (WLE)
+missingindicator_ICTAVSCH,-0.0,[MISSING flag] Availability and Usage of ICT at School
+missingindicator_ICTQUAL,-0.0,[MISSING flag] Quality of access to ICT (WLE)
+missingindicator_ST273Q01JA,0.0,[MISSING flag] How often: Students do not listen to what the teacher said.
+missingindicator_ST273Q02JA,0.0,[MISSING flag] How often: There is noise and disorder.
+missingindicator_ST273Q06JA,-0.0,"[MISSING flag] How often: Students get distracted by using [digital resources] (e.g. smartphones, websites, apps)."
+missingindicator_ST270Q01JA,0.0,[MISSING flag] How often: The teacher shows an interest in every student's learning.
+missingindicator_IC184Q03JA,-0.0,"[MISSING flag] How often: I use [digital resources] for simulations and modelling (e.g. [GeoGebra], [NetLogo]), virtual laboratories (e.g. [Labster])."
+WB171Q02HA,-0.0,Now think of the last time you had a break between classes at school: How did you feel: Lonely
+missingindicator_ICTENQ,-0.0,[MISSING flag] Use of ICT in enquiry-based learning activities (WLE)
+missingindicator_ICTFEED,-0.0,[MISSING flag] Support or feedback via ICT  (WLE)
+missingindicator_ICTREG,-0.0,[MISSING flag] Views of regulated ICT use in school (WLE)
+ANXMAT,-0.0,Mathematics Anxiety (WLE)
+missingindicator_ST261Q03JA,0.0,[MISSING flag] Why miss school for 3+ months: I was pregnant.
+missingindicator_ST261Q04JA,0.0,[MISSING flag] Why miss school for 3+ months: I could not reach school because of transportation problems.
+missingindicator_ST261Q05JA,0.0,[MISSING flag] Why miss school for 3+ months: I had to take care of a family member.
+missingindicator_IC175Q01JA,-0.0,[MISSING flag] How often used [digital resources] to: Read or listen to feedback sent by my teachers regarding my work and academic results
+missingindicator_ST261Q07JA,0.0,[MISSING flag] Why miss school for 3+ months: I had to get work to bring money home.
+missingindicator_ST261Q09JA,0.0,[MISSING flag] Why miss school for 3+ months: I did not feel safe at school.
+missingindicator_ST261Q10JA,0.0,[MISSING flag] Why miss school for 3+ months: I could not pay [school fees].
+missingindicator_ST261Q11JA,0.0,"[MISSING flag] Why miss school for 3+ months: School was closed because of a natural disaster (e.g. flood, earthquake)."
+missingindicator_ST059Q01TA,-0.0,[MISSING flag] Number of [class periods] per week in mathematics
+missingindicator_ST296Q01JA,0.0,[MISSING flag] How much time spent on homework in: Mathematics homework
+missingindicator_WB155Q09HA,-0.0,[MISSING flag] How satisfied are you with each of the following: Your relationship with your teachers
+missingindicator_WB155Q10HA,-0.0,[MISSING flag] How satisfied are you with each of the following: Your life at school
+missingindicator_IC174Q09JA,-0.0,"[MISSING flag] How often used [digital resources] to: Collaborate with other students to create digital content (e.g. presentation, etc.)"
+missingindicator_ST261Q06JA,0.0,"[MISSING flag] Why miss school for 3+ months: I had to help with work at home, the family business, or on the family land."
+COBN_S_84000.0,0.0,Student's county of birth = 84000.0 (United States)
+COBN_S_903600.0,-0.0,Student's county of birth = 903600.0 (unknown code)
+missingindicator_ST335Q02JA,-0.0,[MISSING flag] Agree/disagree: My teachers value students' creativity.
+missingindicator_ST335Q05JA,-0.0,[MISSING flag] Agree/disagree: My mathematics assignments require me to come up with different solutions for a problem.
+missingindicator_ST335Q06JA,-0.0,[MISSING flag] Agree/disagree: My teachers encourage me to come up with original answers.
+missingindicator_ST335Q07JA,-0.0,"[MISSING flag] Agree/disagree: At school, I am given a chance to express my ideas."
+missingindicator_ST337Q01JA,-0.0,"[MISSING flag] In your school, how often participate in: Art classes/activities (e.g. painting, drawing)"
+missingindicator_ST337Q03JA,-0.0,"[MISSING flag] In your school, how often participate in: Music classes/activities (e.g. chorus, band)"
+missingindicator_ST273Q07JA,-0.0,"[MISSING flag] How often: Students get distracted by other students who are using [digital resources] (e.g. smartphones, websites, apps)."
+ST273Q02JA,0.0,How often: There is noise and disorder.
+EFFORT1,0.0,How much effort did you put into this test? (after cognitive assessment)
+AGE,0.0,Students' age
+ST351Q06JA,-0.0,"During COVID closures, how often use: Recorded lessons or other digital material provided by teachers from my school"
+COBN_S_44000.0,0.0,Student's county of birth = 44000.0 (Lithuania)
+COBN_S_49800.0,-0.0,"Student's county of birth = 49800.0 (Moldova, Republic of)"
+COBN_S_49900.0,-0.0,Student's county of birth = 49900.0 (Montenegro)
+ST330Q07WA,0.0,"To learn about future study/work, have you: I researched the internet for information about careers."
+missingindicator_ST337Q04JA,-0.0,"[MISSING flag] In your school, how often participate in: Debate [club]"
+ST337Q04JA,0.0,"In your school, how often participate in: Debate [club]"
+ST330Q02WA,0.0,"To learn about future study/work, have you: I attended [job shadowing or work-site visits]."
+ST292Q05JA,0.0,Agree/disagree: I worry that I will get poor [marks] in mathematics.
+ST335Q02JA,-0.0,Agree/disagree: My teachers value students' creativity.
+ST289Q08WA,-0.0,How familiar are you with the following mathematical terms: Complex number
+ST276Q04JA,-0.0,How often at school: Identifying mathematical aspects of a real-world problem
+ST276Q07JA,0.0,How often at school: Evaluating the significance of observed patterns in data
+COBN_S_60800.0,-0.0,Student's county of birth = 60800.0 (Philippines)
+COBN_S_80400.0,0.0,Student's county of birth = 80400.0 (Ukraine)
+ST283Q01JA,-0.0,How often: The teacher asked us to think of problems from everyday life that could be solved with new mathematics knowledge we learned.
+ST283Q04JA,0.0,How often: The teacher taught us how to use mathematical logic when approaching new situations.
+ST283Q09JA,-0.0,How often: The teacher explained how different mathematical ideas connect to a larger context.
+ST275Q02WA,0.0,How often at school: Calculating how much more expensive a computer would be after adding tax
+ST261Q01JA,0.0,Why miss school for 3+ months: I was bored.
+ST261Q04JA,0.0,Why miss school for 3+ months: I could not reach school because of transportation problems.
+ST273Q01JA,0.0,How often: Students do not listen to what the teacher said.
+COBN_S_76400.0,0.0,Student's county of birth = 76400.0 (Thailand)
+COBN_S_68800.0,0.0,Student's county of birth = 68800.0 (Serbia)
+ST352Q07JA,0.0,"During COVID closures, how often problems with: Problems with understanding my school assignments"
+ST354Q02JA,-0.0,"During COVID closures, agree/disagree: I enjoyed learning by myself."
+ST354Q03JA,0.0,"During COVID closures, agree/disagree: My teachers were available when I needed help (e.g. through virtual office hours, email, chat)."
+ST354Q09JA,-0.0,"During COVID closures, agree/disagree: I was well prepared to learn on my own."
+IC175Q05JA,0.0,How often used [digital resources] to: Work on drill and practice exercises using an educational software or app
+IC176Q01JA,0.0,How often used [digital resources] to: See my grades or results from specific assignments (e.g. homework or tests)
+IC172Q05JA,-0.0,Agree/disagree: [Digital resources] are easily accessible within the classroom.
+IC172Q06JA,-0.0,Agree/disagree: Digital learning resources available at my school make learning interesting.
+ST330Q08WA,0.0,"To learn about future study/work, have you: I went to an organised tour in an [ISCED 3-7] institution."
+COBN_S_19100.0,0.0,Student's county of birth = 19100.0 (Croatia)
+COBN_S_20800.0,0.0,Student's county of birth = 20800.0 (Denmark)
+FL164Q02HA,0.0,"In school lessons in last 12 months, have you heard of or learnt about: Compound interest"
+FL164Q06HA,0.0,"In school lessons in last 12 months, have you heard of or learnt about: Return on investment"
+FL164Q12HA,0.0,"In school lessons in last 12 months, have you heard of or learnt about: Budget"
+FL164Q13HA,0.0,"In school lessons in last 12 months, have you heard of or learnt about: Wage"
+IC170Q03JA,-0.0,"How often use at school: [Tablet device] (e.g. [iPad®], [Galaxy Book®],) or [e-book reader] (e.g. [Amazon Kindle™], [Kobo®])"
+IC170Q04JA,0.0,How often use at school: Internet access (except on smartphones)
+IC172Q07JA,-0.0,Agree/disagree: The school provides sufficient technical support to help students in their use of [digital resources].
+ST330Q09WA,-0.0,"To learn about future study/work, have you: I researched the internet for information about [ISCED 3-7] programmes."
+ST324Q11JA,-0.0,Agree/disagree: School has been a waste of time.
+ST324Q13JA,-0.0,Agree/disagree: School has taught me things which could be useful in a job.
+ST335Q03JA,-0.0,Agree/disagree: The activities we do in my classes help me think about new ways to solve problems.
+ST335Q05JA,-0.0,Agree/disagree: My mathematics assignments require me to come up with different solutions for a problem.
+ST335Q06JA,-0.0,Agree/disagree: My teachers encourage me to come up with original answers.
+ST337Q01JA,-0.0,"In your school, how often participate in: Art classes/activities (e.g. painting, drawing)"
+SCHSUST,-0.0,School actions/activities to sustain learning  (WLE)
+RELATST,0.0,Quality of student-teacher relationships (WLE)
+FL150Q02TA,-0.0,Have you learned to manage money in a course: At school as part of another subject or course
+PERSEVAGR,-0.0,Perseverance (agreement) (WLE)
+DISCLIM,-0.0,Disciplinary climate in mathematics (WLE)
+COGACRCO,-0.0,Cognitive activation in mathematics: Foster reasoning Version B (WLE)
+EXPOFA,-0.0,Exposure to Formal and Applied Mathematics Tasks (WLE)
+EXPO21ST,-0.0,Exposure to Mathematical Reasoning and 21st century mathematics tasks (WLE)
+COBN_S_37200.0,-0.0,Student's county of birth = 37200.0 (Ireland)
+COBN_S_38000.0,0.0,Student's county of birth = 38000.0 (Italy)
+MATHMOT,0.0,Motivation to do well in mathematics
+PQSCHOOL,-0.0,School quality (WLE)
+missingindicator_ST352Q02JA,-0.0,"[MISSING flag] During COVID closures, how often problems with: Problems with Internet access"
+missingindicator_ST354Q02JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I enjoyed learning by myself."
+missingindicator_ST354Q03JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: My teachers were available when I needed help (e.g. through virtual office hours, email, chat)."
+missingindicator_ST354Q04JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I felt anxious about school work."
+missingindicator_ST354Q06JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I fell behind in my school work."
+missingindicator_ST354Q07JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I improved my skills in using digital devices for learning purposes."
+missingindicator_ST354Q08JA,0.0,"[MISSING flag] During COVID closures, agree/disagree: My teachers were well prepared to provide instruction remotely."
+missingindicator_ST354Q09JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I was well prepared to learn on my own."
+missingindicator_ST285Q02JA,0.0,[MISSING flag] How often: The teacher asked us to explain how we solved a mathematics problem.
+missingindicator_ST330Q07WA,-0.0,"[MISSING flag] To learn about future study/work, have you: I researched the internet for information about careers."
+missingindicator_ST330Q08WA,-0.0,"[MISSING flag] To learn about future study/work, have you: I went to an organised tour in an [ISCED 3-7] institution."
+missingindicator_ST330Q09WA,0.0,"[MISSING flag] To learn about future study/work, have you: I researched the internet for information about [ISCED 3-7] programmes."
+missingindicator_ST330Q11WA,0.0,"[MISSING flag] To learn about future study/work, have you: I researched information on student financing (e.g. student loans or grants)."
+missingindicator_ST324Q10JA,0.0,[MISSING flag] Agree/disagree: School has done little to prepare me for adult life when I leave school.
+missingindicator_ST324Q11JA,-0.0,[MISSING flag] Agree/disagree: School has been a waste of time.
+missingindicator_ST324Q12JA,0.0,[MISSING flag] Agree/disagree: School has helped give me confidence to make decisions.
+missingindicator_ST324Q13JA,-0.0,[MISSING flag] Agree/disagree: School has taught me things which could be useful in a job.
+missingindicator_ST330Q06WA,-0.0,"[MISSING flag] To learn about future study/work, have you: I completed a questionnaire to find out about my interests and abilities."
+missingindicator_ST276Q02JA,-0.0,[MISSING flag] How often at school: Interpreting mathematical solutions in the context of a real-life challenge
+missingindicator_ST276Q03JA,0.0,[MISSING flag] How often at school: Using the concept of statistical variation to make a decision
+missingindicator_ST276Q04JA,-0.0,[MISSING flag] How often at school: Identifying mathematical aspects of a real-world problem
+missingindicator_ST276Q05JA,-0.0,[MISSING flag] How often at school: Identifying constraints and assumptions behind mathematical modelling
+missingindicator_ST276Q06JA,-0.0,"[MISSING flag] How often at school: Representing a situation mathematically using variables, symbols, or diagrams"
+missingindicator_ST276Q07JA,-0.0,[MISSING flag] How often at school: Evaluating the significance of observed patterns in data
+missingindicator_ST276Q09JA,-0.0,"[MISSING flag] How often at school: Working with computer mathematics systems (e.g. spreadsheets, programming software, graphing calculators)"
+missingindicator_ST276Q10JA,-0.0,[MISSING flag] How often at school: Calculating the properties of an irregularly shaped object
+missingindicator_ST352Q01JA,-0.0,"[MISSING flag] During COVID closures, how often problems with: Problems with access to a digital device when I needed it"
+missingindicator_ST289Q02JA,0.0,[MISSING flag] How familiar are you with the following mathematical terms: Area of a circle
+missingindicator_MATHPREF,-0.0,[MISSING flag] Preference of Math over other core subjects
+missingindicator_MATHEASE,-0.0,[MISSING flag] Perception of Mathematics as easier than other subjects
+missingindicator_ST293Q02JA,-0.0,"[MISSING flag] This school year, how often: I paid attention when my mathematics teacher was speaking."
+missingindicator_ST293Q03JA,-0.0,"[MISSING flag] This school year, how often: I put effort into my assignments for mathematics class."
+missingindicator_ST293Q05JA,0.0,"[MISSING flag] This school year, how often: I made time to learn the material for mathematics class."
+missingindicator_ST293Q06JA,-0.0,"[MISSING flag] This school year, how often: I asked questions when I did not understand the mathematics material that was being taught."
+missingindicator_ST349Q01JA,0.0,"[MISSING flag] During COVID closures, which of the following digital devices did you use most often for your school work?"
+missingindicator_ST350Q01JA,-0.0,"[MISSING flag] During COVID closures, how much learned compared to typical week of in person school?"
+missingindicator_ST289Q01WA,-0.0,[MISSING flag] How familiar are you with the following mathematical terms: Divisor
+missingindicator_ST297Q09JA,0.0,[MISSING flag] [Additional math instruction] received: I do not participate in [additional mathematics instruction]
+missingindicator_ST335Q01JA,0.0,[MISSING flag] Agree/disagree: My teachers give me enough time to come up with creative solutions on assignments.
+missingindicator_ST330Q04WA,-0.0,"[MISSING flag] To learn about future study/work, have you: I spoke to a [career advisor] at my school."
+ST261Q11JA,-0.0,"Why miss school for 3+ months: School was closed because of a natural disaster (e.g. flood, earthquake)."
+ST285Q03JA,-0.0,How often: The teacher asked us to explain what assumptions we were making when solving a mathematics problem.
+ST285Q06JA,-0.0,How often: The teacher asked us to think about how new and old mathematics topics were related.
+COBN_S_72406.0,0.0,Student's county of birth = 72406.0 (Spain)
+COBN_S_72407.0,-0.0,Student's county of birth = 72407.0 (Spain)
+missingindicator_ST348Q02JA,-0.0,"[MISSING flag] During COVID closures, how often: Sent you assignments"
+COBN_S_72411.0,0.0,Student's county of birth = 72411.0 (Spain)
+ST261Q03JA,-0.0,Why miss school for 3+ months: I was pregnant.
+COBN_S_975200.0,0.0,Student's county of birth = 975200.0 (unknown code)
+COBN_S_999994.0,-0.0,Student's county of birth = 999994.0 (unknown code)
+ST261Q08JA,-0.0,Why miss school for 3+ months: I was sick.
+ST270Q03JA,-0.0,How often: The teacher helps students with their learning.
+missingindicator_ST337Q05JA,-0.0,"[MISSING flag] In your school, how often participate in: Dramatics, theatre class/activities"
+ST337Q03JA,-0.0,"In your school, how often participate in: Music classes/activities (e.g. chorus, band)"
+ST261Q10JA,0.0,Why miss school for 3+ months: I could not pay [school fees].
+COBN_S_72410.0,-0.0,Student's county of birth = 72410.0 (Spain)
+missingindicator_ST348Q04JA,-0.0,"[MISSING flag] During COVID closures, how often: Checked in with you to ensure that you were completing your assignments"
+missingindicator_ST289Q04JA,0.0,[MISSING flag] How familiar are you with the following mathematical terms: Congruent figures
+missingindicator_ST289Q06JA,-0.0,[MISSING flag] How familiar are you with the following mathematical terms: Pythagorean theorem
+missingindicator_ST289Q09WA,-0.0,[MISSING flag] How familiar are you with the following mathematical terms: Exponential function
+missingindicator_ST289Q14JA,-0.0,[MISSING flag] How familiar are you with the following mathematical terms: 3-dimensional geometry
+missingindicator_ST293Q01JA,-0.0,"[MISSING flag] This school year, how often: I actively participated in group discussions during mathematics class."
+missingindicator_ST337Q06JA,-0.0,"[MISSING flag] In your school, how often participate in: Publications (e.g. newspaper, [yearbooks], literary magazine)"
+missingindicator_ST337Q07JA,-0.0,"[MISSING flag] In your school, how often participate in: Science [club]"
+missingindicator_ST297Q07JA,0.0,[MISSING flag] [Additional math instruction] received: Large group study or practice (8 or more students)
+missingindicator_ST330Q02WA,-0.0,"[MISSING flag] To learn about future study/work, have you: I attended [job shadowing or work-site visits]."
+missingindicator_ST330Q03WA,0.0,"[MISSING flag] To learn about future study/work, have you: I visited a [job fair]."
+missingindicator_ST293Q07JA,-0.0,"[MISSING flag] This school year, how often: I lost interest during mathematics lessons."
+missingindicator_ST293Q08JA,-0.0,"[MISSING flag] This school year, how often:  I tried to connect new material to what I have learned in previous mathematics lessons."
+missingindicator_ST293Q09JA,-0.0,"[MISSING flag] This school year, how often: I started my work on mathematics assignments right away."
+missingindicator_ST292Q01JA,0.0,[MISSING flag] Agree/disagree: I often worry that it will be difficult for me in mathematics classes.
+missingindicator_ST292Q06JA,-0.0,[MISSING flag] Agree/disagree: I feel anxious about failing in mathematics.
+missingindicator_ST297Q05JA,0.0,[MISSING flag] [Additional math instruction] received: Video-recorded instruction by a person
+missingindicator_ST297Q06JA,0.0,[MISSING flag] [Additional math instruction] received: Small group study or practice (2 to 7 students)
+missingindicator_ST330Q01WA,-0.0,"[MISSING flag] To learn about future study/work, have you: I did an internship."
+missingindicator_IC172Q08JA,-0.0,[MISSING flag] Agree/disagree: Teachers at my school have the necessary skills to use digital devices during instruction.
+missingindicator_IC172Q09JA,-0.0,[MISSING flag] Agree/disagree: Teachers at my school are willing to use [digital resources] for teaching.
+missingindicator_IC173Q02JA,-0.0,[MISSING flag] How often use [digital resources] in lessons in: [Mathematics]
+missingindicator_IC173Q04JA,-0.0,"[MISSING flag] How often use [digital resources] in lessons in: [Computer science], [information technology], [informatics] or similar lessons."
+missingindicator_IC174Q01JA,-0.0,"[MISSING flag] How often used [digital resources] to: Create a multi-media presentation with pictures, sound or video"
+missingindicator_IC174Q02JA,-0.0,"[MISSING flag] How often used [digital resources] to: Write or edit text for a school assignment (e.g. using [Google® Docs™], [Microsoft® Word])"
+missingindicator_IC174Q03JA,-0.0,"[MISSING flag] How often used [digital resources] to: Find information online about real-world problems or phenomena (e.g. climate change, oil spills, measuring the height of a building)"
+missingindicator_PQSCHOOL,0.0,[MISSING flag] School quality (WLE)
+missingindicator_EFFORT1,-0.0,[MISSING flag] How much effort did you put into this test? (after cognitive assessment)
+missingindicator_FL164Q01HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Interest payment"
+missingindicator_FL164Q02HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Compound interest"
+missingindicator_FL164Q03HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Exchange rate"
+missingindicator_FL164Q04HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Depreciation"
+missingindicator_FL164Q06HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Return on investment"
+missingindicator_FL164Q07HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Dividend"
+missingindicator_FL164Q08HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Diversification"
+missingindicator_FL164Q11HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Pension plan"
+missingindicator_FL150Q01TA,-0.0,"[MISSING flag] Have you learned to manage money in a course: At school, in a subject or course specifically about managing your money"
+missingindicator_ST270Q02JA,-0.0,[MISSING flag] How often: The teacher gives extra help when students need it.
+missingindicator_ST270Q03JA,-0.0,[MISSING flag] How often: The teacher helps students with their learning.
+missingindicator_ST270Q04JA,-0.0,[MISSING flag] How often: The teacher continues teaching until the students understand.
+missingindicator_ST285Q01JA,-0.0,[MISSING flag] How often: The teacher asked us to solve mathematics problems without computing anything.
+ST261Q09JA,0.0,Why miss school for 3+ months: I did not feel safe at school.
+missingindicator_ST285Q03JA,-0.0,[MISSING flag] How often: The teacher asked us to explain what assumptions we were making when solving a mathematics problem.
+missingindicator_ST285Q04JA,-0.0,[MISSING flag] How often: The teacher asked us to explain our reasoning when solving a mathematics problem.
+missingindicator_ST285Q06JA,-0.0,[MISSING flag] How often: The teacher asked us to think about how new and old mathematics topics were related.
+missingindicator_IC172Q07JA,-0.0,[MISSING flag] Agree/disagree: The school provides sufficient technical support to help students in their use of [digital resources].
+missingindicator_IC174Q04JA,-0.0,"[MISSING flag] How often used [digital resources] to: Collect and record data (e.g. using data loggers, [Microsoft® Access™], [Google® Forms], spreadsheets)"
+missingindicator_IC170Q03JA,-0.0,"[MISSING flag] How often use at school: [Tablet device] (e.g. [iPad®], [Galaxy Book®],) or [e-book reader] (e.g. [Amazon Kindle™], [Kobo®])"
+missingindicator_IC170Q04JA,-0.0,[MISSING flag] How often use at school: Internet access (except on smartphones)
+missingindicator_IC172Q01JA,-0.0,[MISSING flag] Agree/disagree: There are enough [digital resources] for every student at my school.
+missingindicator_IC172Q02JA,-0.0,[MISSING flag] Agree/disagree: There are enough digital devices with access to the Internet at my school.
+missingindicator_IC172Q03JA,-0.0,[MISSING flag] Agree/disagree: The school's Internet speed is sufficient.
+missingindicator_IC172Q04JA,-0.0,[MISSING flag] Agree/disagree: [Digital resources] function properly at my school.
+missingindicator_IC172Q05JA,-0.0,[MISSING flag] Agree/disagree: [Digital resources] are easily accessible within the classroom.
+missingindicator_IC172Q06JA,-0.0,[MISSING flag] Agree/disagree: Digital learning resources available at my school make learning interesting.
+missingindicator_ST285Q07JA,-0.0,[MISSING flag] How often: The teacher encouraged us to think about how to solve mathematics problems in different ways than demonstrated in class.
+missingindicator_PQMCAR,0.0,[MISSING flag] Mathematics Career (WLE)
+missingindicator_MATHMOT,-0.0,[MISSING flag] Motivation to do well in mathematics
+missingindicator_BSMJ,-0.0,[MISSING flag] Expected occupation status (free response)- 4 digits
+missingindicator_BULLIED,-0.0,[MISSING flag] Being bullied (WLE)
+missingindicator_FEELSAFE,-0.0,[MISSING flag] Feeling safe (WLE)
+missingindicator_SCHRISK,0.0,[MISSING flag] School safety risks (WLE)
+missingindicator_ST285Q09JA,-0.0,[MISSING flag] How often: The teacher taught us to memorize rules and apply them to solve mathematics problems.
+missingindicator_ST283Q01JA,-0.0,[MISSING flag] How often: The teacher asked us to think of problems from everyday life that could be solved with new mathematics knowledge we learned.
+missingindicator_FL164Q12HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Budget"
+missingindicator_ST283Q03JA,-0.0,[MISSING flag] How often: The teacher encouraged us to 'think mathematically'.
+missingindicator_ST283Q05JA,-0.0,[MISSING flag] How often: The teacher showed us how some problems that look difficult can be solved more easily by understanding how the number system is organized.
+missingindicator_ST283Q06JA,-0.0,[MISSING flag] How often: The teacher gave problems from everyday life involving numbers and asked us to make a decision about the situation.
+missingindicator_ST283Q07JA,-0.0,[MISSING flag] How often: The teacher asked us how different topics are connected to a bigger mathematical idea.
+missingindicator_ST283Q08JA,-0.0,[MISSING flag] How often: The teacher encouraged us to think about how a problem from everyday life could be solved using mathematics.
+missingindicator_ST283Q09JA,-0.0,[MISSING flag] How often: The teacher explained how different mathematical ideas connect to a larger context.
+missingindicator_ST275Q01WA,-0.0,[MISSING flag] How often at school: Working out from a [train timetable] how long it would take to get from one place to another
+missingindicator_ST356Q01JA,0.0,"[MISSING flag] Overall, how prepared feel for learning on own if school building closed again for extended period the future?"
+missingindicator_STUDYHMW,0.0,[MISSING flag] Studying for school or homework before or after school
+missingindicator_ST283Q02JA,-0.0,[MISSING flag] How often: The teacher showed us how mathematics can be useful in our everyday lives.
+missingindicator_FL164Q13HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Wage"
+missingindicator_FL164Q16HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Income tax"
+missingindicator_FL174Q01JA,-0.0,[MISSING flag] Encountered these during: During your mathematics class
+missingindicator_IC170Q01JA,-0.0,[MISSING flag] How often use at school: Desktop or laptop computer
+missingindicator_IC170Q02JA,-0.0,[MISSING flag] How often use at school: Smartphone (i.e. mobile phone with internet access)
+missingindicator_ST275Q02WA,-0.0,[MISSING flag] How often at school: Calculating how much more expensive a computer would be after adding tax
+missingindicator_ST275Q04WA,-0.0,[MISSING flag] How often at school: Understanding scientific tables presented in an article
+missingindicator_CURIOAGR,-0.0,[MISSING flag] Curiosity (agreement) (WLE)
+missingindicator_EXPWB,0.0,[MISSING flag] Experienced Well-being (Previous Day) (WLE)
+missingindicator_EMOCOAGR,-0.0,[MISSING flag] Emotional control (agreement) (WLE)
+missingindicator_GROSAGR,-0.0,[MISSING flag] Growth Mindset (WLE)
+missingindicator_TEACHSUP,-0.0,[MISSING flag] Mathematics Teacher Support (WLE)
+missingindicator_CREATEFF,-0.0,[MISSING flag] Creative self-efficacy (WLE)
+missingindicator_CREATSCH,-0.0,[MISSING flag] Creative school and class environment (WLE)
+missingindicator_CREATAS,-0.0,[MISSING flag] Creative Activities at school (WLE)
+missingindicator_FCFMLRTY,-0.0,[MISSING flag] Familiarity with concepts of finance
+missingindicator_LIFESAT,-0.0,[MISSING flag] Students' Life Satisfaction across Domains (WLE)
+missingindicator_SOCCON,0.0,[MISSING flag] Social Connections: Ease of Communication About Worries and Concerns (WLE)
+missingindicator_COOPAGR,-0.0,[MISSING flag] Cooperation (agreement) (WLE)
