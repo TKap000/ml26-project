@@ -1,21 +1,24 @@
-[01:39:17] rows=613744 raw features=292 | train=429620 val=92062 test=92062
-[01:39:35] preprocessing fit in 17.6s -> 697 model features
-[01:39:37] mean baseline val RMSE=101.74 | OLS val RMSE=62.00
-[01:39:42] Ridge sweep (31 alphas) 4.6s
-[01:39:52] Lasso l1_ratio=1.0 path (40 alphas) 10.5s
-[01:40:03] ElasticNet l1_ratio=0.9 path (40 alphas) 11.0s
-[01:40:14] ElasticNet l1_ratio=0.7 path (40 alphas) 10.5s
-[01:40:25] ElasticNet l1_ratio=0.5 path (40 alphas) 10.6s
-[01:40:34] ElasticNet l1_ratio=0.3 path (40 alphas) 9.2s
-[01:40:41] ElasticNet l1_ratio=0.1 path (40 alphas) 6.9s
-[01:40:41] best ElasticNet: alpha=0.004457 l1_ratio=0.9 val RMSE=61.996 MAE=48.817 nonzero=675
-[01:40:41] best Lasso: alpha=0.005079 l1_ratio=1.0 val RMSE=61.995 MAE=48.817 nonzero=674
-[01:40:41] best Ridge: alpha=562.3 l1_ratio=0.0 val RMSE=61.997 MAE=48.819 nonzero=697
-[01:40:41] sparse Lasso (<=+0.5 RMSE): alpha=0.2815 nonzero=412 val RMSE=62.429
-[01:41:45] OLS          test RMSE train-only=62.136 MAE=49.010 (PV-mean 62.202) | retrained=62.130 MAE=49.010 R2=0.6301 nonzero=699
-[01:42:13] Ridge        test RMSE train-only=62.134 MAE=49.008 (PV-mean 62.200) | retrained=62.128 MAE=49.008 R2=0.6302 nonzero=699
-[01:42:45] Lasso        test RMSE train-only=62.135 MAE=49.008 (PV-mean 62.200) | retrained=62.128 MAE=49.008 R2=0.6302 nonzero=677
-[01:43:16] ElasticNet   test RMSE train-only=62.134 MAE=49.008 (PV-mean 62.200) | retrained=62.128 MAE=49.008 R2=0.6302 nonzero=681
-[01:43:46] Lasso_sparse test RMSE train-only=62.571 MAE=49.336 (PV-mean 62.630) | retrained=62.566 MAE=49.336 R2=0.6249 nonzero=409
-[01:43:46] selected (lowest validation RMSE among regularized): Lasso
-[01:43:49] done in 275.1s -> outputs/shared_full
+[21:47:21] rows=613744 raw features=292 | train=429620 val=92062 test=92062
+[21:47:21] team sanity check OK (split sizes and baseline RMSE match)
+[21:47:38] preprocessing fit in 16.6s -> 697 model features
+[21:47:40] mean baseline val RMSE=101.74 | OLS val RMSE=62.00
+[21:47:43] Ridge sweep (31 alphas) 3.4s
+[21:47:53] Lasso l1_ratio=1.0 path (40 alphas) 9.2s
+[21:48:02] ElasticNet l1_ratio=0.9 path (40 alphas) 9.3s
+[21:48:11] ElasticNet l1_ratio=0.7 path (40 alphas) 9.2s
+[21:48:20] ElasticNet l1_ratio=0.5 path (40 alphas) 9.2s
+[21:48:28] ElasticNet l1_ratio=0.3 path (40 alphas) 8.1s
+[21:48:35] ElasticNet l1_ratio=0.1 path (40 alphas) 6.3s
+[21:48:35] best ElasticNet: alpha=0.004457 l1_ratio=0.9 val RMSE=61.996 MAE=48.817 nonzero=675
+[21:48:35] best Lasso: alpha=0.005079 l1_ratio=1.0 val RMSE=61.995 MAE=48.817 nonzero=674
+[21:48:35] best Ridge: alpha=562.3 l1_ratio=0.0 val RMSE=61.997 MAE=48.819 nonzero=697
+[21:48:35] sparse Lasso (<=+0.5 RMSE): alpha=0.2815 nonzero=412 val RMSE=62.429
+[21:49:34] OLS          test RMSE train-only=62.136 MAE=49.010 (PV-mean 62.202) | retrained=62.130 MAE=49.010 R2=0.6301 nonzero=699
+[21:50:02] Ridge        test RMSE train-only=62.134 MAE=49.008 (PV-mean 62.200) | retrained=62.128 MAE=49.008 R2=0.6302 nonzero=699
+[21:50:35] Lasso        test RMSE train-only=62.135 MAE=49.008 (PV-mean 62.200) | retrained=62.128 MAE=49.008 R2=0.6302 nonzero=677
+[21:51:07] ElasticNet   test RMSE train-only=62.134 MAE=49.008 (PV-mean 62.200) | retrained=62.128 MAE=49.008 R2=0.6302 nonzero=681
+[21:51:39] Lasso_sparse test RMSE train-only=62.571 MAE=49.336 (PV-mean 62.630) | retrained=62.566 MAE=49.336 R2=0.6249 nonzero=409
+[21:51:39] selected (lowest validation RMSE among regularized): Lasso
+[21:51:40] team results saved -> team_results.csv (feature_set=full)
+[21:51:42] team plots -> outputs/shared_full/figures/team
+[21:51:44] done in 266.1s -> outputs/shared_full

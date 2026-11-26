@@ -46,6 +46,7 @@ import data_prep as dp  # noqa: E402  (codebook / feature descriptions)
 import sys  # noqa: E402
 sys.path.insert(0, str(dp.ROOT.parent / "common"))
 import team_prep as tp  # noqa: E402  (shared team data prep)
+import team_report as tr  # noqa: E402  (shared team results table + plots)
 from report import plot_top_coefficients  # noqa: E402
 
 # palette (dataviz reference instance, light mode)
@@ -104,6 +105,9 @@ def main():
         "missing_share_overall": float(X.isna().mean().mean()),
     }
     log(f"rows={len(X)} raw features={X.shape[1]} | train={len(X_tr)} val={len(X_va)} test={len(X_te)}", fh)
+    if args.target == tp.TARGET:
+        tp.sanity_check(y_tr, y_va, y_te, pv_te)  # stops if split / test set differ from the team's
+        log("team sanity check OK (split sizes and baseline RMSE match)", fh)
 
     # ---------------------------------------------------------------- 2. preprocessing (train only)
     t0 = time.time()
@@ -253,6 +257,41 @@ def main():
         coef_tables[name] = c
     pd.DataFrame({"y_true_PV1MATH": y_te.to_numpy(), **{f"pred_{k}": v for k, v in preds.items()}},
                  index=y_te.index).to_csv(out / "test_predictions.csv", index_label="row_id")
+
+    # ---------------------------------------------------------------- team results table + team plots
+    # feature-set label: plain "full"/"school" for the standard runs, run tag added for ablations
+    fs_label = args.feature_set if not (args.drop or args.no_missing_flags) else f"{args.feature_set}-{args.tag}"
+    team_csv = dp.ROOT / "outputs" / "team_results.csv"
+
+    def top_text(name, k=5):
+        if name not in coef_tables:
+            return ""
+        c = coef_tables[name]
+        c = c[~c.feature.str.startswith(("missingindicator_", *[n + "_" for n in tp.NOMINAL]))]
+        return ", ".join(f"{f} ({'+' if v > 0 else '-'})" for f, v in zip(c.feature.head(k), c.coef_points_per_SD.head(k)))
+
+    for row in test_rows:
+        name = row["model"]
+        params = "" if name == "OLS" else (f"alpha={row['alpha']:.4g}" + ("" if name == "Ridge" else f", l1_ratio={row['l1_ratio']}"))
+        tr.save_result(name, fs_label, preds[name], pv_te, author="Nikolai", params=params,
+                       val_rmse=row["val_rmse"], top_features=top_text(name), path=team_csv)
+    log(f"team results saved -> {team_csv.name} (feature_set={fs_label})", fh)
+
+    team_dir = out / "figures" / "team"
+    base_rmse = tp.baseline(y_tr, pv_te)["rmse"]
+    tr.plot_model_comparison(team_csv, team_dir / "model_comparison.png", feature_set=fs_label, baseline_rmse=base_rmse)
+    tr.plot_pred_vs_actual(preds[best_name], pv_te, best_name, team_dir / f"{best_name}_pred_vs_actual.png")
+    bc = coef_tables[best_name]
+    tr.plot_top_features(pd.Series(bc.coef_points_per_SD.values, index=bc.feature), best_name,
+                         team_dir / f"{best_name}_top_features.png",
+                         descriptions={f: d for f, d in zip(bc.feature, bc.description) if isinstance(d, str) and d})
+    rg = tune[tune.model == "Ridge"]
+    tr.plot_validation_curve(rg.alpha, rg.val_rmse, "Ridge", team_dir / "Ridge_validation.png",
+                             param="alpha", train_rmse=rg.train_rmse, log_x=True)
+    lg = tune[tune.model == "Lasso"]
+    tr.plot_validation_curve(lg.alpha, lg.val_rmse, "Lasso", team_dir / "Lasso_validation.png",
+                             param="alpha", train_rmse=lg.train_rmse, log_x=True)
+    log(f"team plots -> {team_dir.relative_to(dp.ROOT)}", fh)
 
     # ---------------------------------------------------------------- figures
     fig_dir = out / "figures"

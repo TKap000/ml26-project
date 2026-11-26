@@ -219,7 +219,19 @@ All five models in both runs:
 | Grade `GRADE` +4.8 | Familiarity with math concepts `FAMCON` +4.8 |
 
 Outputs: `outputs/shared_full/` and `outputs/shared_school/` (same files as the other runs, see
-[Output files](#output-files)). The saved models `outputs/models/shared_*.joblib` are the **train-only** pipelines.
+[Output files](#output-files)).
+
+**Team report** (`common/team_report.py`, same as the other team models):
+- Every run first calls `sanity_check()`. It confirms the split sizes (429 620 / 92 062 / 92 062) and the baseline
+  RMSE (102.521) match the team's, and stops if they don't.
+- All five models of both runs are saved to [`outputs/team_results.csv`](outputs/team_results.csv) with
+  `save_result()`. The columns are: model, feature set, RMSE, MAE, R², 10-PV averages, validation RMSE,
+  hyperparameters and top features. These rows can be added directly to the team's combined results table.
+- Team-style figures are in `outputs/shared_full/figures/team/` and `outputs/shared_school/figures/team/`:
+  - `model_comparison.png`
+  - `Lasso_pred_vs_actual.png`
+  - `Lasso_top_features.png` (with codebook descriptions)
+  - `Ridge_validation.png` and `Lasso_validation.png The saved models `outputs/models/shared_*.joblib` are the **train-only** pipelines.
 
 **For the slide table** (shared prep, team testing rule): **Regularized regression: RMSE 62.1, MAE 49.0**. In
 the school-only version: **RMSE 66.0, MAE 52.1**.
@@ -308,6 +320,7 @@ Coefficients are in **math points per 1 SD of the feature**, holding the other f
 ```
 outputs/
   run_history.csv                    every run × model, appended per run (training & retraining stats)
+  team_results.csv                   shared team results table (common/team_report.py), one row per model × feature set
   models/<run>_<model>.joblib        fitted sklearn Pipelines (preprocessing + model), retrained on train+val  [git-ignored]
   <run>/
     train_log.txt                    timestamped log of the run
@@ -322,6 +335,7 @@ outputs/
       pred_vs_actual_residuals.png   selected model on the test set
       top_coefficients_<model>.png   25 largest coefficients
       model_comparison.png           test RMSE / MAE per model vs the 50-point target
+      team/                          shared_* runs only: the same plots drawn with common/team_report.py
 ```
 
 Loading a saved model:
@@ -339,6 +353,9 @@ pred = model.predict(X_new)   # X_new: DataFrame with the same predictor columns
 - 2026-11-26: switched to the shared team data prep (`common/team_prep.py`, merged from branch `dataprep`). Final
   numbers now come from the train-only model (team testing rule). Retraining on train+val is kept as an extra check
   in `test_results.csv`. New runs: `shared_full` and `shared_school`.
+- 2026-11-26: added the team report. `train.py` now calls `sanity_check()` and `save_result()` (to
+  `outputs/team_results.csv`) and draws the team plots (`figures/team/`). Both shared runs were rerun, and the
+  results are unchanged.
 - One student has `PV1MATH = 0` (PV2 = 46, PV3 = 63). Kept as is; it has no visible effect.
 - Survey weights (`W_FSTUWT`) and the country / school IDs are not in the team CSV, so the model is unweighted.
 
