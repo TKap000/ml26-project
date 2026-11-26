@@ -186,3 +186,18 @@ def evaluate(pred, pv_test: pd.DataFrame) -> dict[str, float]:
 def baseline(y_train, pv_test) -> dict[str, float]:
     """Median-of-train baseline, scored with `evaluate`."""
     return evaluate(np.full(len(pv_test), np.median(y_train)), pv_test)
+
+
+# Reference values: everyone must get exactly these (same CSV, same split).
+EXPECTED_SIZES = (429_620, 92_062, 92_062)
+EXPECTED_BASELINE_RMSE = 102.521
+
+
+def sanity_check(y_train, y_val, y_test, pv_test) -> None:
+    """Stop with an error if your data / split differs from the team's. Run it once after `split`."""
+    sizes = (len(y_train), len(y_val), len(y_test))
+    assert sizes == EXPECTED_SIZES, f"split sizes {sizes} != team sizes {EXPECTED_SIZES}: different CSV or rows dropped?"
+    b = baseline(y_train, pv_test)["rmse"]
+    assert abs(b - EXPECTED_BASELINE_RMSE) < 0.01, \
+        f"baseline RMSE {b} != {EXPECTED_BASELINE_RMSE}: different target or test set?"
+    print(f"sanity check OK: split {sizes}, baseline test RMSE {b}")
