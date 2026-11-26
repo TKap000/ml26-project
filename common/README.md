@@ -128,6 +128,98 @@ model.fit(X_tr, y_tr)
 Feature names after encoding (for coefficients, SHAP, ...):
 `model[0].get_feature_names_out()`. Missing flags appear as `missingindicator_<column>`.
 
+## Step by step: train, validate and report a model
+
+A complete, runnable version of these steps is in [`example_model.py`](example_model.py) (Ridge). Copy it and
+swap in your own model.
+
+| # | Step | Code | Check |
+|---|---|---|---|
+| 1 | Load + split | `load_data(feature_set)`, `split(X, y, pv)` | – |
+| 2 | **Sanity check** | `sanity_check(y_tr, y_va, y_te, pv_te)` | prints `sanity check OK`; stops with an error if your split or test set differs from the team's (sizes must be 429 620 / 92 062 / 92 062, baseline RMSE 102.521) |
+| 3 | **Tune** | fit on `X_tr`, compare settings by RMSE on `X_va` | never look at the test set while tuning |
+| 4 | **Test once** | `evaluate(best_model.predict(X_te), pv_te)` | RMSE / MAE / R² against PV1 + averages over 10 PVs |
+| 5 | **Save the result** | `save_result(...)` | adds one row to `team_results.csv` |
+| 6 | **Plots** | `team_report` plot functions (below) | same style for every model |
+| 7 | Repeat with `feature_set="school"` | – | – |
+
+```python
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.metrics import root_mean_squared_error
+from sklearn.pipeline import make_pipeline
+from team_prep import load_data, split, sanity_check, make_encoder, evaluate
+
+X, y, pv = load_data(feature_set="full")
+(X_tr, y_tr, pv_tr), (X_va, y_va, pv_va), (X_te, y_te, pv_te) = split(X, y, pv)
+sanity_check(y_tr, y_va, y_te, pv_te)
+
+# tune on validation (example: random forest leaf size)
+scores, models = {}, {}
+for leaf in [5, 10, 20, 50]:
+    m = make_pipeline(make_encoder(X_tr, "tree"),
+                      RandomForestRegressor(n_estimators=100, min_samples_leaf=leaf, n_jobs=-1, random_state=7))
+    m.fit(X_tr, y_tr)
+    scores[leaf] = root_mean_squared_error(y_va, m.predict(X_va))
+    models[leaf] = m
+best_leaf = min(scores, key=scores.get)
+best_model = models[best_leaf]
+
+# test once
+pred = best_model.predict(X_te)
+print(evaluate(pred, pv_te))
+```
+
+## Saving results and plots (`team_report.py`)
+
+`team_report.py` stores every model's test result in one table and draws the figures in one shared style, so
+the slides and the final report look the same for every model.
+
+### 1. Save your result to the team table
+
+```python
+from team_report import save_result
+
+save_result("Random forest", "full", pred, pv_te,
+            author="Triinu", params="min_samples_leaf=10",
+            val_rmse=scores[best_leaf],
+            top_features="MATHEFF (+), ST059Q02JA (+), FAMCON (+), REPEAT (-)")
+```
+
+This writes or updates one row in `team_results.csv`. The columns are:
+
+`model, feature_set, rmse, mae, r2, rmse_pv_mean, mae_pv_mean, val_rmse, params, top_features, author, timestamp`
+
+Running the same model and feature set again replaces its row. The `rmse`, `mae` and `top_features` columns are
+exactly what goes into the slide's *Models* table.
+
+To combine everybody's results, append the rows from each person's `team_results.csv` into one file, or point
+`path=` at a shared file.
+
+### 2. Plots
+
+| Function | What it shows | Use it for |
+|---|---|---|
+| `plot_model_comparison(csv_or_df, path, feature_set="full", baseline_rmse=102.5)` | Test RMSE and MAE of all models in the team table, with the 50-point goal and the baseline | The final model comparison slide |
+| `plot_pred_vs_actual(pred, pv_te, name, path)` | Predicted vs. actual score (density), plus the error histogram | Whether a model is biased for low or high scorers |
+| `plot_top_features(importance, name, path, k=20)` | The k most important features. Signed values (coefficients) are blue +, orange −; unsigned values (mean \|SHAP\|, EBM importance) are all blue | The *Most important variables* column |
+| `plot_validation_curve(values, val_rmse, name, path, param=..., train_rmse=..., log_x=...)` | Validation (and train) RMSE for each tried setting, with the best one marked | Showing that tuning was done on validation |
+
+What to pass as `importance` for each model:
+
+| Model | `importance` |
+|---|---|
+| Linear / Ridge / Lasso | `pd.Series(model[-1].coef_, index=model[0].get_feature_names_out())` |
+| Random forest + SHAP | `pd.Series(np.abs(shap_values).mean(axis=0), index=X_shap.columns)` |
+| EBM | `pd.Series(ebm.term_importances(), index=ebm.term_names_)` |
+
+Example output (Ridge, from `example_model.py`). The comparison chart shows the current slide numbers, which are
+not yet on the shared prep:
+
+| | |
+|---|---|
+| ![model comparison](docs/example_model_comparison.png) | ![validation curve](docs/example_validation.png) |
+| ![predicted vs actual](docs/example_pred_vs_actual.png) | ![top features](docs/example_top_features.png) |
+
 ## Check run (Ridge, alpha = 562)
 
 | Feature set | Columns | Val RMSE | Test RMSE | Test MAE | Test R² |
@@ -140,4 +232,14 @@ Dropping the 5 "not school-actionable" features costs about 4 RMSE points.
 
 The baseline averaged over 10 PVs is 102.45, which matches the slide.
 
-Requirements: `pandas`, `numpy`, `scikit-learn >= 1.4`, and optionally `pyarrow` for the cache.
+Requirements: `pandas`, `numpy`, `scikit-learn >= 1.4`, `matplotlib` (for `team_report.py`), and
+optionally `pyarrow` for the cache.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `team_prep.py` | Load, clean, split, encode, `sanity_check`, `evaluate` |
+| `team_report.py` | `save_result` to `team_results.csv`, plus the shared plots |
+| `example_model.py` | The whole workflow end to end (Ridge), ready to copy |
+| `docs/` | Example figures shown in this README |
