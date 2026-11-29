@@ -1,0 +1,5 @@
+model,feature_set,rmse,mae,r2,rmse_pv_mean,mae_pv_mean,val_rmse,params,top_features,author,timestamp
+XGBoost,full,55.625,43.645,0.7035,55.779,43.763,55.536,"max_depth=8, n_estimators=1499, lr=0.05","ST059Q02JA, MATHEFF, REPEAT, IC173Q04JA, ISCEDP",Karl Johannes,2026-11-29T16:52:55
+XGBoost,school,58.423,45.901,0.673,58.487,45.927,58.345,"max_depth=8, n_estimators=1499, lr=0.05","ST059Q02JA, REPEAT, IC173Q04JA, STRESAGR, ST297Q03JA",Karl Johannes,2026-11-29T17:13:36
+EBM,full,58.974,46.463,0.6668,58.998,46.451,58.789,"interactions=10, max_bins=128, outer_bags=2","COBN_S, ST059Q02JA, MATHEFF, ISCEDP, ICTENQ",Karl Johannes,2026-11-29T17:41:58
+EBM,school,62.588,49.349,0.6247,62.564,49.33,62.353,"interactions=10, max_bins=128, outer_bags=2","ST059Q02JA, STRESAGR, PSYCHSYM, EMPATAGR, ISCEDP",Karl Johannes,2026-11-29T18:34:06
