@@ -1,0 +1,2 @@
+model,feature_set,rmse,mae,r2,rmse_pv_mean,mae_pv_mean,val_rmse,params,top_features,author,timestamp
+RandomForest,school,65.389,51.512,0.5903,65.454,51.565,65.378,"msl=10, mf=0.33, ms=0.5, trees=500","ST059Q02JA, missingindicator_EMPATAGR, missingindicator_STRESAGR, FAMCON, ANXMAT",Triinu,2026-12-09T22:55:03
