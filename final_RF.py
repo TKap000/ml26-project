@@ -87,9 +87,6 @@ pred = model.predict(A_te)
 print("test:", evaluate(pred, pv_te))
 
 
-
-# Since the Random Forest model was not chosen as the final modeland running the following cells is time costly, the following cells might have errors
-
 # %% Importance: mean |SHAP| on a test subsample
 A_shap = A_te.sample(500, random_state=7)
 sv = shap.TreeExplainer(model).shap_values(A_shap, check_additivity=False)
