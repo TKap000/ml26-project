@@ -1,0 +1,579 @@
+feature,coef_points_per_SD,description
+ST059Q02JA,12.787208753149882,"Total number of [class periods] per week for all subjects, including mathematics"
+missingindicator_PSYCHSYM,10.60305510454791,[MISSING flag] Psychosomatic Symptoms (WLE)
+missingindicator_STRESAGR,-9.361667927447163,[MISSING flag] Stress resistance (agreement) (WLE)
+missingindicator_EMPATAGR,-9.359780172475165,[MISSING flag] Empathy (agreement) (WLE)
+missingindicator_ST059Q02JA,-9.229802065083668,"[MISSING flag] Total number of [class periods] per week for all subjects, including mathematics"
+missingindicator_REPEAT,8.70767241682006,[MISSING flag] Grade repetition
+missingindicator_ST297Q03JA,6.994817356087813,[MISSING flag] [Additional math instruction] received: Internet or computer tutoring with a programme or application
+IC173Q04JA,6.912937530565593,"How often use [digital resources] in lessons in: [Computer science], [information technology], [informatics] or similar lessons."
+ISCEDP_344.0,6.33440236041605,Levels of education programmes (ISCED 2011) = 344.0
+missingindicator_EFFORT2,-6.2487274826462516,[MISSING flag] How much effort would you have invested? (after cognitive assessment)
+TEACHSUP,-5.94709473966305,Mathematics Teacher Support (WLE)
+REPEAT,-5.789371526053701,Grade repetition
+missingindicator_BELONG,-5.294427113167249,[MISSING flag] Sense of belonging (WLE)
+missingindicator_ST272Q01JA,4.996922358589247,"[MISSING flag] On 1-10 scale, rate quality of mathematics instruction this school year? Quality of mathematics instruction?"
+FAMCON,4.920414501189558,Subjective familiarity with mathematics concepts (WLE)
+ST297Q01JA,-4.904617589223683,[Additional math instruction] received: One-on-one tutoring with a person
+EFFORT2,4.774402517764709,How much effort would you have invested? (after cognitive assessment)
+IC174Q02JA,4.476714189080297,"How often used [digital resources] to: Write or edit text for a school assignment (e.g. using [Google® Docs™], [Microsoft® Word])"
+SKIPPING,-4.465174599527575,Skipping classes or days of school
+missingindicator_WB155Q09HA,-4.301980810717008,[MISSING flag] How satisfied are you with each of the following: Your relationship with your teachers
+STUDYHMW,-4.235508567955856,Studying for school or homework before or after school
+ST322Q01JA,4.23129172850343,How often: I turn off notifications from social networks and apps on my [digital devices] during class.
+COOPAGR,-4.208048596807261,Cooperation (agreement) (WLE)
+missingindicator_SKIPPING,-4.094042187734677,[MISSING flag] Skipping classes or days of school
+BSMJ,4.034079473754522,Expected occupation status (free response)- 4 digits
+missingindicator_MATHPERS,-3.9283784796905588,[MISSING flag] Effort and Persistence in Mathematics  (WLE)
+ST289Q06JA,3.9167600437726255,How familiar are you with the following mathematical terms: Pythagorean theorem
+GRADE,3.8907431570400495,Grade compared to modal grade in country
+ST293Q04JA,-3.8140254374681697,"This school year, how often: I gave up when I did not understand the mathematics material that was being taught."
+missingindicator_EXPECEDU,-3.6633752153354524,[MISSING flag] Highest expected educational level
+missingindicator_ST270Q01JA,3.6580527188297745,[MISSING flag] How often: The teacher shows an interest in every student's learning.
+EXPECEDU,3.588665884580623,Highest expected educational level
+ST349Q01JA,-3.5470046094260996,"During COVID closures, which of the following digital devices did you use most often for your school work?"
+missingindicator_COGACMCO,-3.5271220433227746,[MISSING flag] Cognitive activation in mathematics: Encourage mathematical thinking Version B (WLE)
+ST289Q02JA,3.493776832163826,How familiar are you with the following mathematical terms: Area of a circle
+missingindicator_WB155Q03HA,-3.352813448092655,[MISSING flag] How satisfied are you with each of the following: What you learn at school
+DURECEC,3.307341818419721,Duration in early childhood education and care
+FEELSAFE,3.290471054063404,Feeling safe (WLE)
+CURIOAGR,3.286955927755381,Curiosity (agreement) (WLE)
+ST351Q03JA,3.277744145457858,"During COVID closures, how often use: Real-time lessons by a teacher from my school on a video communication program (e.g. ZoomTM, SkypeTM, Google® Meet™, Microsoft® Teams)"
+ST283Q02JA,-3.2485198220878395,How often: The teacher showed us how mathematics can be useful in our everyday lives.
+missingindicator_DISCLIM,-3.225898025896502,[MISSING flag] Disciplinary climate in mathematics (WLE)
+ST270Q02JA,-3.17417582412138,How often: The teacher gives extra help when students need it.
+ST292Q04JA,3.172723673875657,Agree/disagree: I feel helpless when doing a mathematics problem.
+ST272Q01JA,3.065600210223193,"On 1-10 scale, rate quality of mathematics instruction this school year? Quality of mathematics instruction?"
+ST275Q05WA,-3.0532275733356826,How often at school: Solving an equation like 6x[sup]2[/sup]+5 = 29
+ICTAVSCH,3.0310348329281593,Availability and Usage of ICT at School
+ST292Q03JA,3.013960768406217,Agree/disagree: I get very nervous doing mathematics problems.
+ST289Q11WA,-2.9830630273267853,How familiar are you with the following mathematical terms: [Declarative fraction]
+MATHEASE,2.960764430504557,Perception of Mathematics as easier than other subjects
+ST292Q01JA,2.943906137180073,Agree/disagree: I often worry that it will be difficult for me in mathematics classes.
+PQMCAR,2.903077540112102,Mathematics Career (WLE)
+IC174Q03JA,2.827779138884526,"How often used [digital resources] to: Find information online about real-world problems or phenomena (e.g. climate change, oil spills, measuring the height of a building)"
+ST275Q07WA,-2.8241011188037564,How often at school: Solving an equation like 2(x+3) = (x+3)(x-3)
+FCFMLRTY,2.814985842739889,Familiarity with concepts of finance
+ST348Q08JA,-2.8001420835004938,"During COVID closures, how often: Checked in with you to ask how you were feeling"
+MATHPREF,2.7768843176780944,Preference of Math over other core subjects
+ST289Q10WA,2.7594952258897725,How familiar are you with the following mathematical terms: Probability
+IC174Q05JA,-2.7588812490991326,How often: used [digital resources] to: Analyse data that you have collected yourself (e.g. using [Microsoft® Excel™])
+IC176Q04JA,2.7003957207451506,How often used [digital resources] to: Receive or download assignments or instructions (via [digital resources]) from my teacher
+CREATSCH,-2.623574986238874,Creative school and class environment (WLE)
+WB031Q01NA,-2.546998533278948,"This school year, on average, on how many days do you attend physical education classes each week?"
+GROSAGR,2.54264578238412,Growth Mindset (WLE)
+ISCEDP_354.0,-2.43917556346535,Levels of education programmes (ISCED 2011) = 354.0
+ST289Q05WA,2.43587357288406,How familiar are you with the following mathematical terms: Linear equation
+missingindicator_LIFESAT,-2.401028679529023,[MISSING flag] Students' Life Satisfaction across Domains (WLE)
+EMOCOAGR,2.3932706344835126,Emotional control (agreement) (WLE)
+IC176Q06JA,-2.362810354476492,How often used [digital resources] to: Communicate with my teacher
+missingindicator_ICTSUBJ,-2.325717288490008,[MISSING flag] Subject-related ICT Use During Lessons (WLE)
+missingindicator_ST322Q01JA,-2.3193409469568858,[MISSING flag] How often: I turn off notifications from social networks and apps on my [digital devices] during class.
+ST289Q04JA,2.281268543746251,How familiar are you with the following mathematical terms: Congruent figures
+ST348Q05JA,2.278911743427018,"During COVID closures, how often: Offered live virtual classes on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+ST059Q01TA,-2.276190515982809,Number of [class periods] per week in mathematics
+ASSERAGR,2.270040770919945,Assertiveness (agreement) (WLE)
+CREATAS,-2.2635198546748536,Creative Activities at school (WLE)
+missingindicator_GRADE,2.2052575695505605,[MISSING flag] Grade compared to modal grade in country
+ST350Q01JA,-2.1761520250949165,"During COVID closures, how much learned compared to typical week of in person school?"
+ST351Q02JA,2.1404185343506286,"During COVID closures, how often use: Digital textbooks, workbooks, or worksheets"
+ST292Q06JA,2.13495616789624,Agree/disagree: I feel anxious about failing in mathematics.
+ST355Q01JA,2.0866643739205064,"Confident can do in future: Using a learning management system or school learning platform (e.g. Blackboard®, Edmodo®, Moodle®, Google® Classroom™)"
+IC175Q03JA,-2.043837869809764,How often used [digital resources] to: Read or listen to feedback automatically selected for me by an educational software or app
+FL150Q01TA,2.0195179746313863,"Have you learned to manage money in a course: At school, in a subject or course specifically about managing your money"
+ST351Q08JA,-2.0113409544596332,"During COVID closures, how often use: Lessons broadcast over television or radio"
+ST285Q02JA,2.005672922972024,How often: The teacher asked us to explain how we solved a mathematics problem.
+ST293Q01JA,1.9930280709323343,"This school year, how often: I actively participated in group discussions during mathematics class."
+missingindicator_GROSAGR,1.9761324078183822,[MISSING flag] Growth Mindset (WLE)
+IC172Q02JA,1.9748113976200177,Agree/disagree: There are enough digital devices with access to the Internet at my school.
+CREATEFF,-1.9252044617319992,Creative self-efficacy (WLE)
+ST324Q14JA,-1.892878223073456,Agree/disagree: I feel well-prepared for my future path after [the final year of compulsory education].
+MISSSC,-1.8827844868389063,Missing school for more than 3 months
+ST275Q06WA,1.876249348390189,"How often at school: Finding the actual distance between two places on a map with a 1?10,000 scale"
+ST285Q04JA,1.8724863213315568,How often: The teacher asked us to explain our reasoning when solving a mathematics problem.
+ST289Q03WA,-1.8292287571748784,How familiar are you with the following mathematical terms: [Subjunctive scaling]
+missingindicator_SCHSUST,-1.7738635764456636,[MISSING flag] School actions/activities to sustain learning  (WLE)
+ST273Q03JA,1.7471180744297266,How often: The teacher has to wait a long time for students to quiet down.
+ST289Q14JA,1.7320062910327685,How familiar are you with the following mathematical terms: 3-dimensional geometry
+IC170Q05JA,1.7049804086890887,"How often use at school: School portal (to consult timetable, absences, etc.)"
+missingindicator_SOCCON,1.6613612025313327,[MISSING flag] Social Connections: Ease of Communication About Worries and Concerns (WLE)
+ST276Q06JA,-1.6485271469112561,"How often at school: Representing a situation mathematically using variables, symbols, or diagrams"
+missingindicator_ST351Q08JA,-1.6435559180578372,"[MISSING flag] During COVID closures, how often use: Lessons broadcast over television or radio"
+missingindicator_CURIOAGR,1.6302570688314384,[MISSING flag] Curiosity (agreement) (WLE)
+FL164Q08HA,-1.6255675328757209,"In school lessons in last 12 months, have you heard of or learnt about: Diversification"
+WB166Q02HA,1.6234010254730715,How did you feel the last time you attended a mathematics class at school: Challenged
+SCHRISK,-1.5957748572519406,School safety risks (WLE)
+ST276Q08JA,1.5879012689417533,How often at school: Coding/programming computers
+missingindicator_IC174Q10JA,-1.5711671524164905,"[MISSING flag] How often used [digital resources] to: Play digital learning games (e.g. [Atlantis Remixed], [Duolingo®])"
+ST283Q08JA,-1.5306750801421085,How often: The teacher encouraged us to think about how a problem from everyday life could be solved using mathematics.
+ST289Q01WA,1.517830725659198,How familiar are you with the following mathematical terms: Divisor
+ST292Q02JA,1.4924186890226447,Agree/disagree: I get very tense when I have to do mathematics homework.
+ST330Q01WA,1.4910614466746206,"To learn about future study/work, have you: I did an internship."
+FL164Q04HA,1.4846299519852546,"In school lessons in last 12 months, have you heard of or learnt about: Depreciation"
+ST297Q03JA,-1.4581291504346783,[Additional math instruction] received: Internet or computer tutoring with a programme or application
+missingindicator_EXPO21ST,-1.4550811459601511,[MISSING flag] Exposure to Mathematical Reasoning and 21st century mathematics tasks (WLE)
+WB166Q03HA,-1.4433633929524181,How did you feel the last time you attended a mathematics class at school: Nervous or tense
+ST275Q09WA,-1.4365511476996426,How often at school: Solving an equation like 3x+5=17
+ST351Q01JA,1.4362141204254313,"During COVID closures, how often use: Paper textbooks, workbooks, or worksheets"
+IC184Q02JA,-1.4323747534359583,How often: I use [digital resources] to solve equations.
+ST354Q05JA,-1.4041642364426272,"During COVID closures, agree/disagree: I was motivated to learn."
+missingindicator_ST275Q05WA,-1.4037842361142567,[MISSING flag] How often at school: Solving an equation like 6x[sup]2[/sup]+5 = 29
+ST348Q01JA,1.3963606030115499,"During COVID closures, how often: Sent you learning materials to study on your own"
+FL164Q01HA,1.3852918072025138,"In school lessons in last 12 months, have you heard of or learnt about: Interest payment"
+missingindicator_ST351Q02JA,-1.3122259353747332,"[MISSING flag] During COVID closures, how often use: Digital textbooks, workbooks, or worksheets"
+ST356Q01JA,1.288895090508328,"Overall, how prepared feel for learning on own if school building closed again for extended period the future?"
+missingindicator_WB166Q02HA,-1.2837343450186904,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Challenged
+ST226Q01JA,-1.2739874608714936,How long have you been enrolled at this school?
+IC173Q02JA,-1.2541655803471632,How often use [digital resources] in lessons in: [Mathematics]
+missingindicator_IC174Q06JA,-1.24391584909183,[MISSING flag] How often used [digital resources] to: Report or share your results from your own experiments or investigations
+missingindicator_ST289Q11WA,-1.217453187551549,[MISSING flag] How familiar are you with the following mathematical terms: [Declarative fraction]
+missingindicator_MATHEASE,-1.2138804039426794,[MISSING flag] Perception of Mathematics as easier than other subjects
+missingindicator_ST296Q04JA,-1.2127655901759473,"[MISSING flag] How much time spent on homework in: Total time for all homework in all subjects, including subjects not listed above"
+IC174Q10JA,-1.2073686677846374,"How often used [digital resources] to: Play digital learning games (e.g. [Atlantis Remixed], [Duolingo®])"
+missingindicator_ST275Q07WA,-1.2041930099475981,[MISSING flag] How often at school: Solving an equation like 2(x+3) = (x+3)(x-3)
+IC176Q07JA,1.1985828352751808,How often used [digital resources] to: Communicate with other students about schoolwork
+IC175Q02JA,-1.1890398367129698,How often used [digital resources] to: Read or listen to feedback sent by other students on my work
+ST275Q08WA,1.1639207953504718,How often at school: Calculating the power consumption of an electronic appliance per week
+missingindicator_ST261Q08JA,1.144934056975199,[MISSING flag] Why miss school for 3+ months: I was sick.
+IC170Q06JA,-1.1384373529517169,"How often use at school: Educational software, games or apps, other learning tools (e.g. [CK-12™] or [Mathalicious®] online support)"
+FL164Q11HA,-1.133540280486111,"In school lessons in last 12 months, have you heard of or learnt about: Pension plan"
+ST289Q07JA,1.1169251742340114,How familiar are you with the following mathematical terms: Linear inequalities
+ST289Q09WA,1.1093253009355217,How familiar are you with the following mathematical terms: Exponential function
+missingindicator_PQMCAR,1.0903712213830927,[MISSING flag] Mathematics Career (WLE)
+FL164Q07HA,-1.0735860900803154,"In school lessons in last 12 months, have you heard of or learnt about: Dividend"
+missingindicator_ST292Q04JA,-1.0511364701780248,[MISSING flag] Agree/disagree: I feel helpless when doing a mathematics problem.
+ST275Q03WA,-1.034398676657075,How often at school: Calculating how many square metres of tiles you need to cover a floor
+missingindicator_ST322Q04JA,-1.0192197468333424,[MISSING flag] How often:  I have my [digital device] open in class so I can take notes or search for information.
+STRESAGR,1.009965572304303,Stress resistance (agreement) (WLE)
+ICTENQ,-1.0060202590312888,Use of ICT in enquiry-based learning activities (WLE)
+missingindicator_ST351Q04JA,-0.9896679295142633,"[MISSING flag] During COVID closures, how often use: Real time lessons by a private tutor on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+EXPWB,-0.98830867919945,Experienced Well-being (Previous Day) (WLE)
+ST348Q07JA,-0.9800529355555897,"During COVID closures, how often: Gave you helpful tips about how to study on your own"
+ST337Q06JA,-0.9645928809755823,"In your school, how often participate in: Publications (e.g. newspaper, [yearbooks], literary magazine)"
+missingindicator_MATHMOT,-0.9624887085199113,[MISSING flag] Motivation to do well in mathematics
+ST276Q03JA,0.9619049403831285,How often at school: Using the concept of statistical variation to make a decision
+ST293Q08JA,0.9579539605246166,"This school year, how often:  I tried to connect new material to what I have learned in previous mathematics lessons."
+ST351Q04JA,-0.9566651605853104,"During COVID closures, how often use: Real time lessons by a private tutor on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+ST285Q07JA,-0.9524614793724914,How often: The teacher encouraged us to think about how to solve mathematics problems in different ways than demonstrated in class.
+missingindicator_IC180Q04JA,-0.9502712498059859,[MISSING flag] Agree/disagree: I discuss the accuracy of online information with my teachers or in class.
+missingindicator_WB166Q03HA,-0.9411185400197833,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Nervous or tense
+missingindicator_ST289Q07JA,-0.9341092076872214,[MISSING flag] How familiar are you with the following mathematical terms: Linear inequalities
+LIFESAT,-0.9225161147241192,Students' Life Satisfaction across Domains (WLE)
+IC176Q02JA,0.9170143114284732,How often used [digital resources] to: Browse the Internet for schoolwork (e.g. for preparing an essay or presentation)
+missingindicator_IC174Q05JA,-0.9135849213241972,[MISSING flag] How often: used [digital resources] to: Analyse data that you have collected yourself (e.g. using [Microsoft® Excel™])
+SOCCON,-0.907716168105931,Social Connections: Ease of Communication About Worries and Concerns (WLE)
+ST273Q07JA,0.8959817896723042,"How often: Students get distracted by other students who are using [digital resources] (e.g. smartphones, websites, apps)."
+ICTFEED,-0.8909452823714258,Support or feedback via ICT  (WLE)
+PQSCHOOL,-0.8853942395218829,School quality (WLE)
+IC172Q01JA,0.8813101809358636,Agree/disagree: There are enough [digital resources] for every student at my school.
+ST351Q07JA,-0.8772989839467581,"During COVID closures, how often use: Recorded lessons or other digital material from other sources (e.g. Khan Academy®, Coursera®)"
+ST352Q01JA,-0.8729938725971116,"During COVID closures, how often problems with: Problems with access to a digital device when I needed it"
+missingindicator_ST292Q03JA,-0.8688274322138252,[MISSING flag] Agree/disagree: I get very nervous doing mathematics problems.
+FL164Q03HA,0.8607368370023013,"In school lessons in last 12 months, have you heard of or learnt about: Exchange rate"
+ST322Q04JA,-0.8577550433787581,How often:  I have my [digital device] open in class so I can take notes or search for information.
+missingindicator_ST226Q01JA,0.8494720074570571,[MISSING flag] How long have you been enrolled at this school?
+missingindicator_COOPAGR,-0.8445864866513652,[MISSING flag] Cooperation (agreement) (WLE)
+IC170Q07JA,0.836875687764098,"How often use at school: A learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+ST261Q05JA,0.8213632326586985,Why miss school for 3+ months: I had to take care of a family member.
+WB162Q08HA,-0.8173181922246469,How easy is it for you to talk to the following people about things that really bother you: Your teachers
+IC184Q03JA,-0.8125230030769628,"How often: I use [digital resources] for simulations and modelling (e.g. [GeoGebra], [NetLogo]), virtual laboratories (e.g. [Labster])."
+ST337Q08JA,0.8013035653811823,"In your school, how often participate in: Computer programming classes/activities"
+missingindicator_ST351Q05JA,-0.7941704184468348,"[MISSING flag] During COVID closures, how often use: Learning material my teachers sent via SMS or WhatsApp™"
+missingindicator_ST330Q01WA,-0.7705641468734217,"[MISSING flag] To learn about future study/work, have you: I did an internship."
+ST324Q12JA,-0.7599405291373399,Agree/disagree: School has helped give me confidence to make decisions.
+IC174Q08JA,-0.7583580134217999,How often used [digital resources] to: Track the progress of your own work projects
+missingindicator_ST351Q07JA,-0.7478866366575958,"[MISSING flag] During COVID closures, how often use: Recorded lessons or other digital material from other sources (e.g. Khan Academy®, Coursera®)"
+missingindicator_IC174Q08JA,-0.741763755200987,[MISSING flag] How often used [digital resources] to: Track the progress of your own work projects
+missingindicator_ST351Q06JA,-0.7395330218736131,"[MISSING flag] During COVID closures, how often use: Recorded lessons or other digital material provided by teachers from my school"
+missingindicator_ST289Q08WA,-0.7343894294995659,[MISSING flag] How familiar are you with the following mathematical terms: Complex number
+ICTSCH,-0.7285679302026341,ICT availability at school  (WLE)
+ST261Q06JA,0.7281183227602407,"Why miss school for 3+ months: I had to help with work at home, the family business, or on the family land."
+ST348Q02JA,0.726259993498299,"During COVID closures, how often: Sent you assignments"
+missingindicator_WB171Q02HA,-0.723492388007004,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Lonely
+missingindicator_ST289Q10WA,-0.7219339644114066,[MISSING flag] How familiar are you with the following mathematical terms: Probability
+ST330Q11WA,0.720771090447585,"To learn about future study/work, have you: I researched information on student financing (e.g. student loans or grants)."
+ST297Q06JA,-0.7143757928875251,[Additional math instruction] received: Small group study or practice (2 to 7 students)
+ST348Q03JA,0.7138290399233317,"During COVID closures, how often: Uploaded material on a learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+ST293Q09JA,-0.7133576810045607,"This school year, how often: I started my work on mathematics assignments right away."
+missingindicator_ST289Q05WA,-0.7093694586295877,[MISSING flag] How familiar are you with the following mathematical terms: Linear equation
+missingindicator_CREATEFF,0.7082291618264217,[MISSING flag] Creative self-efficacy (WLE)
+ST276Q01JA,-0.7056579936989263,"How often at school: Extracting mathematical information from diagrams, graphs, or simulations"
+WB166Q04HA,-0.7055053492793931,How did you feel the last time you attended a mathematics class at school: Motivated or inspired
+missingindicator_ST297Q01JA,0.6937351243632112,[MISSING flag] [Additional math instruction] received: One-on-one tutoring with a person
+ST275Q01WA,0.6870980443244841,How often at school: Working out from a [train timetable] how long it would take to get from one place to another
+missingindicator_ST293Q04JA,-0.6827439163494259,"[MISSING flag] This school year, how often: I gave up when I did not understand the mathematics material that was being taught."
+missingindicator_IC176Q04JA,-0.6759580078428186,[MISSING flag] How often used [digital resources] to: Receive or download assignments or instructions (via [digital resources]) from my teacher
+ST283Q07JA,-0.6755919606643774,How often: The teacher asked us how different topics are connected to a bigger mathematical idea.
+ST285Q01JA,-0.6723533533611582,How often: The teacher asked us to solve mathematics problems without computing anything.
+ST324Q10JA,0.6573348795207412,Agree/disagree: School has done little to prepare me for adult life when I leave school.
+IC175Q01JA,0.6472289222298652,How often used [digital resources] to: Read or listen to feedback sent by my teachers regarding my work and academic results
+IC180Q04JA,-0.6367374849074685,Agree/disagree: I discuss the accuracy of online information with my teachers or in class.
+ST270Q01JA,0.6307832474817756,How often: The teacher shows an interest in every student's learning.
+ST348Q06JA,0.6279884058029567,"During COVID closures, how often: Asked you to submit completed school assignments"
+ST285Q08JA,0.613155391612965,How often: The teacher told us to keep trying even when we face difficulties with a mathematics task.
+ST293Q03JA,0.6039476485292686,"This school year, how often: I put effort into my assignments for mathematics class."
+missingindicator_SISCO,-0.6001473674343224,[MISSING flag] Clear idea about future job
+ST275Q04WA,0.5917211458653215,How often at school: Understanding scientific tables presented in an article
+IC174Q06JA,-0.5729189167555513,How often used [digital resources] to: Report or share your results from your own experiments or investigations
+PSYCHSYM,-0.571201797092743,Psychosomatic Symptoms (WLE)
+ST348Q04JA,-0.5583434812521806,"During COVID closures, how often: Checked in with you to ensure that you were completing your assignments"
+ST354Q08JA,-0.5494469759221202,"During COVID closures, agree/disagree: My teachers were well prepared to provide instruction remotely."
+ST285Q09JA,0.5457324545453328,How often: The teacher taught us to memorize rules and apply them to solve mathematics problems.
+missingindicator_IC176Q06JA,-0.5446831897742417,[MISSING flag] How often used [digital resources] to: Communicate with my teacher
+ISCEDP_254.0,-0.5402996409485846,Levels of education programmes (ISCED 2011) = 254.0
+missingindicator_PERSEVAGR,-0.5361714390302762,[MISSING flag] Perseverance (agreement) (WLE)
+ST351Q05JA,-0.528335835270475,"During COVID closures, how often use: Learning material my teachers sent via SMS or WhatsApp™"
+missingindicator_ST289Q14JA,-0.5275146303207107,[MISSING flag] How familiar are you with the following mathematical terms: 3-dimensional geometry
+missingindicator_IC176Q07JA,-0.5250541408984692,[MISSING flag] How often used [digital resources] to: Communicate with other students about schoolwork
+IC172Q08JA,-0.5235961122032381,Agree/disagree: Teachers at my school have the necessary skills to use digital devices during instruction.
+FL164Q06HA,0.5158524464221281,"In school lessons in last 12 months, have you heard of or learnt about: Return on investment"
+missingindicator_ST324Q14JA,0.5140939668499223,[MISSING flag] Agree/disagree: I feel well-prepared for my future path after [the final year of compulsory education].
+ST337Q05JA,-0.5126899693583169,"In your school, how often participate in: Dramatics, theatre class/activities"
+IC172Q04JA,0.5082322266857118,Agree/disagree: [Digital resources] function properly at my school.
+missingindicator_IC174Q07JA,-0.508118032362148,"[MISSING flag] How often used [digital resources] to: Plan and manage work or projects (e.g. dividing tasks, managing deadlines)"
+ST297Q09JA,0.5074629820108054,[Additional math instruction] received: I do not participate in [additional mathematics instruction]
+ST352Q03JA,-0.49799645412858695,"During COVID closures, how often problems with: Problems with access to school supplies (e.g. paper, pencil)"
+missingindicator_ST289Q03WA,-0.49767492051051926,[MISSING flag] How familiar are you with the following mathematical terms: [Subjunctive scaling]
+COGACMCO,-0.48740124992029765,Cognitive activation in mathematics: Encourage mathematical thinking Version B (WLE)
+ST330Q03WA,0.48671585212476814,"To learn about future study/work, have you: I visited a [job fair]."
+ST335Q07JA,0.4724720270832477,"Agree/disagree: At school, I am given a chance to express my ideas."
+missingindicator_ST292Q05JA,-0.471691298523367,[MISSING flag] Agree/disagree: I worry that I will get poor [marks] in mathematics.
+IC170Q01JA,0.4712695874661981,How often use at school: Desktop or laptop computer
+missingindicator_FAMCON,0.4611260896918255,[MISSING flag] Subjective familiarity with mathematics concepts (WLE)
+ST297Q07JA,-0.4598272538062843,[Additional math instruction] received: Large group study or practice (8 or more students)
+BELONG,-0.45788661151538396,Sense of belonging (WLE)
+ST293Q07JA,-0.4576093381985865,"This school year, how often: I lost interest during mathematics lessons."
+missingindicator_ST289Q09WA,-0.4483782631384582,[MISSING flag] How familiar are you with the following mathematical terms: Exponential function
+missingindicator_ST292Q02JA,-0.4464463117025025,[MISSING flag] Agree/disagree: I get very tense when I have to do mathematics homework.
+missingindicator_ST354Q05JA,-0.44424026062753624,"[MISSING flag] During COVID closures, agree/disagree: I was motivated to learn."
+ICTREG,-0.41305097028699,Views of regulated ICT use in school (WLE)
+missingindicator_ST337Q08JA,-0.38487851812877105,"[MISSING flag] In your school, how often participate in: Computer programming classes/activities"
+missingindicator_EXPOFA,-0.376963440397354,[MISSING flag] Exposure to Formal and Applied Mathematics Tasks (WLE)
+ST283Q09JA,-0.37672722108736506,How often: The teacher explained how different mathematical ideas connect to a larger context.
+ST293Q06JA,-0.36398726778663204,"This school year, how often: I asked questions when I did not understand the mathematics material that was being taught."
+IC174Q04JA,-0.3638845745719211,"How often used [digital resources] to: Collect and record data (e.g. using data loggers, [Microsoft® Access™], [Google® Forms], spreadsheets)"
+SISCO,-0.3615104559687988,Clear idea about future job
+missingindicator_FL150Q02TA,-0.35490279522448964,[MISSING flag] Have you learned to manage money in a course: At school as part of another subject or course
+ST261Q07JA,0.35151546508523573,Why miss school for 3+ months: I had to get work to bring money home.
+IC184Q04JA,-0.3501717877879508,"How often: I use [digital resources] for coding or algorithm activities (e.g. using [Scratch], etc.)"
+missingindicator_ST348Q03JA,-0.3466217073317198,"[MISSING flag] During COVID closures, how often: Uploaded material on a learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+ST296Q01JA,-0.3399963905124334,How much time spent on homework in: Mathematics homework
+ST330Q06WA,-0.3387007553039557,"To learn about future study/work, have you: I completed a questionnaire to find out about my interests and abilities."
+ST276Q10JA,0.3386427155707305,How often at school: Calculating the properties of an irregularly shaped object
+FL164Q12HA,0.3215609313921892,"In school lessons in last 12 months, have you heard of or learnt about: Budget"
+ST283Q05JA,0.31715171346750987,How often: The teacher showed us how some problems that look difficult can be solved more easily by understanding how the number system is organized.
+IC176Q08JA,-0.31136663791546926,How often used [digital resources] to: Search for information on school-related activities or assignments
+missingindicator_RELATST,-0.30960068590556106,[MISSING flag] Quality of student-teacher relationships (WLE)
+ISCEDP_infrequent_sklearn,-0.3060573980386884,Levels of education programmes (ISCED 2011) = infrequent_sklearn
+missingindicator_ST348Q07JA,-0.3035675399653731,"[MISSING flag] During COVID closures, how often: Gave you helpful tips about how to study on your own"
+missingindicator_IC176Q03JA,-0.30191140307474484,[MISSING flag] How often used [digital resources] to: Browse the Internet to follow up lessons (e.g. for finding explanations)
+missingindicator_DURECEC,-0.290759301698022,[MISSING flag] Duration in early childhood education and care
+ST273Q02JA,0.2829727589304142,How often: There is noise and disorder.
+missingindicator_ST352Q03JA,-0.2813011058352123,"[MISSING flag] During COVID closures, how often problems with: Problems with access to school supplies (e.g. paper, pencil)"
+WB165Q01HA,-0.274744890795519,When was the last time you attended a mathematics class at school?
+ST273Q01JA,0.25852558167154505,How often: Students do not listen to what the teacher said.
+missingindicator_ST324Q11JA,-0.2584547259253668,[MISSING flag] Agree/disagree: School has been a waste of time.
+missingindicator_ST330Q06WA,-0.2469499610986986,"[MISSING flag] To learn about future study/work, have you: I completed a questionnaire to find out about my interests and abilities."
+missingindicator_EFFORT1,-0.24237708530235186,[MISSING flag] How much effort did you put into this test? (after cognitive assessment)
+missingindicator_IC170Q05JA,-0.23930193676968023,"[MISSING flag] How often use at school: School portal (to consult timetable, absences, etc.)"
+missingindicator_ST289Q06JA,-0.23543150718749425,[MISSING flag] How familiar are you with the following mathematical terms: Pythagorean theorem
+missingindicator_ST289Q01WA,-0.22864333951546378,[MISSING flag] How familiar are you with the following mathematical terms: Divisor
+ST354Q04JA,0.22447772565322824,"During COVID closures, agree/disagree: I felt anxious about school work."
+missingindicator_ST330Q08WA,-0.22251348906565224,"[MISSING flag] To learn about future study/work, have you: I went to an organised tour in an [ISCED 3-7] institution."
+IC176Q05JA,0.21597103834302667,How often used [digital resources] to: Upload my work (e.g. documents or presentations) to a school portal or another platform to share materials with my teacher and/or students
+missingindicator_ST275Q06WA,0.2091563714164345,"[MISSING flag] How often at school: Finding the actual distance between two places on a map with a 1?10,000 scale"
+WB155Q09HA,0.20755437897461992,How satisfied are you with each of the following: Your relationship with your teachers
+missingindicator_IC172Q04JA,-0.2034475035406532,[MISSING flag] Agree/disagree: [Digital resources] function properly at my school.
+missingindicator_ST330Q07WA,-0.20133954475690613,"[MISSING flag] To learn about future study/work, have you: I researched the internet for information about careers."
+ST324Q13JA,-0.19779304366334827,Agree/disagree: School has taught me things which could be useful in a job.
+missingindicator_ST348Q06JA,-0.1927824365265806,"[MISSING flag] During COVID closures, how often: Asked you to submit completed school assignments"
+missingindicator_ST275Q09WA,-0.18361114035715476,[MISSING flag] How often at school: Solving an equation like 3x+5=17
+missingindicator_ST348Q01JA,-0.18337425730210474,"[MISSING flag] During COVID closures, how often: Sent you learning materials to study on your own"
+missingindicator_ST330Q03WA,-0.1833017566750741,"[MISSING flag] To learn about future study/work, have you: I visited a [job fair]."
+missingindicator_ST330Q04WA,-0.17864940085139805,"[MISSING flag] To learn about future study/work, have you: I spoke to a [career advisor] at my school."
+missingindicator_ST348Q05JA,-0.17632788697770163,"[MISSING flag] During COVID closures, how often: Offered live virtual classes on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+ST270Q04JA,0.1739487187476017,How often: The teacher continues teaching until the students understand.
+ST337Q02JA,0.1676555315898068,"In your school, how often participate in: Creative writing classes/activities"
+missingindicator_FEELSAFE,0.16367329342876652,[MISSING flag] Feeling safe (WLE)
+ANXMAT,-0.15965245723822744,Mathematics Anxiety (WLE)
+ST283Q06JA,-0.1594447388445012,How often: The teacher gave problems from everyday life involving numbers and asked us to make a decision about the situation.
+ST292Q05JA,0.1589332516585373,Agree/disagree: I worry that I will get poor [marks] in mathematics.
+ST261Q11JA,-0.15122543654587012,"Why miss school for 3+ months: School was closed because of a natural disaster (e.g. flood, earthquake)."
+ST330Q04WA,0.1472121283532109,"To learn about future study/work, have you: I spoke to a [career advisor] at my school."
+ST261Q03JA,-0.14493328995938712,Why miss school for 3+ months: I was pregnant.
+IC172Q03JA,-0.1406857540216033,Agree/disagree: The school's Internet speed is sufficient.
+missingindicator_ST351Q03JA,-0.13749265305155725,"[MISSING flag] During COVID closures, how often use: Real-time lessons by a teacher from my school on a video communication program (e.g. ZoomTM, SkypeTM, Google® Meet™, Microsoft® Teams)"
+missingindicator_ST355Q01JA,-0.13389757532535188,"[MISSING flag] Confident can do in future: Using a learning management system or school learning platform (e.g. Blackboard®, Edmodo®, Moodle®, Google® Classroom™)"
+missingindicator_ST330Q02WA,-0.11645248073876434,"[MISSING flag] To learn about future study/work, have you: I attended [job shadowing or work-site visits]."
+missingindicator_ST324Q13JA,-0.11232143471472379,[MISSING flag] Agree/disagree: School has taught me things which could be useful in a job.
+missingindicator_ST348Q08JA,-0.11128327408739346,"[MISSING flag] During COVID closures, how often: Checked in with you to ask how you were feeling"
+WB171Q04HA,-0.10649693636922385,Now think of the last time you had a break between classes at school: How did you feel: Full of energy
+ST296Q04JA,0.10519308102731927,"How much time spent on homework in: Total time for all homework in all subjects, including subjects not listed above"
+missingindicator_ST285Q08JA,-0.10406419402927554,[MISSING flag] How often: The teacher told us to keep trying even when we face difficulties with a mathematics task.
+ST293Q02JA,0.10330737567630237,"This school year, how often: I paid attention when my mathematics teacher was speaking."
+missingindicator_ST356Q01JA,0.10093811166730042,"[MISSING flag] Overall, how prepared feel for learning on own if school building closed again for extended period the future?"
+missingindicator_ST352Q04JA,-0.09764000897709202,"[MISSING flag] During COVID closures, how often problems with: Problems with finding a quiet place to study"
+missingindicator_ST283Q04JA,-0.09449605376710893,[MISSING flag] How often: The teacher taught us how to use mathematical logic when approaching new situations.
+IC176Q03JA,-0.09324233422922362,How often used [digital resources] to: Browse the Internet to follow up lessons (e.g. for finding explanations)
+missingindicator_ST276Q08JA,-0.08937822847791863,[MISSING flag] How often at school: Coding/programming computers
+ST293Q05JA,-0.08905088239642413,"This school year, how often: I made time to learn the material for mathematics class."
+ST261Q04JA,0.08707237930636429,Why miss school for 3+ months: I could not reach school because of transportation problems.
+missingindicator_ST276Q03JA,0.0868164702793019,[MISSING flag] How often at school: Using the concept of statistical variation to make a decision
+ST324Q11JA,0.08620014886774581,Agree/disagree: School has been a waste of time.
+missingindicator_ST330Q09WA,-0.08177792382939406,"[MISSING flag] To learn about future study/work, have you: I researched the internet for information about [ISCED 3-7] programmes."
+IC170Q04JA,-0.0787638375378802,How often use at school: Internet access (except on smartphones)
+ST354Q07JA,0.07817902477562437,"During COVID closures, agree/disagree: I improved my skills in using digital devices for learning purposes."
+FL174Q01JA,-0.07760682769201832,Encountered these during: During your mathematics class
+missingindicator_ST352Q07JA,-0.07631724054664017,"[MISSING flag] During COVID closures, how often problems with: Problems with understanding my school assignments"
+missingindicator_ST285Q05JA,-0.07550511265679445,[MISSING flag] How often: The teacher asked us to defend our answer to a mathematics problem.
+missingindicator_ST283Q05JA,-0.07352423972396774,[MISSING flag] How often: The teacher showed us how some problems that look difficult can be solved more easily by understanding how the number system is organized.
+missingindicator_ST261Q02JA,0.06955226125034315,"[MISSING flag] Why miss school for 3+ months: I was suspended for something (e.g. violence, aggression, use of drugs, drug dealing)."
+missingindicator_ST354Q03JA,-0.06869745784050776,"[MISSING flag] During COVID closures, agree/disagree: My teachers were available when I needed help (e.g. through virtual office hours, email, chat)."
+IC174Q01JA,-0.06833755004255938,"How often used [digital resources] to: Create a multi-media presentation with pictures, sound or video"
+missingindicator_ST275Q08WA,-0.0552674441310954,[MISSING flag] How often at school: Calculating the power consumption of an electronic appliance per week
+ST354Q06JA,0.05125987647714029,"During COVID closures, agree/disagree: I fell behind in my school work."
+ST276Q05JA,0.04969300065324635,How often at school: Identifying constraints and assumptions behind mathematical modelling
+ST330Q09WA,-0.049131513278204995,"To learn about future study/work, have you: I researched the internet for information about [ISCED 3-7] programmes."
+ST276Q02JA,-0.045289313127237704,How often at school: Interpreting mathematical solutions in the context of a real-life challenge
+ST337Q07JA,0.042238790229304615,"In your school, how often participate in: Science [club]"
+ST335Q06JA,-0.04150603405739136,Agree/disagree: My teachers encourage me to come up with original answers.
+IC172Q09JA,0.03597022412422913,Agree/disagree: Teachers at my school are willing to use [digital resources] for teaching.
+missingindicator_ST289Q02JA,-0.03482236713241936,[MISSING flag] How familiar are you with the following mathematical terms: Area of a circle
+missingindicator_IC176Q02JA,-0.028769137919481356,[MISSING flag] How often used [digital resources] to: Browse the Internet for schoolwork (e.g. for preparing an essay or presentation)
+missingindicator_IC172Q06JA,-0.027307789810452773,[MISSING flag] Agree/disagree: Digital learning resources available at my school make learning interesting.
+ST283Q03JA,0.025990038719152803,How often: The teacher encouraged us to 'think mathematically'.
+BULLIED,0.025192240745195715,Being bullied (WLE)
+IC184Q01JA,0.02219798360685287,How often: I use [digital resources] for simple calculations.
+WB155Q10HA,0.021855883848977332,How satisfied are you with each of the following: Your life at school
+FL150Q02TA,-0.013200316071354782,Have you learned to manage money in a course: At school as part of another subject or course
+missingindicator_ST354Q04JA,-0.011722539543045973,"[MISSING flag] During COVID closures, agree/disagree: I felt anxious about school work."
+missingindicator_IC176Q08JA,-0.007629172810168042,[MISSING flag] How often used [digital resources] to: Search for information on school-related activities or assignments
+MATHPERS,-0.0062947668798761635,Effort and Persistence in Mathematics  (WLE)
+MATHMOT,0.005217465176060805,Motivation to do well in mathematics
+missingindicator_ST324Q10JA,-0.0025804015232627313,[MISSING flag] Agree/disagree: School has done little to prepare me for adult life when I leave school.
+missingindicator_ST297Q05JA,1.491112854185204e-05,[MISSING flag] [Additional math instruction] received: Video-recorded instruction by a person
+missingindicator_ICTQUAL,-0.0,[MISSING flag] Quality of access to ICT (WLE)
+missingindicator_WB166Q04HA,-0.0,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Motivated or inspired
+missingindicator_WB171Q01HA,0.0,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Happy
+missingindicator_WB171Q04HA,-0.0,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Full of energy
+missingindicator_WB171Q03HA,-0.0,[MISSING flag] Now think of the last time you had a break between classes at school: How did you feel: Nervous or tense
+ISCEDP_244.0,-0.0,Levels of education programmes (ISCED 2011) = 244.0
+ISCEDP_341.0,0.0,Levels of education programmes (ISCED 2011) = 341.0
+ST261Q01JA,0.0,Why miss school for 3+ months: I was bored.
+missingindicator_WB031Q01NA,-0.0,"[MISSING flag] This school year, on average, on how many days do you attend physical education classes each week?"
+ST276Q09JA,0.0,"How often at school: Working with computer mathematics systems (e.g. spreadsheets, programming software, graphing calculators)"
+missingindicator_ST273Q06JA,-0.0,"[MISSING flag] How often: Students get distracted by using [digital resources] (e.g. smartphones, websites, apps)."
+missingindicator_ST270Q02JA,0.0,[MISSING flag] How often: The teacher gives extra help when students need it.
+missingindicator_ST273Q07JA,-0.0,"[MISSING flag] How often: Students get distracted by other students who are using [digital resources] (e.g. smartphones, websites, apps)."
+missingindicator_ST270Q03JA,0.0,[MISSING flag] How often: The teacher helps students with their learning.
+missingindicator_ST270Q04JA,0.0,[MISSING flag] How often: The teacher continues teaching until the students understand.
+missingindicator_ST276Q09JA,-0.0,"[MISSING flag] How often at school: Working with computer mathematics systems (e.g. spreadsheets, programming software, graphing calculators)"
+missingindicator_ST276Q10JA,-0.0,[MISSING flag] How often at school: Calculating the properties of an irregularly shaped object
+missingindicator_ST285Q09JA,-0.0,[MISSING flag] How often: The teacher taught us to memorize rules and apply them to solve mathematics problems.
+missingindicator_ST283Q01JA,-0.0,[MISSING flag] How often: The teacher asked us to think of problems from everyday life that could be solved with new mathematics knowledge we learned.
+missingindicator_ST283Q02JA,-0.0,[MISSING flag] How often: The teacher showed us how mathematics can be useful in our everyday lives.
+missingindicator_ST283Q03JA,-0.0,[MISSING flag] How often: The teacher encouraged us to 'think mathematically'.
+missingindicator_ST283Q06JA,-0.0,[MISSING flag] How often: The teacher gave problems from everyday life involving numbers and asked us to make a decision about the situation.
+missingindicator_ICTAVSCH,0.0,[MISSING flag] Availability and Usage of ICT at School
+ST261Q09JA,0.0,Why miss school for 3+ months: I did not feel safe at school.
+ST261Q10JA,0.0,Why miss school for 3+ months: I could not pay [school fees].
+missingindicator_IC176Q05JA,-0.0,[MISSING flag] How often used [digital resources] to: Upload my work (e.g. documents or presentations) to a school portal or another platform to share materials with my teacher and/or students
+missingindicator_IC174Q09JA,-0.0,"[MISSING flag] How often used [digital resources] to: Collaborate with other students to create digital content (e.g. presentation, etc.)"
+missingindicator_ICTSCH,-0.0,[MISSING flag] ICT availability at school  (WLE)
+ST351Q06JA,-0.0,"During COVID closures, how often use: Recorded lessons or other digital material provided by teachers from my school"
+ST352Q02JA,-0.0,"During COVID closures, how often problems with: Problems with Internet access"
+ST261Q08JA,0.0,Why miss school for 3+ months: I was sick.
+missingindicator_ICTENQ,0.0,[MISSING flag] Use of ICT in enquiry-based learning activities (WLE)
+missingindicator_ICTREG,-0.0,[MISSING flag] Views of regulated ICT use in school (WLE)
+missingindicator_ST285Q03JA,0.0,[MISSING flag] How often: The teacher asked us to explain what assumptions we were making when solving a mathematics problem.
+missingindicator_ST276Q01JA,-0.0,"[MISSING flag] How often at school: Extracting mathematical information from diagrams, graphs, or simulations"
+IC170Q03JA,0.0,"How often use at school: [Tablet device] (e.g. [iPad®], [Galaxy Book®],) or [e-book reader] (e.g. [Amazon Kindle™], [Kobo®])"
+IC170Q02JA,0.0,How often use at school: Smartphone (i.e. mobile phone with internet access)
+FL164Q16HA,-0.0,"In school lessons in last 12 months, have you heard of or learnt about: Income tax"
+FL164Q13HA,0.0,"In school lessons in last 12 months, have you heard of or learnt about: Wage"
+missingindicator_ST275Q03WA,-0.0,[MISSING flag] How often at school: Calculating how many square metres of tiles you need to cover a floor
+missingindicator_ST285Q04JA,0.0,[MISSING flag] How often: The teacher asked us to explain our reasoning when solving a mathematics problem.
+missingindicator_ST273Q03JA,-0.0,[MISSING flag] How often: The teacher has to wait a long time for students to quiet down.
+ST276Q04JA,-0.0,How often at school: Identifying mathematical aspects of a real-world problem
+ST276Q07JA,0.0,How often at school: Evaluating the significance of observed patterns in data
+missingindicator_ST276Q02JA,-0.0,[MISSING flag] How often at school: Interpreting mathematical solutions in the context of a real-life challenge
+missingindicator_ST276Q04JA,-0.0,[MISSING flag] How often at school: Identifying mathematical aspects of a real-world problem
+missingindicator_ST275Q04WA,0.0,[MISSING flag] How often at school: Understanding scientific tables presented in an article
+missingindicator_ST285Q07JA,-0.0,[MISSING flag] How often: The teacher encouraged us to think about how to solve mathematics problems in different ways than demonstrated in class.
+missingindicator_ST285Q06JA,-0.0,[MISSING flag] How often: The teacher asked us to think about how new and old mathematics topics were related.
+missingindicator_ST276Q07JA,0.0,[MISSING flag] How often at school: Evaluating the significance of observed patterns in data
+missingindicator_ST276Q06JA,-0.0,"[MISSING flag] How often at school: Representing a situation mathematically using variables, symbols, or diagrams"
+missingindicator_ST276Q05JA,-0.0,[MISSING flag] How often at school: Identifying constraints and assumptions behind mathematical modelling
+SCHSUST,-0.0,School actions/activities to sustain learning  (WLE)
+FL164Q02HA,0.0,"In school lessons in last 12 months, have you heard of or learnt about: Compound interest"
+PERSEVAGR,-0.0,Perseverance (agreement) (WLE)
+ST335Q03JA,0.0,Agree/disagree: The activities we do in my classes help me think about new ways to solve problems.
+ST335Q05JA,0.0,Agree/disagree: My mathematics assignments require me to come up with different solutions for a problem.
+ST337Q01JA,-0.0,"In your school, how often participate in: Art classes/activities (e.g. painting, drawing)"
+missingindicator_ST293Q01JA,-0.0,"[MISSING flag] This school year, how often: I actively participated in group discussions during mathematics class."
+missingindicator_ST293Q02JA,0.0,"[MISSING flag] This school year, how often: I paid attention when my mathematics teacher was speaking."
+missingindicator_ST293Q03JA,-0.0,"[MISSING flag] This school year, how often: I put effort into my assignments for mathematics class."
+missingindicator_ST293Q05JA,0.0,"[MISSING flag] This school year, how often: I made time to learn the material for mathematics class."
+missingindicator_ST293Q06JA,-0.0,"[MISSING flag] This school year, how often: I asked questions when I did not understand the mathematics material that was being taught."
+missingindicator_ST273Q02JA,0.0,[MISSING flag] How often: There is noise and disorder.
+missingindicator_ST275Q02WA,-0.0,[MISSING flag] How often at school: Calculating how much more expensive a computer would be after adding tax
+missingindicator_ST337Q07JA,0.0,"[MISSING flag] In your school, how often participate in: Science [club]"
+missingindicator_ST293Q07JA,-0.0,"[MISSING flag] This school year, how often: I lost interest during mathematics lessons."
+missingindicator_ST292Q01JA,-0.0,[MISSING flag] Agree/disagree: I often worry that it will be difficult for me in mathematics classes.
+missingindicator_ST293Q08JA,0.0,"[MISSING flag] This school year, how often:  I tried to connect new material to what I have learned in previous mathematics lessons."
+missingindicator_ST292Q06JA,-0.0,[MISSING flag] Agree/disagree: I feel anxious about failing in mathematics.
+missingindicator_ST297Q06JA,0.0,[MISSING flag] [Additional math instruction] received: Small group study or practice (2 to 7 students)
+missingindicator_ST297Q07JA,0.0,[MISSING flag] [Additional math instruction] received: Large group study or practice (8 or more students)
+missingindicator_ST293Q09JA,-0.0,"[MISSING flag] This school year, how often: I started my work on mathematics assignments right away."
+missingindicator_ST335Q01JA,0.0,[MISSING flag] Agree/disagree: My teachers give me enough time to come up with creative solutions on assignments.
+missingindicator_ST335Q02JA,0.0,[MISSING flag] Agree/disagree: My teachers value students' creativity.
+missingindicator_ST289Q04JA,-0.0,[MISSING flag] How familiar are you with the following mathematical terms: Congruent figures
+missingindicator_ST348Q02JA,-0.0,"[MISSING flag] During COVID closures, how often: Sent you assignments"
+missingindicator_ST348Q04JA,-0.0,"[MISSING flag] During COVID closures, how often: Checked in with you to ensure that you were completing your assignments"
+missingindicator_ST335Q03JA,-0.0,[MISSING flag] Agree/disagree: The activities we do in my classes help me think about new ways to solve problems.
+missingindicator_ST335Q05JA,0.0,[MISSING flag] Agree/disagree: My mathematics assignments require me to come up with different solutions for a problem.
+missingindicator_ST297Q09JA,0.0,[MISSING flag] [Additional math instruction] received: I do not participate in [additional mathematics instruction]
+missingindicator_ST335Q06JA,0.0,[MISSING flag] Agree/disagree: My teachers encourage me to come up with original answers.
+missingindicator_ST335Q07JA,0.0,"[MISSING flag] Agree/disagree: At school, I am given a chance to express my ideas."
+missingindicator_ST337Q02JA,-0.0,"[MISSING flag] In your school, how often participate in: Creative writing classes/activities"
+missingindicator_ST337Q01JA,0.0,"[MISSING flag] In your school, how often participate in: Art classes/activities (e.g. painting, drawing)"
+missingindicator_ST337Q04JA,-0.0,"[MISSING flag] In your school, how often participate in: Debate [club]"
+missingindicator_ST283Q07JA,-0.0,[MISSING flag] How often: The teacher asked us how different topics are connected to a bigger mathematical idea.
+missingindicator_ST283Q08JA,-0.0,[MISSING flag] How often: The teacher encouraged us to think about how a problem from everyday life could be solved using mathematics.
+missingindicator_ST283Q09JA,-0.0,[MISSING flag] How often: The teacher explained how different mathematical ideas connect to a larger context.
+missingindicator_ST275Q01WA,-0.0,[MISSING flag] How often at school: Working out from a [train timetable] how long it would take to get from one place to another
+ST297Q05JA,0.0,[Additional math instruction] received: Video-recorded instruction by a person
+missingindicator_IC175Q01JA,-0.0,[MISSING flag] How often used [digital resources] to: Read or listen to feedback sent by my teachers regarding my work and academic results
+missingindicator_IC175Q02JA,-0.0,[MISSING flag] How often used [digital resources] to: Read or listen to feedback sent by other students on my work
+missingindicator_IC175Q03JA,-0.0,[MISSING flag] How often used [digital resources] to: Read or listen to feedback automatically selected for me by an educational software or app
+missingindicator_IC175Q05JA,-0.0,[MISSING flag] How often used [digital resources] to: Work on drill and practice exercises using an educational software or app
+missingindicator_IC176Q01JA,-0.0,[MISSING flag] How often used [digital resources] to: See my grades or results from specific assignments (e.g. homework or tests)
+missingindicator_ICTFEED,0.0,[MISSING flag] Support or feedback via ICT  (WLE)
+EXPO21ST,-0.0,Exposure to Mathematical Reasoning and 21st century mathematics tasks (WLE)
+EXPOFA,-0.0,Exposure to Formal and Applied Mathematics Tasks (WLE)
+COGACRCO,-0.0,Cognitive activation in mathematics: Foster reasoning Version B (WLE)
+DISCLIM,0.0,Disciplinary climate in mathematics (WLE)
+EMPATAGR,-0.0,Empathy (agreement) (WLE)
+ST330Q02WA,0.0,"To learn about future study/work, have you: I attended [job shadowing or work-site visits]."
+ST337Q04JA,0.0,"In your school, how often participate in: Debate [club]"
+ST337Q03JA,0.0,"In your school, how often participate in: Music classes/activities (e.g. chorus, band)"
+missingindicator_ST337Q03JA,-0.0,"[MISSING flag] In your school, how often participate in: Music classes/activities (e.g. chorus, band)"
+missingindicator_ST337Q06JA,-0.0,"[MISSING flag] In your school, how often participate in: Publications (e.g. newspaper, [yearbooks], literary magazine)"
+missingindicator_ST337Q05JA,-0.0,"[MISSING flag] In your school, how often participate in: Dramatics, theatre class/activities"
+IC172Q05JA,-0.0,Agree/disagree: [Digital resources] are easily accessible within the classroom.
+WB171Q03HA,-0.0,Now think of the last time you had a break between classes at school: How did you feel: Nervous or tense
+missingindicator_ST285Q02JA,0.0,[MISSING flag] How often: The teacher asked us to explain how we solved a mathematics problem.
+IC172Q07JA,0.0,Agree/disagree: The school provides sufficient technical support to help students in their use of [digital resources].
+WB166Q01HA,0.0,How did you feel the last time you attended a mathematics class at school: Bored
+missingindicator_ST350Q01JA,0.0,"[MISSING flag] During COVID closures, how much learned compared to typical week of in person school?"
+missingindicator_ST351Q01JA,-0.0,"[MISSING flag] During COVID closures, how often use: Paper textbooks, workbooks, or worksheets"
+IC174Q09JA,0.0,"How often used [digital resources] to: Collaborate with other students to create digital content (e.g. presentation, etc.)"
+IC175Q05JA,0.0,How often used [digital resources] to: Work on drill and practice exercises using an educational software or app
+IC176Q01JA,0.0,How often used [digital resources] to: See my grades or results from specific assignments (e.g. homework or tests)
+ST289Q08WA,-0.0,How familiar are you with the following mathematical terms: Complex number
+missingindicator_ST261Q04JA,0.0,[MISSING flag] Why miss school for 3+ months: I could not reach school because of transportation problems.
+missingindicator_ST261Q05JA,0.0,[MISSING flag] Why miss school for 3+ months: I had to take care of a family member.
+missingindicator_ST261Q06JA,0.0,"[MISSING flag] Why miss school for 3+ months: I had to help with work at home, the family business, or on the family land."
+missingindicator_ST261Q07JA,0.0,[MISSING flag] Why miss school for 3+ months: I had to get work to bring money home.
+missingindicator_ST261Q09JA,0.0,[MISSING flag] Why miss school for 3+ months: I did not feel safe at school.
+IC172Q06JA,-0.0,Agree/disagree: Digital learning resources available at my school make learning interesting.
+missingindicator_ST330Q11WA,-0.0,"[MISSING flag] To learn about future study/work, have you: I researched information on student financing (e.g. student loans or grants)."
+missingindicator_ST285Q01JA,0.0,[MISSING flag] How often: The teacher asked us to solve mathematics problems without computing anything.
+WB171Q01HA,0.0,Now think of the last time you had a break between classes at school: How did you feel: Happy
+WB171Q02HA,0.0,Now think of the last time you had a break between classes at school: How did you feel: Lonely
+missingindicator_ST273Q01JA,0.0,[MISSING flag] How often: Students do not listen to what the teacher said.
+missingindicator_ST296Q01JA,0.0,[MISSING flag] How much time spent on homework in: Mathematics homework
+missingindicator_ST059Q01TA,-0.0,[MISSING flag] Number of [class periods] per week in mathematics
+missingindicator_ST261Q11JA,0.0,"[MISSING flag] Why miss school for 3+ months: School was closed because of a natural disaster (e.g. flood, earthquake)."
+missingindicator_ST261Q10JA,0.0,[MISSING flag] Why miss school for 3+ months: I could not pay [school fees].
+ST330Q07WA,0.0,"To learn about future study/work, have you: I researched the internet for information about careers."
+ST352Q04JA,0.0,"During COVID closures, how often problems with: Problems with finding a quiet place to study"
+missingindicator_ST352Q01JA,-0.0,"[MISSING flag] During COVID closures, how often problems with: Problems with access to a digital device when I needed it"
+missingindicator_ST354Q02JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I enjoyed learning by myself."
+missingindicator_ST354Q06JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I fell behind in my school work."
+missingindicator_ST354Q07JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I improved my skills in using digital devices for learning purposes."
+missingindicator_ST354Q08JA,0.0,"[MISSING flag] During COVID closures, agree/disagree: My teachers were well prepared to provide instruction remotely."
+missingindicator_ST354Q09JA,-0.0,"[MISSING flag] During COVID closures, agree/disagree: I was well prepared to learn on my own."
+ST330Q08WA,-0.0,"To learn about future study/work, have you: I went to an organised tour in an [ISCED 3-7] institution."
+missingindicator_SCHRISK,0.0,[MISSING flag] School safety risks (WLE)
+missingindicator_ST352Q02JA,-0.0,"[MISSING flag] During COVID closures, how often problems with: Problems with Internet access"
+missingindicator_MISSSC,0.0,[MISSING flag] Missing school for more than 3 months
+missingindicator_ANXMAT,-0.0,[MISSING flag] Mathematics Anxiety (WLE)
+missingindicator_COGACRCO,-0.0,[MISSING flag] Cognitive activation in mathematics: Foster reasoning Version B (WLE)
+ST283Q04JA,-0.0,How often: The teacher taught us how to use mathematical logic when approaching new situations.
+ST275Q02WA,-0.0,How often at school: Calculating how much more expensive a computer would be after adding tax
+missingindicator_MATHPREF,-0.0,[MISSING flag] Preference of Math over other core subjects
+missingindicator_BSMJ,-0.0,[MISSING flag] Expected occupation status (free response)- 4 digits
+ST283Q01JA,-0.0,How often: The teacher asked us to think of problems from everyday life that could be solved with new mathematics knowledge we learned.
+missingindicator_BULLIED,-0.0,[MISSING flag] Being bullied (WLE)
+RELATST,0.0,Quality of student-teacher relationships (WLE)
+missingindicator_FL164Q02HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Compound interest"
+missingindicator_FL164Q03HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Exchange rate"
+ST335Q01JA,-0.0,Agree/disagree: My teachers give me enough time to come up with creative solutions on assignments.
+missingindicator_ST324Q12JA,-0.0,[MISSING flag] Agree/disagree: School has helped give me confidence to make decisions.
+missingindicator_STUDYHMW,-0.0,[MISSING flag] Studying for school or homework before or after school
+missingindicator_ST349Q01JA,0.0,"[MISSING flag] During COVID closures, which of the following digital devices did you use most often for your school work?"
+ST354Q02JA,0.0,"During COVID closures, agree/disagree: I enjoyed learning by myself."
+ST352Q07JA,0.0,"During COVID closures, how often problems with: Problems with understanding my school assignments"
+ST335Q02JA,-0.0,Agree/disagree: My teachers value students' creativity.
+ST354Q03JA,0.0,"During COVID closures, agree/disagree: My teachers were available when I needed help (e.g. through virtual office hours, email, chat)."
+missingindicator_ASSERAGR,0.0,[MISSING flag] Assertiveness (agreement) (WLE)
+ST354Q09JA,0.0,"During COVID closures, agree/disagree: I was well prepared to learn on my own."
+EFFORT1,0.0,How much effort did you put into this test? (after cognitive assessment)
+missingindicator_FL164Q04HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Depreciation"
+missingindicator_IC170Q01JA,-0.0,[MISSING flag] How often use at school: Desktop or laptop computer
+missingindicator_IC170Q02JA,-0.0,[MISSING flag] How often use at school: Smartphone (i.e. mobile phone with internet access)
+missingindicator_IC170Q03JA,-0.0,"[MISSING flag] How often use at school: [Tablet device] (e.g. [iPad®], [Galaxy Book®],) or [e-book reader] (e.g. [Amazon Kindle™], [Kobo®])"
+missingindicator_IC170Q04JA,-0.0,[MISSING flag] How often use at school: Internet access (except on smartphones)
+missingindicator_IC170Q06JA,-0.0,"[MISSING flag] How often use at school: Educational software, games or apps, other learning tools (e.g. [CK-12™] or [Mathalicious®] online support)"
+missingindicator_EMOCOAGR,0.0,[MISSING flag] Emotional control (agreement) (WLE)
+missingindicator_TEACHSUP,0.0,[MISSING flag] Mathematics Teacher Support (WLE)
+missingindicator_FL174Q01JA,0.0,[MISSING flag] Encountered these during: During your mathematics class
+missingindicator_CREATAS,-0.0,[MISSING flag] Creative Activities at school (WLE)
+missingindicator_FCFMLRTY,-0.0,[MISSING flag] Familiarity with concepts of finance
+missingindicator_EXPWB,-0.0,[MISSING flag] Experienced Well-being (Previous Day) (WLE)
+missingindicator_PQSCHOOL,0.0,[MISSING flag] School quality (WLE)
+missingindicator_FL150Q01TA,-0.0,"[MISSING flag] Have you learned to manage money in a course: At school, in a subject or course specifically about managing your money"
+missingindicator_FL164Q01HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Interest payment"
+missingindicator_IC172Q07JA,-0.0,[MISSING flag] Agree/disagree: The school provides sufficient technical support to help students in their use of [digital resources].
+missingindicator_IC172Q08JA,-0.0,[MISSING flag] Agree/disagree: Teachers at my school have the necessary skills to use digital devices during instruction.
+missingindicator_IC172Q09JA,-0.0,[MISSING flag] Agree/disagree: Teachers at my school are willing to use [digital resources] for teaching.
+missingindicator_IC173Q02JA,-0.0,[MISSING flag] How often use [digital resources] in lessons in: [Mathematics]
+missingindicator_IC173Q04JA,-0.0,"[MISSING flag] How often use [digital resources] in lessons in: [Computer science], [information technology], [informatics] or similar lessons."
+missingindicator_IC174Q01JA,-0.0,"[MISSING flag] How often used [digital resources] to: Create a multi-media presentation with pictures, sound or video"
+missingindicator_IC174Q02JA,-0.0,"[MISSING flag] How often used [digital resources] to: Write or edit text for a school assignment (e.g. using [Google® Docs™], [Microsoft® Word])"
+missingindicator_IC170Q07JA,-0.0,"[MISSING flag] How often use at school: A learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+missingindicator_IC172Q01JA,-0.0,[MISSING flag] Agree/disagree: There are enough [digital resources] for every student at my school.
+missingindicator_CREATSCH,0.0,[MISSING flag] Creative school and class environment (WLE)
+missingindicator_FL164Q06HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Return on investment"
+missingindicator_IC174Q04JA,-0.0,"[MISSING flag] How often used [digital resources] to: Collect and record data (e.g. using data loggers, [Microsoft® Access™], [Google® Forms], spreadsheets)"
+missingindicator_IC174Q03JA,-0.0,"[MISSING flag] How often used [digital resources] to: Find information online about real-world problems or phenomena (e.g. climate change, oil spills, measuring the height of a building)"
+missingindicator_IC172Q02JA,-0.0,[MISSING flag] Agree/disagree: There are enough digital devices with access to the Internet at my school.
+missingindicator_IC172Q05JA,-0.0,[MISSING flag] Agree/disagree: [Digital resources] are easily accessible within the classroom.
+missingindicator_IC172Q03JA,-0.0,[MISSING flag] Agree/disagree: The school's Internet speed is sufficient.
+missingindicator_ST261Q01JA,0.0,[MISSING flag] Why miss school for 3+ months: I was bored.
+missingindicator_ST261Q03JA,0.0,[MISSING flag] Why miss school for 3+ months: I was pregnant.
+ICTQUAL,-0.0,Quality of access to ICT (WLE)
+ICTSUBJ,0.0,Subject-related ICT Use During Lessons (WLE)
+WB155Q03HA,-0.0,How satisfied are you with each of the following: What you learn at school
+IC174Q07JA,-0.0,"How often used [digital resources] to: Plan and manage work or projects (e.g. dividing tasks, managing deadlines)"
+missingindicator_FL164Q07HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Dividend"
+missingindicator_FL164Q08HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Diversification"
+missingindicator_FL164Q11HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Pension plan"
+missingindicator_FL164Q12HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Budget"
+missingindicator_FL164Q13HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Wage"
+missingindicator_FL164Q16HA,-0.0,"[MISSING flag] In school lessons in last 12 months, have you heard of or learnt about: Income tax"
+missingindicator_IC184Q04JA,-0.0,"[MISSING flag] How often: I use [digital resources] for coding or algorithm activities (e.g. using [Scratch], etc.)"
+missingindicator_WB162Q08HA,0.0,[MISSING flag] How easy is it for you to talk to the following people about things that really bother you: Your teachers
+ST270Q03JA,-0.0,How often: The teacher helps students with their learning.
+ST285Q03JA,0.0,How often: The teacher asked us to explain what assumptions we were making when solving a mathematics problem.
+ST285Q05JA,0.0,How often: The teacher asked us to defend our answer to a mathematics problem.
+ST285Q06JA,-0.0,How often: The teacher asked us to think about how new and old mathematics topics were related.
+missingindicator_IC184Q01JA,-0.0,[MISSING flag] How often: I use [digital resources] for simple calculations.
+missingindicator_IC184Q02JA,-0.0,[MISSING flag] How often: I use [digital resources] to solve equations.
+ST273Q06JA,-0.0,"How often: Students get distracted by using [digital resources] (e.g. smartphones, websites, apps)."
+missingindicator_WB155Q10HA,-0.0,[MISSING flag] How satisfied are you with each of the following: Your life at school
+ST261Q02JA,0.0,"Why miss school for 3+ months: I was suspended for something (e.g. violence, aggression, use of drugs, drug dealing)."
+missingindicator_WB165Q01HA,0.0,[MISSING flag] When was the last time you attended a mathematics class at school?
+missingindicator_WB166Q01HA,-0.0,[MISSING flag] How did you feel the last time you attended a mathematics class at school: Bored
+missingindicator_IC184Q03JA,-0.0,"[MISSING flag] How often: I use [digital resources] for simulations and modelling (e.g. [GeoGebra], [NetLogo]), virtual laboratories (e.g. [Labster])."
