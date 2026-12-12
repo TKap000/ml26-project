@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+# Predicting mathematics performance on PISA data
+
+Project in Machine Learning (MTAT.03.227)
+=======
 # Predicting mathematics performance on PISA data 
 
 Project in Machine Learning (MTAT.03.227)
@@ -52,3 +57,4 @@ Project in Machine Learning (MTAT.03.227)
 | **EBM** | `full` | 59.00 | 46.45 | 0.667 |
 | **EBM** | `school` | 62.56 | 49.33 | 0.625 |
 >>>>>>> 0d58a731fa04c1d0b7cfc78b7523508ba4dfb881
+>>>>>>> main
