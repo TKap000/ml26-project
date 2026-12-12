@@ -1,5 +1,5 @@
 
-## Tree-Based & Boosting Models (Karl Johannes)
+# Tree-Based & Boosting Models
 
 ### Scripts
 * `xgboost_model.py`: Trains and evaluates `XGBRegressor` (`max_depth` in `[4, 6, 8]`, `learning_rate=0.05`, early stopping) on both `full` and `school` feature sets using `common/team_prep.py`.
