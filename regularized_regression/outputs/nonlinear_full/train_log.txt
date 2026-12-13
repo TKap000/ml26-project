@@ -1,0 +1,14 @@
+[21:33:28] feature_set=full raw features=292 | team sanity check OK
+[21:34:56] interactions: 190 pairwise products of top 20 features: MATHEFF, ST059Q02JA, FAMCON, ST289Q06JA, REPEAT, ST289Q02JA, ST349Q01JA, ANXMAT, CREATAS, GRADE, ST292Q01JA, MISSSC, ST289Q05WA, ST292Q03JA, ST292Q02JA, MATHEF21, ST289Q10WA, ST351Q03JA, ST292Q04JA, MATHPREF
+[21:34:56] encoding: 45 spline features, 247 one-hot features -> 2019 model columns (89s)
+[21:35:59] Ridge sweep 28s
+[21:37:24] Lasso path 85s
+[21:39:10] ElasticNet path 106s
+[21:39:10] best ElasticNet: alpha=0.008659 val RMSE=59.451 non-zero=1789
+[21:39:10] best Lasso: alpha=0.00433 val RMSE=59.447 non-zero=1675
+[21:39:10] best Ridge: alpha=562.3 val RMSE=59.449 non-zero=2013
+[21:40:23] ElasticNet TEST rmse=59.675 mae=46.980 | 10-PV mean rmse=59.678 mae=46.952 r2=0.6588
+[21:41:34] Lasso      TEST rmse=59.675 mae=46.980 | 10-PV mean rmse=59.677 mae=46.953 r2=0.6588
+[21:42:13] Ridge      TEST rmse=59.676 mae=46.982 | 10-PV mean rmse=59.677 mae=46.954 r2=0.6588
+[21:42:13] selected on validation: Lasso
+[21:42:22] done in 539.8s -> outputs/nonlinear_full

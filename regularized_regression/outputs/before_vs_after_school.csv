@@ -1,0 +1,4 @@
+,RMSE (10-PV mean),MAE (10-PV mean),R² (PV1),RMSE (PV1),MAE (PV1)
+"Before (original, linear inputs)",66.012,52.091,0.583,65.972,52.102
+After (non-linear inputs),63.392,49.939,0.614,63.43,50.0
+Change,-2.62,-2.152,0.032,-2.542,-2.102
