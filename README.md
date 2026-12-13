@@ -39,6 +39,8 @@ Out of these final models, the one with the lowest combination of RMSE and MAE w
 
 ### Models on school feature set
 
+*Note: `school` (287 features) includes only variables directly actionable within the school environment, whereas `full` (292 features) also includes five non-school student background factors (`COBN_S`, `IMMIG`, `AGE`, `MATHEFF`, `MATHEF21`).*
+
 |                                    |  Test RMSE  | Test MAE  | 
 | :--------------------------------: |  :--------: | :-------: | 
 | Baseline (predict median of train) |             |           | 
