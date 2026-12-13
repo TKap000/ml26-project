@@ -16,8 +16,6 @@ Ridge,school,65.98,52.106,0.5829,66.019,52.098,65.876,alpha=10,"TEACHSUP (-), ST
 Lasso,school,65.978,52.104,0.5829,66.017,52.095,65.875,"alpha=0.004011, l1_ratio=1.0","TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), REPEAT (-), ST270Q02JA (-)",Nikolai,2026-11-26T21:55:19
 ElasticNet,school,65.977,52.104,0.5829,66.017,52.095,65.876,"alpha=0.004457, l1_ratio=0.9","ST059Q02JA (+), TEACHSUP (-), IC173Q04JA (+), REPEAT (-), ST270Q02JA (-)",Nikolai,2026-11-26T21:55:19
 Lasso_sparse,school,66.419,52.423,0.5773,66.46,52.427,66.307,"alpha=0.2815, l1_ratio=1.0","ST059Q02JA (+), IC173Q04JA (+), TEACHSUP (-), REPEAT (-), FAMCON (+)",Nikolai,2026-11-26T21:55:19
-
-
-
-
-
+Lasso_nonlinear,school,63.43,50.0,0.6145,63.392,49.939,63.188,"alpha=0.00551, splines(n_knots=6) + one-hot answers + 20-feature interactions","PSYCHSYM (-), ST059Q02JA (+), STRESAGR (+), REPEAT (-), LIFESAT (-), ST297Q03JA (-)",Nikolai,2026-12-13T21:24:12
+Lasso_before,school,65.972,52.102,0.583,66.012,52.091,65.875,"original pipeline (own data_prep.py, linear inputs, retrained on train+val), alpha=0.004011","ST059Q02JA (+), TEACHSUP (-), IC173Q04JA (+), ST270Q02JA (-), REPEAT (-)",Nikolai,2026-12-13T21:33:37
+Lasso_nonlinear,full,59.675,46.98,0.6588,59.677,46.953,59.447,"alpha=0.00433, splines(n_knots=6) + one-hot answers + 20-feature interactions","COBN_S (+), MATHEFF (+), ST059Q02JA (+), REPEAT (-), ISCEDP (+), ICTENQ (-)",Nikolai,2026-12-13T21:42:19

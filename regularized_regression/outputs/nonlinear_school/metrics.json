@@ -1,0 +1,52 @@
+{
+  "tag": "nonlinear_school",
+  "feature_set": "school",
+  "timestamp": "2026-12-13T21:24:14",
+  "n_model_columns": 1879,
+  "interactions_top_k": 20,
+  "n_spline_features": 42,
+  "n_onehot_features": 245,
+  "selected": "Lasso",
+  "test": [
+    {
+      "model": "ElasticNet",
+      "alpha": 0.008022002303497179,
+      "l1_ratio": 0.5,
+      "val_rmse": 63.19568660376179,
+      "train_rmse": 63.205460491300904,
+      "n_nonzero": 1672,
+      "rmse": 63.431,
+      "mae": 50.003,
+      "r2": 0.6145,
+      "rmse_pv_mean": 63.394,
+      "mae_pv_mean": 49.94
+    },
+    {
+      "model": "Lasso",
+      "alpha": 0.005510408827587392,
+      "l1_ratio": 1.0,
+      "val_rmse": 63.18808785781904,
+      "train_rmse": 63.1966136123443,
+      "n_nonzero": 1541,
+      "rmse": 63.43,
+      "mae": 50.0,
+      "r2": 0.6145,
+      "rmse_pv_mean": 63.392,
+      "mae_pv_mean": 49.939
+    },
+    {
+      "model": "Ridge",
+      "alpha": 177.82794100389228,
+      "l1_ratio": 0.0,
+      "val_rmse": 63.191550622038726,
+      "train_rmse": 63.19266296816601,
+      "n_nonzero": 1873,
+      "rmse": 63.433,
+      "mae": 50.002,
+      "r2": 0.6145,
+      "rmse_pv_mean": 63.393,
+      "mae_pv_mean": 49.942
+    }
+  ],
+  "runtime_seconds": 253.2
+}

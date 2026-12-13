@@ -1,0 +1,14 @@
+[21:20:05] feature_set=school raw features=287 | team sanity check OK
+[21:20:43] interactions: 190 pairwise products of top 20 features: ST059Q02JA, FAMCON, ST289Q06JA, REPEAT, ST289Q02JA, ST349Q01JA, ANXMAT, CREATAS, GRADE, ST292Q01JA, MISSSC, ST289Q05WA, ST292Q03JA, ST292Q02JA, ST289Q10WA, ST351Q03JA, ST292Q04JA, MATHPREF, ST348Q05JA, ST293Q02JA
+[21:20:43] encoding: 42 spline features, 245 one-hot features -> 1879 model columns (39s)
+[21:21:11] Ridge sweep 10s
+[21:21:46] Lasso path 35s
+[21:22:23] ElasticNet path 37s
+[21:22:23] best ElasticNet: alpha=0.008022 val RMSE=63.196 non-zero=1672
+[21:22:23] best Lasso: alpha=0.00551 val RMSE=63.188 non-zero=1540
+[21:22:23] best Ridge: alpha=177.8 val RMSE=63.192 non-zero=1873
+[21:22:57] ElasticNet TEST rmse=63.431 mae=50.003 | 10-PV mean rmse=63.394 mae=49.940 r2=0.6145
+[21:23:47] Lasso      TEST rmse=63.430 mae=50.000 | 10-PV mean rmse=63.392 mae=49.939 r2=0.6145
+[21:24:08] Ridge      TEST rmse=63.433 mae=50.002 | 10-PV mean rmse=63.393 mae=49.942 r2=0.6145
+[21:24:08] selected on validation: Lasso
+[21:24:14] done in 253.2s -> outputs/nonlinear_school

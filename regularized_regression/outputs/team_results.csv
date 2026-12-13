@@ -1,11 +1,14 @@
 model,feature_set,rmse,mae,r2,rmse_pv_mean,mae_pv_mean,val_rmse,params,top_features,author,timestamp
-OLS,full,62.136,49.01,0.6301,62.202,49.039,61.998,,,Nikolai,2026-11-26T21:51:40
-Ridge,full,62.134,49.008,0.6301,62.2,49.036,61.997,alpha=562.3,"MATHEFF (+), TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), EFFORT2 (+)",Nikolai,2026-11-26T21:51:40
-Lasso,full,62.135,49.008,0.6301,62.2,49.036,61.995,"alpha=0.005079, l1_ratio=1.0","MATHEFF (+), TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), EFFORT2 (+)",Nikolai,2026-11-26T21:51:40
-ElasticNet,full,62.134,49.008,0.6301,62.2,49.036,61.996,"alpha=0.004457, l1_ratio=0.9","MATHEFF (+), TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), EFFORT2 (+)",Nikolai,2026-11-26T21:51:40
-Lasso_sparse,full,62.571,49.336,0.6249,62.63,49.365,62.429,"alpha=0.2815, l1_ratio=1.0","MATHEFF (+), ST059Q02JA (+), IC173Q04JA (+), REPEAT (-), EFFORT2 (+)",Nikolai,2026-11-26T21:51:40
-OLS,school,65.98,52.107,0.5829,66.019,52.099,65.876,,,Nikolai,2026-11-26T21:55:19
-Ridge,school,65.98,52.106,0.5829,66.019,52.098,65.876,alpha=10,"TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), ST270Q02JA (-), REPEAT (-)",Nikolai,2026-11-26T21:55:19
-Lasso,school,65.978,52.104,0.5829,66.017,52.095,65.875,"alpha=0.004011, l1_ratio=1.0","TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), REPEAT (-), ST270Q02JA (-)",Nikolai,2026-11-26T21:55:19
-ElasticNet,school,65.977,52.104,0.5829,66.017,52.095,65.876,"alpha=0.004457, l1_ratio=0.9","ST059Q02JA (+), TEACHSUP (-), IC173Q04JA (+), REPEAT (-), ST270Q02JA (-)",Nikolai,2026-11-26T21:55:19
-Lasso_sparse,school,66.419,52.423,0.5773,66.46,52.427,66.307,"alpha=0.2815, l1_ratio=1.0","ST059Q02JA (+), IC173Q04JA (+), TEACHSUP (-), REPEAT (-), FAMCON (+)",Nikolai,2026-11-26T21:55:19
+OLS,school,65.98,52.107,0.5829,66.019,52.099,65.876,,,Nikolai,2026-12-10T08:21:22
+Ridge,school,65.98,52.106,0.5829,66.019,52.098,65.876,alpha=10,"TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), ST270Q02JA (-), REPEAT (-)",Nikolai,2026-12-10T08:21:22
+Lasso,school,65.978,52.104,0.5829,66.017,52.095,65.875,"alpha=0.004011, l1_ratio=1.0","TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), REPEAT (-), ST270Q02JA (-)",Nikolai,2026-12-10T08:21:22
+ElasticNet,school,65.977,52.104,0.5829,66.017,52.095,65.876,"alpha=0.004457, l1_ratio=0.9","ST059Q02JA (+), TEACHSUP (-), IC173Q04JA (+), REPEAT (-), ST270Q02JA (-)",Nikolai,2026-12-10T08:21:22
+Lasso_sparse,school,66.419,52.423,0.5773,66.46,52.427,66.307,"alpha=0.2815, l1_ratio=1.0","ST059Q02JA (+), IC173Q04JA (+), TEACHSUP (-), REPEAT (-), FAMCON (+)",Nikolai,2026-12-10T08:21:22
+OLS,full,62.136,49.01,0.6301,62.202,49.039,61.998,,,Nikolai,2026-12-10T08:26:56
+Ridge,full,62.134,49.008,0.6301,62.2,49.036,61.997,alpha=562.3,"MATHEFF (+), TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), EFFORT2 (+)",Nikolai,2026-12-10T08:26:56
+Lasso,full,62.135,49.008,0.6301,62.2,49.036,61.995,"alpha=0.005079, l1_ratio=1.0","MATHEFF (+), TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), EFFORT2 (+)",Nikolai,2026-12-10T08:26:56
+ElasticNet,full,62.134,49.008,0.6301,62.2,49.036,61.996,"alpha=0.004457, l1_ratio=0.9","MATHEFF (+), TEACHSUP (-), ST059Q02JA (+), IC173Q04JA (+), EFFORT2 (+)",Nikolai,2026-12-10T08:26:56
+Lasso_sparse,full,62.571,49.336,0.6249,62.63,49.365,62.429,"alpha=0.2815, l1_ratio=1.0","MATHEFF (+), ST059Q02JA (+), IC173Q04JA (+), REPEAT (-), EFFORT2 (+)",Nikolai,2026-12-10T08:26:56
+Lasso_nonlinear,school,63.43,50.0,0.6145,63.392,49.939,63.188,"alpha=0.00551, splines(n_knots=6) + one-hot answers + 20-feature interactions","PSYCHSYM (-), ST059Q02JA (+), STRESAGR (+), REPEAT (-), LIFESAT (-), ST297Q03JA (-)",Nikolai,2026-12-13T21:24:12
+Lasso_before,school,65.972,52.102,0.583,66.012,52.091,65.875,"original pipeline (own data_prep.py, linear inputs, retrained on train+val), alpha=0.004011","ST059Q02JA (+), TEACHSUP (-), IC173Q04JA (+), ST270Q02JA (-), REPEAT (-)",Nikolai,2026-12-13T21:33:37
+Lasso_nonlinear,full,59.675,46.98,0.6588,59.677,46.953,59.447,"alpha=0.00433, splines(n_knots=6) + one-hot answers + 20-feature interactions","COBN_S (+), MATHEFF (+), ST059Q02JA (+), REPEAT (-), ISCEDP (+), ICTENQ (-)",Nikolai,2026-12-13T21:42:19

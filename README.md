@@ -45,7 +45,7 @@ Out of these final models, the one with the lowest combination of RMSE and MAE w
 | :--------------------------------: |  :--------: | :-------: | 
 | Baseline (predict median of train) |             |           | 
 | Linear regression                  | 65.98       | 52.11     |
-| Regularized regression             | 65.97       | 52.1      | 
+| Regularized regression             | 63.39       | 49.94     | 
 | EBM                                | 62.56       | 49.33     |
 | XGBoost                            | 58.49       | 45.93     |
 | Random forest + SHAP               | 65.45       | 51.57     |

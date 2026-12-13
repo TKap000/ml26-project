@@ -4,9 +4,85 @@ Part of the team project *Predicting mathematics performance on PISA data*.
 This folder holds the **regularized linear regression** model family (Ridge, Lasso, ElasticNet), with OLS and a
 mean-predictor baseline for comparison. Author of this part: Nikolai.
 
-**Contents:** [Overview in plain words](#overview-in-plain-words) ·
+**Contents:** [Final result: before vs after](#final-result-before-vs-after-school-features) ·
+[Overview in plain words](#overview-in-plain-words) ·
 [Technical summary](#technical-summary) · [How to run](#how-to-run) · [Pipeline](#pipeline) ·
 [Results](#results) · [Output files](#output-files) · [Notes / decisions log](#notes--decisions-log)
+
+---
+
+## Final result: before vs after (school features)
+
+Both rows use **the same 287 school features**, **the same test set**, and **the same team metric**: the error
+averaged over the 10 plausible values. Only the model changed.
+
+| | RMSE | MAE | R² |
+|---|---|---|---|
+| Baseline (predict the train median) | 102.45 | 83.28 | – |
+| **Before:** original pipeline (own data prep, straight-line effects, tuned on validation, retrained on train+val) | 66.01 | 52.09 | 0.583 |
+| **After:** improved model (curved effects + answer options + interactions, team rules) | **63.39** | **49.94** | **0.614** |
+| **Change** | **−2.62** | **−2.15** | **+0.031** |
+
+On the full feature set (reference only), the same improvement gives 62.20 → **59.68** RMSE and 49.04 → **46.95** MAE.
+
+![before vs after](outputs/before_vs_after_school.png)
+
+**What changed, in plain words.** The original model gave every feature one straight line: "+1 step of X →
++n points". The data shows that many effects are curved instead. For example, having very few class periods per week costs a
+lot more than the straight line suggests, and life satisfaction scores are worse at both extremes than in the
+middle. The improved
+model is still a regularized linear model (Lasso), but its inputs let each feature bend:
+
+1. **Curves for the 42 continuous indices.** Each index is split into smooth pieces (cubic splines, 6 knots), so
+   Lasso can fit a curve instead of a line.
+2. **One weight per answer option for the 245 questionnaire items.** "Never / Sometimes / Often / Always" each get
+   their own effect, and "missing" is its own option.
+3. **Interactions between the 20 features most related to the score** (190 pairs). The pairs are chosen on the
+   training data only.
+
+Lasso then switches off the pieces that don't help. All choices were made on the **validation** set: the penalty
+strength, and whether to add the interactions (validation RMSE 63.31 without them, 63.19 with). The test set was
+scored once at the end.
+
+**Is the improvement real?** Yes:
+- The test set is untouched, and the gain on test (−2.6) matches the gain on validation (−2.7).
+- Train and test error are almost the same (63.2 vs 63.4), so the extra flexibility is not overfitting.
+- Ridge, Lasso and ElasticNet all give the same score, so the result doesn't depend on which penalty is used.
+
+**What matters most in the improved model** (size of each feature's effect on the score, in points; school
+features only):
+
+| Feature | Effect | Direction |
+|---|---|---|
+| Psychosomatic symptoms `PSYCHSYM` | 13.9 | more symptoms → lower score |
+| Class periods per week `ST059Q02JA` | 13.5 | very few lessons → much lower; curved above that |
+| Stress resistance `STRESAGR` | 11.7 | more resistant → higher |
+| Grade repetition `REPEAT` | 11.3 | repeated → lower |
+| Life satisfaction `LIFESAT` | 8.9 | curved: lower at both extremes |
+| Computer tutoring outside school `ST297Q03JA` | 7.5 | received → lower |
+| Rated quality of math instruction `ST272Q01JA` | 7.1 | higher rating → higher |
+
+The well-being indices (`PSYCHSYM`, `LIFESAT`, `STRESAGR`) come from an optional questionnaire module, so part of
+their effect is the "missing answer" signal, which partly stands for "which country". These are associations, not
+causes.
+
+How to reproduce:
+
+```bash
+.venv/bin/python src/train.py --drop COBN_S IMMIG AGE MATHEFF MATHEF21 --tag before_school   # with the original code (git 3efa90d)
+.venv/bin/python src/train_nonlinear.py --feature-set school --interactions 20 --tag nonlinear_school
+.venv/bin/python src/train_nonlinear.py --feature-set full   --interactions 20 --tag nonlinear_full
+.venv/bin/python src/compare_before_after.py
+```
+
+Outputs:
+- `outputs/before_school/` and `outputs/nonlinear_school/`: tuning tables, test results, feature importance
+  (`feature_importance.csv`) and figures. The figures include `effect_curves.png`, which shows the learned curves.
+- `outputs/nonlinear_full/`: the same for the full feature set.
+- `outputs/before_vs_after_school.csv` and `.png`
+- The rows `Lasso_before` and `Lasso_nonlinear` in `outputs/team_results.csv` and in the repo-wide `../team_results.csv`.
+
+![effect curves](outputs/nonlinear_school/figures/effect_curves.png)
 
 ---
 
@@ -356,6 +432,9 @@ pred = model.predict(X_new)   # X_new: DataFrame with the same predictor columns
 - 2026-11-26: added the team report. `train.py` now calls `sanity_check()` and `save_result()` (to
   `outputs/team_results.csv`) and draws the team plots (`figures/team/`). Both shared runs were rerun, and the
   results are unchanged.
+- 2026-12-13: comparable before/after on the school feature set with the 10-PV metric, as the team asked.
+  "Before" = the original pipeline (git 3efa90d) run without the 5 non-school features: 66.01 / 52.09.
+  Improved model `train_nonlinear.py` (splines + one-hot answers + interactions): 63.39 / 49.94.
 - One student has `PV1MATH = 0` (PV2 = 46, PV3 = 63). Kept as is; it has no visible effect.
 - Survey weights (`W_FSTUWT`) and the country / school IDs are not in the team CSV, so the model is unweighted.
 

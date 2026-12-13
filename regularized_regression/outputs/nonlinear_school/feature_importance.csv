@@ -1,0 +1,478 @@
+feature,importance_points,direction,n_columns,n_nonzero,description
+PSYCHSYM,13.903776354269388,-0.7374488448498474,9,8,Psychosomatic Symptoms (WLE)
+ST059Q02JA,13.46156567865831,0.9144046287718987,9,8,"Total number of [class periods] per week for all subjects, including mathematics"
+STRESAGR,11.710276467457273,0.9601825938355938,9,8,Stress resistance (agreement) (WLE)
+REPEAT,11.279546622944878,-1.0,3,2,Grade repetition
+LIFESAT,8.915551311504199,-0.8471637181987847,9,7,Students' Life Satisfaction across Domains (WLE)
+ST297Q03JA,7.512691867073571,-0.9999999999999946,3,2,[Additional math instruction] received: Internet or computer tutoring with a programme or application
+ISCEDP,7.154296867081106,0.7143721021268308,6,5,Levels of education programmes (ISCED 2011)
+ST272Q01JA,7.060966839771127,0.5897961012715732,11,10,"On 1-10 scale, rate quality of mathematics instruction this school year? Quality of mathematics instruction?"
+EMPATAGR,6.987627249898982,-0.28367654835282374,9,8,Empathy (agreement) (WLE)
+EFFORT2,6.557101029870065,0.8802359954384673,11,10,How much effort would you have invested? (after cognitive assessment)
+ICTQUAL,6.438915009590145,-0.8516272331856086,9,7,Quality of access to ICT (WLE)
+COGACMCO,6.409447950160344,-0.7531872524808311,9,8,Cognitive activation in mathematics: Encourage mathematical thinking Version B (WLE)
+CREATAS,6.1540618493491435,-0.846950476423426,9,8,Creative Activities at school (WLE)
+CREATSCH,6.131148391696854,-0.7343106465580932,9,8,Creative school and class environment (WLE)
+DISCLIM,5.921604716073542,0.7765716779479198,9,7,Disciplinary climate in mathematics (WLE)
+ST270Q01JA,5.526517668142256,0.7707126080350102,5,4,How often: The teacher shows an interest in every student's learning.
+BELONG,5.421183684666589,-0.5095166843561797,9,8,Sense of belonging (WLE)
+EXPECEDU,5.357497248083943,0.7385093623153819,9,8,Highest expected educational level
+IC173Q04JA,5.29270284956867,0.9496347733230751,7,6,"How often use [digital resources] in lessons in: [Computer science], [information technology], [informatics] or similar lessons."
+ICTENQ,5.210803372719915,-0.9399892521941537,9,8,Use of ICT in enquiry-based learning activities (WLE)
+BSMJ,5.186705120286698,0.6758161366499618,9,8,Expected occupation status (free response)- 4 digits
+SKIPPING,5.174760814339153,-1.0,3,2,Skipping classes or days of school
+TEACHSUP,4.990661551108708,0.30111920141899545,9,7,Mathematics Teacher Support (WLE)
+STUDYHMW,4.844580343357659,-0.8046837871493541,12,11,Studying for school or homework before or after school
+FAMCON,4.8393286497807075,0.8854453419358144,9,8,Subjective familiarity with mathematics concepts (WLE)
+ASSERAGR,4.555388310413947,0.7986837897535056,9,8,Assertiveness (agreement) (WLE)
+PQMCAR,4.489663993881798,0.9842705346848919,9,6,Mathematics Career (WLE)
+SOCCON,4.465467717893928,-0.9061487499570912,9,8,Social Connections: Ease of Communication About Worries and Concerns (WLE)
+EXPO21ST,4.379121971357933,0.9568959060527303,9,7,Exposure to Mathematical Reasoning and 21st century mathematics tasks (WLE)
+COOPAGR,4.341329436018002,-0.9278827257996395,9,8,Cooperation (agreement) (WLE)
+CURIOAGR,4.1916207484690915,0.9672426733746436,9,7,Curiosity (agreement) (WLE)
+ST322Q01JA,4.178397073343953,0.8592045968855011,7,6,How often: I turn off notifications from social networks and apps on my [digital devices] during class.
+ST289Q06JA,4.175339530640813,0.9561885053461044,6,5,How familiar are you with the following mathematical terms: Pythagorean theorem
+ST270Q04JA,4.146140608660931,0.791998524851673,5,4,How often: The teacher continues teaching until the students understand.
+ST297Q01JA,3.9535791857069733,-1.0,3,1,[Additional math instruction] received: One-on-one tutoring with a person
+ST349Q01JA,3.8786305430176147,-0.8146923540496194,6,5,"During COVID closures, which of the following digital devices did you use most often for your school work?"
+IC174Q02JA,3.8006208447714314,0.9904455621638242,6,5,"How often used [digital resources] to: Write or edit text for a school assignment (e.g. using [Google® Docs™], [Microsoft® Word])"
+DURECEC,3.6975232791330863,0.7475306390296239,10,9,Duration in early childhood education and care
+FEELSAFE,3.638994399511055,0.9237707642337826,9,8,Feeling safe (WLE)
+GRADE,3.6288613142175743,0.7995856588273378,7,6,Grade compared to modal grade in country
+ST289Q02JA,3.6238570069240263,0.9449816685455164,6,5,How familiar are you with the following mathematical terms: Area of a circle
+COGACRCO,3.616464063380152,0.7891122756055864,9,7,Cognitive activation in mathematics: Foster reasoning Version B (WLE)
+GROSAGR,3.506819784400741,0.819742663675879,9,8,Growth Mindset (WLE)
+ST296Q04JA,3.4810824271340017,0.21528916551671748,7,6,"How much time spent on homework in: Total time for all homework in all subjects, including subjects not listed above"
+IC170Q03JA,3.3810223412610334,0.3921818225874967,7,6,"How often use at school: [Tablet device] (e.g. [iPad®], [Galaxy Book®],) or [e-book reader] (e.g. [Amazon Kindle™], [Kobo®])"
+SCHSUST,3.3169091844260516,-0.7326692703858069,9,7,School actions/activities to sustain learning  (WLE)
+ST283Q02JA,3.271464965271189,-0.9480752496095715,6,5,How often: The teacher showed us how mathematics can be useful in our everyday lives.
+WB165Q01HA,3.250264194109231,0.24418884470179905,5,4,When was the last time you attended a mathematics class at school?
+ST289Q04JA,3.0684872305412383,0.8334057562866275,6,5,How familiar are you with the following mathematical terms: Congruent figures
+WB155Q09HA,3.063777542189448,0.7905101137803988,5,4,How satisfied are you with each of the following: Your relationship with your teachers
+ICTAVSCH,3.0628023566264786,0.9381384240458662,9,7,Availability and Usage of ICT at School
+ST289Q10WA,3.023603552653062,0.9739812600636336,6,5,How familiar are you with the following mathematical terms: Probability
+MATHEASE,3.0156216522403856,0.9999999999999997,3,2,Perception of Mathematics as easier than other subjects
+IC174Q03JA,3.002455466814764,0.9951460999269154,6,5,"How often used [digital resources] to: Find information online about real-world problems or phenomena (e.g. climate change, oil spills, measuring the height of a building)"
+ST059Q01TA,2.994748722535885,-0.2021479806142333,9,7,Number of [class periods] per week in mathematics
+IC176Q04JA,2.961278800348994,0.9916183854137764,6,5,How often used [digital resources] to: Receive or download assignments or instructions (via [digital resources]) from my teacher
+ST289Q11WA,2.9601519325557892,-0.9944097334970918,6,5,How familiar are you with the following mathematical terms: [Declarative fraction]
+EFFORT1,2.957374488182396,0.14066572017325724,11,10,How much effort did you put into this test? (after cognitive assessment)
+WB171Q01HA,2.9455429529563886,0.7486632587636822,5,4,Now think of the last time you had a break between classes at school: How did you feel: Happy
+IC172Q02JA,2.9414837469731605,0.9831508498609891,5,4,Agree/disagree: There are enough digital devices with access to the Internet at my school.
+WB031Q01NA,2.932799203248967,-0.8859473258573721,9,8,"This school year, on average, on how many days do you attend physical education classes each week?"
+ST293Q04JA,2.928536594190673,-0.9898099013452962,6,5,"This school year, how often: I gave up when I did not understand the mathematics material that was being taught."
+CREATEFF,2.843753769051014,-0.8177946568674082,9,8,Creative self-efficacy (WLE)
+ICTSCH,2.811168965843357,0.83635050131868,9,4,ICT availability at school  (WLE)
+ST337Q03JA,2.808817659622048,0.2524398622303504,7,6,"In your school, how often participate in: Music classes/activities (e.g. chorus, band)"
+ST289Q05WA,2.7647902246893534,0.9737221525757614,6,5,How familiar are you with the following mathematical terms: Linear equation
+IC176Q06JA,2.71448996347529,-0.757874920360522,6,5,How often used [digital resources] to: Communicate with my teacher
+ST292Q04JA,2.7070562442366897,0.9893085003405747,5,4,Agree/disagree: I feel helpless when doing a mathematics problem.
+ST261Q04JA,2.660390454858697,1.0,3,2,Why miss school for 3+ months: I could not reach school because of transportation problems.
+ST289Q14JA,2.6437179619293714,0.9207678769065988,6,5,How familiar are you with the following mathematical terms: 3-dimensional geometry
+EMOCOAGR,2.6356509379974464,0.8166121169760533,9,8,Emotional control (agreement) (WLE)
+ST292Q03JA,2.6229919230935774,0.9519096778863467,5,4,Agree/disagree: I get very nervous doing mathematics problems.
+ST283Q05JA,2.6219311483821874,0.7024659063991368,6,5,How often: The teacher showed us how some problems that look difficult can be solved more easily by understanding how the number system is organized.
+ICTSUBJ,2.58486409101965,-0.5749405772845211,9,8,Subject-related ICT Use During Lessons (WLE)
+ST348Q05JA,2.5756736087163397,0.977181573478151,5,4,"During COVID closures, how often: Offered live virtual classes on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+ANXMAT,2.5501500707479092,-0.6866632850848681,9,7,Mathematics Anxiety (WLE)
+FL164Q08HA,2.541087788277952,-0.9992791605914527,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Diversification"
+ST226Q01JA,2.540678210173425,-0.34076576816272247,6,5,How long have you been enrolled at this school?
+ST337Q08JA,2.529087204930463,0.6557484359432786,7,6,"In your school, how often participate in: Computer programming classes/activities"
+ST283Q04JA,2.511108030197309,0.5783891300013975,6,5,How often: The teacher taught us how to use mathematical logic when approaching new situations.
+WB171Q02HA,2.496080575049008,0.7402686911900048,5,4,Now think of the last time you had a break between classes at school: How did you feel: Lonely
+PQSCHOOL,2.4849805204310202,-0.5999954803073094,9,8,School quality (WLE)
+ST283Q03JA,2.4763652085690406,0.7609672192725313,6,5,How often: The teacher encouraged us to 'think mathematically'.
+ST350Q01JA,2.4654354720644513,-0.9905959183264795,4,3,"During COVID closures, how much learned compared to typical week of in person school?"
+ST351Q03JA,2.433814738542674,0.993000392899826,5,4,"During COVID closures, how often use: Real-time lessons by a teacher from my school on a video communication program (e.g. ZoomTM, SkypeTM, Google® Meet™, Microsoft® Teams)"
+ST283Q08JA,2.428731557708691,-0.7763238705758982,6,5,How often: The teacher encouraged us to think about how a problem from everyday life could be solved using mathematics.
+ST275Q05WA,2.422001580183851,-0.9702436839105395,5,4,How often at school: Solving an equation like 6x[sup]2[/sup]+5 = 29
+ST289Q07JA,2.419496389112078,0.8797977489217871,6,5,How familiar are you with the following mathematical terms: Linear inequalities
+ST283Q06JA,2.4128177261978934,0.15036840537673163,6,5,How often: The teacher gave problems from everyday life involving numbers and asked us to make a decision about the situation.
+ST270Q02JA,2.3921993666617984,-0.8517929263446753,5,4,How often: The teacher gives extra help when students need it.
+ST283Q01JA,2.385298194175548,0.25719111111240145,6,5,How often: The teacher asked us to think of problems from everyday life that could be solved with new mathematics knowledge we learned.
+SCHRISK,2.358275899327935,-0.6160257697884325,9,6,School safety risks (WLE)
+ST348Q08JA,2.356299765917715,-0.9474474658435038,5,4,"During COVID closures, how often: Checked in with you to ask how you were feeling"
+ST337Q07JA,2.347938700212263,0.8739894488576134,7,6,"In your school, how often participate in: Science [club]"
+WB155Q03HA,2.322648969238629,-0.29306917925774295,5,4,How satisfied are you with each of the following: What you learn at school
+MATHPREF,2.275022747792086,0.9999999999999964,3,2,Preference of Math over other core subjects
+ST275Q07WA,2.2691980553749214,-0.9527752072743192,5,4,How often at school: Solving an equation like 2(x+3) = (x+3)(x-3)
+ST296Q01JA,2.25233854521736,-0.5078912149508338,7,6,How much time spent on homework in: Mathematics homework
+ST289Q09WA,2.239516087078101,0.9440701541368026,6,5,How familiar are you with the following mathematical terms: Exponential function
+MATHPERS,2.2220366548445996,-0.22136716785172073,9,8,Effort and Persistence in Mathematics  (WLE)
+WB166Q02HA,2.2042971392856625,0.8818722552958463,5,4,How did you feel the last time you attended a mathematics class at school: Challenged
+ST283Q07JA,2.1923244405845215,-0.2020432272953987,6,5,How often: The teacher asked us how different topics are connected to a bigger mathematical idea.
+ST261Q02JA,2.1858501424904273,-0.9999999999999952,3,2,"Why miss school for 3+ months: I was suspended for something (e.g. violence, aggression, use of drugs, drug dealing)."
+FL174Q01JA,2.185125871568669,-0.13452739313803508,5,4,Encountered these during: During your mathematics class
+ST289Q08WA,2.1369876812908193,0.16256312886959093,6,5,How familiar are you with the following mathematical terms: Complex number
+ST283Q09JA,2.1273188355208026,0.23670205094818553,6,5,How often: The teacher explained how different mathematical ideas connect to a larger context.
+ST289Q01WA,2.1232101722420205,0.9236090764720779,6,5,How familiar are you with the following mathematical terms: Divisor
+ST337Q01JA,2.1193534001550356,-0.18658985748768572,7,6,"In your school, how often participate in: Art classes/activities (e.g. painting, drawing)"
+IC175Q01JA,2.1040531458423373,0.01000114529090624,6,5,How often used [digital resources] to: Read or listen to feedback sent by my teachers regarding my work and academic results
+IC174Q06JA,2.097246372705099,0.4527108497092493,6,5,How often used [digital resources] to: Report or share your results from your own experiments or investigations
+ST356Q01JA,2.0931598429137055,0.9009884877566369,5,4,"Overall, how prepared feel for learning on own if school building closed again for extended period the future?"
+IC175Q03JA,2.090202498367869,-0.8434880018641804,6,5,How often used [digital resources] to: Read or listen to feedback automatically selected for me by an educational software or app
+IC184Q02JA,2.0830309517317005,-0.9240438581773328,7,6,How often: I use [digital resources] to solve equations.
+ST292Q01JA,2.0710364598330453,0.8800866258106039,5,4,Agree/disagree: I often worry that it will be difficult for me in mathematics classes.
+SISCO,2.068035739113946,1.0,3,2,Clear idea about future job
+IC174Q01JA,2.055677608795094,-0.19025805266273732,6,4,"How often used [digital resources] to: Create a multi-media presentation with pictures, sound or video"
+ST351Q02JA,2.046806910596809,0.985598859009907,5,4,"During COVID closures, how often use: Digital textbooks, workbooks, or worksheets"
+ST337Q02JA,2.031244447607238,0.3669160346729889,7,6,"In your school, how often participate in: Creative writing classes/activities"
+IC180Q04JA,2.0200599840553584,-0.7507994801008985,5,4,Agree/disagree: I discuss the accuracy of online information with my teachers or in class.
+ICTREG,2.019894234965985,-0.4773969134657633,9,7,Views of regulated ICT use in school (WLE)
+ST348Q06JA,2.0185229799119706,0.786620249044928,5,4,"During COVID closures, how often: Asked you to submit completed school assignments"
+ST289Q03WA,2.0139383651703158,-0.9038318485144147,6,5,How familiar are you with the following mathematical terms: [Subjunctive scaling]
+IC170Q06JA,2.0062298469785853,-0.3319330121165513,7,6,"How often use at school: Educational software, games or apps, other learning tools (e.g. [CK-12™] or [Mathalicious®] online support)"
+ST324Q14JA,2.001358832974832,-0.9333064159408824,5,4,Agree/disagree: I feel well-prepared for my future path after [the final year of compulsory education].
+ST270Q03JA,1.9925266348249093,0.5180322471562973,5,4,How often: The teacher helps students with their learning.
+ST293Q01JA,1.97682270615989,0.9932319375552425,6,5,"This school year, how often: I actively participated in group discussions during mathematics class."
+ST348Q01JA,1.9703539398493488,0.8951901590626135,5,4,"During COVID closures, how often: Sent you learning materials to study on your own"
+WB166Q03HA,1.93931180649163,-0.9631843934830572,5,4,How did you feel the last time you attended a mathematics class at school: Nervous or tense
+ST276Q08JA,1.923805787206111,0.9755820421071411,5,4,How often at school: Coding/programming computers
+IC172Q04JA,1.9231118058112902,0.8836855868408129,5,4,Agree/disagree: [Digital resources] function properly at my school.
+IC170Q05JA,1.9167280241903208,0.9641577670641799,7,5,"How often use at school: School portal (to consult timetable, absences, etc.)"
+FL164Q01HA,1.8798771770474025,0.852928982251748,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Interest payment"
+ST275Q06WA,1.8711465293330283,0.7995242162624836,5,4,"How often at school: Finding the actual distance between two places on a map with a 1?10,000 scale"
+ST348Q03JA,1.8612861829744505,0.9599917321504288,5,3,"During COVID closures, how often: Uploaded material on a learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+ST261Q08JA,1.8367955740215023,1.0,3,2,Why miss school for 3+ months: I was sick.
+ST276Q03JA,1.8005980162971789,0.9977263787047999,5,4,How often at school: Using the concept of statistical variation to make a decision
+WB171Q04HA,1.7748002578342907,-0.9870303153802339,5,4,Now think of the last time you had a break between classes at school: How did you feel: Full of energy
+WB162Q08HA,1.774106822024981,-0.7225522302734777,6,5,How easy is it for you to talk to the following people about things that really bother you: Your teachers
+PERSEVAGR,1.739011778751469,-0.6410060455724764,9,8,Perseverance (agreement) (WLE)
+FL150Q01TA,1.7275161138419974,1.0,3,2,"Have you learned to manage money in a course: At school, in a subject or course specifically about managing your money"
+FL164Q04HA,1.6919279574386992,0.9605517707449767,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Depreciation"
+ST351Q04JA,1.6889348989250945,-0.5891538890209133,5,4,"During COVID closures, how often use: Real time lessons by a private tutor on a video communication program (e.g. Zoom™, Skype™, Google® Meet™, Microsoft® Teams)"
+ST322Q04JA,1.6674739985665537,-0.32576980324535093,7,6,How often:  I have my [digital device] open in class so I can take notes or search for information.
+MISSSC,1.6544730829548746,-0.9999999999999952,3,2,Missing school for more than 3 months
+FCFMLRTY,1.6458626676829546,0.6676661112190293,9,6,Familiarity with concepts of finance
+ST348Q02JA,1.6048602727444905,0.9490290398323336,5,4,"During COVID closures, how often: Sent you assignments"
+ST355Q01JA,1.5971739690844573,0.9943598833907348,5,4,"Confident can do in future: Using a learning management system or school learning platform (e.g. Blackboard®, Edmodo®, Moodle®, Google® Classroom™)"
+IC170Q07JA,1.5762326047585131,0.9723243358850017,7,5,"How often use at school: A learning management system or school learning platform (e.g. [Blackboard®], [Edmodo®], [Moodle®], [Google® Classroom™])"
+FL164Q11HA,1.5582210264751875,-0.8912448507392821,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Pension plan"
+ST292Q06JA,1.5556239563563703,0.8527348758096103,5,4,Agree/disagree: I feel anxious about failing in mathematics.
+ST293Q08JA,1.548926287491958,0.94920599442336,6,5,"This school year, how often:  I tried to connect new material to what I have learned in previous mathematics lessons."
+IC174Q05JA,1.5470371408821162,-0.8705560611392393,6,5,How often: used [digital resources] to: Analyse data that you have collected yourself (e.g. using [Microsoft® Excel™])
+IC174Q09JA,1.5347497981660159,0.381817861099378,6,5,"How often used [digital resources] to: Collaborate with other students to create digital content (e.g. presentation, etc.)"
+ST335Q02JA,1.5131491665490078,-0.8340009513149522,5,4,Agree/disagree: My teachers value students' creativity.
+ST335Q03JA,1.5007817845309503,-0.7078992553097594,5,4,Agree/disagree: The activities we do in my classes help me think about new ways to solve problems.
+BULLIED,1.4851620737294253,0.3291855935966958,9,5,Being bullied (WLE)
+FL150Q02TA,1.47598872870858,-0.9999999999999952,3,2,Have you learned to manage money in a course: At school as part of another subject or course
+ST285Q01JA,1.4704197422996523,-0.7044913787727846,6,5,How often: The teacher asked us to solve mathematics problems without computing anything.
+ST330Q01WA,1.469570033179795,0.881482512889303,4,3,"To learn about future study/work, have you: I did an internship."
+IC176Q07JA,1.4687434944190678,0.7944585997536281,6,5,How often used [digital resources] to: Communicate with other students about schoolwork
+ST275Q08WA,1.467143484959789,0.6807328323344595,5,4,How often at school: Calculating the power consumption of an electronic appliance per week
+IC174Q08JA,1.4603794699798194,-0.35011445874043534,6,5,How often used [digital resources] to: Track the progress of your own work projects
+ST285Q07JA,1.4422055118891666,-0.9942319267000447,6,5,How often: The teacher encouraged us to think about how to solve mathematics problems in different ways than demonstrated in class.
+ST348Q07JA,1.4422045998225919,-0.7973759020550079,5,4,"During COVID closures, how often: Gave you helpful tips about how to study on your own"
+IC170Q02JA,1.425276286138913,0.1105863396419633,7,6,How often use at school: Smartphone (i.e. mobile phone with internet access)
+ST261Q01JA,1.4190634824073267,-0.9999999999999984,3,2,Why miss school for 3+ months: I was bored.
+ST335Q01JA,1.4179995782798593,-0.6034542555002893,5,4,Agree/disagree: My teachers give me enough time to come up with creative solutions on assignments.
+FL164Q12HA,1.41757257566366,0.8219212945136566,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Budget"
+ST335Q05JA,1.399640233457083,-0.12739482311377648,5,4,Agree/disagree: My mathematics assignments require me to come up with different solutions for a problem.
+IC174Q07JA,1.3861207218879543,0.8948275151047949,6,5,"How often used [digital resources] to: Plan and manage work or projects (e.g. dividing tasks, managing deadlines)"
+IC175Q02JA,1.3777739748643247,-0.9496996727686822,6,5,How often used [digital resources] to: Read or listen to feedback sent by other students on my work
+IC173Q02JA,1.3375617333691827,-0.12168769393653425,7,6,How often use [digital resources] in lessons in: [Mathematics]
+ST335Q06JA,1.3374160216764188,-0.7519359790783677,5,4,Agree/disagree: My teachers encourage me to come up with original answers.
+ST285Q02JA,1.3149113794363132,0.9442963035921694,6,5,How often: The teacher asked us to explain how we solved a mathematics problem.
+IC176Q02JA,1.3137536529484495,0.9610219306578487,6,5,How often used [digital resources] to: Browse the Internet for schoolwork (e.g. for preparing an essay or presentation)
+ST275Q03WA,1.3038433868916144,-0.9027456076932725,5,4,How often at school: Calculating how many square metres of tiles you need to cover a floor
+ST275Q01WA,1.2979415875439657,0.6580011400860987,5,4,How often at school: Working out from a [train timetable] how long it would take to get from one place to another
+IC184Q04JA,1.2920452570611836,-0.12479635969523313,7,6,"How often: I use [digital resources] for coding or algorithm activities (e.g. using [Scratch], etc.)"
+ST354Q05JA,1.2902713875843463,-0.956549642782713,5,4,"During COVID closures, agree/disagree: I was motivated to learn."
+IC184Q01JA,1.2830288387074522,0.4409026880402889,7,6,How often: I use [digital resources] for simple calculations.
+IC184Q03JA,1.2815031020885752,-0.32033553713336776,7,6,"How often: I use [digital resources] for simulations and modelling (e.g. [GeoGebra], [NetLogo]), virtual laboratories (e.g. [Labster])."
+IC170Q01JA,1.269398326396275,0.6389018073173351,7,5,How often use at school: Desktop or laptop computer
+IC174Q10JA,1.268780260644029,-0.5523101837179739,6,5,"How often used [digital resources] to: Play digital learning games (e.g. [Atlantis Remixed], [Duolingo®])"
+ST348Q04JA,1.257693833489194,-0.6825698789856808,5,4,"During COVID closures, how often: Checked in with you to ensure that you were completing your assignments"
+ANXMAT x ST292Q03JA,1.2570320784200146,,1,1,
+ST351Q08JA,1.2562309623587666,-0.9927491344397875,5,4,"During COVID closures, how often use: Lessons broadcast over television or radio"
+ST351Q06JA,1.2528804582409956,-0.016153952151417753,5,4,"During COVID closures, how often use: Recorded lessons or other digital material provided by teachers from my school"
+ST351Q01JA,1.2350500612526818,0.9429974251614877,5,4,"During COVID closures, how often use: Paper textbooks, workbooks, or worksheets"
+ST273Q06JA,1.2327504915230079,-0.6973111817678812,5,4,"How often: Students get distracted by using [digital resources] (e.g. smartphones, websites, apps)."
+IC176Q01JA,1.2279604707700402,-0.5471288881447154,6,5,How often used [digital resources] to: See my grades or results from specific assignments (e.g. homework or tests)
+ST276Q10JA,1.2185931004383619,0.9481548004342584,5,4,How often at school: Calculating the properties of an irregularly shaped object
+ST351Q07JA,1.212222179275656,-0.7651709885420966,5,4,"During COVID closures, how often use: Recorded lessons or other digital material from other sources (e.g. Khan Academy®, Coursera®)"
+ST285Q04JA,1.2020287972757184,0.849497617659077,6,5,How often: The teacher asked us to explain our reasoning when solving a mathematics problem.
+REPEAT x GRADE,1.2017654111500464,,1,1,
+ST330Q06WA,1.1933883713399258,-0.3974549959219959,4,3,"To learn about future study/work, have you: I completed a questionnaire to find out about my interests and abilities."
+ST275Q09WA,1.1903003102256822,-0.9891940247399035,5,4,How often at school: Solving an equation like 3x+5=17
+FL164Q03HA,1.1819925858443106,0.9760576720494519,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Exchange rate"
+ST293Q07JA,1.1802962506245422,-0.3234816980832683,6,5,"This school year, how often: I lost interest during mathematics lessons."
+IC170Q04JA,1.1800911830714205,-0.4363535732697789,7,6,How often use at school: Internet access (except on smartphones)
+IC176Q03JA,1.1746124279597028,-0.9013607504224623,6,5,How often used [digital resources] to: Browse the Internet to follow up lessons (e.g. for finding explanations)
+ICTFEED,1.1731634759077796,0.4427923493975133,9,7,Support or feedback via ICT  (WLE)
+FL164Q07HA,1.157183305935763,-0.864720535076491,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Dividend"
+IC172Q03JA,1.1546849358006188,-0.3920606664927972,5,4,Agree/disagree: The school's Internet speed is sufficient.
+ST335Q07JA,1.1381505389703028,0.7884069687261087,5,3,"Agree/disagree: At school, I am given a chance to express my ideas."
+ANXMAT x GRADE,1.1354583891549739,,1,1,
+IC172Q05JA,1.1263570226204271,0.42756041691771424,5,4,Agree/disagree: [Digital resources] are easily accessible within the classroom.
+IC176Q08JA,1.1114568354327277,-0.6559662636086271,6,5,How often used [digital resources] to: Search for information on school-related activities or assignments
+EXPOFA,1.1065596817259695,-0.14748335269135512,9,8,Exposure to Formal and Applied Mathematics Tasks (WLE)
+ST276Q05JA,1.0991709608078277,0.9930497609827065,5,4,How often at school: Identifying constraints and assumptions behind mathematical modelling
+ST273Q03JA,1.0962848045859273,0.9608240149607304,5,4,How often: The teacher has to wait a long time for students to quiet down.
+ST292Q03JA x ST292Q04JA,1.0785089046524354,,1,1,
+ST330Q09WA,1.0699242929804054,-0.17265093059787598,4,3,"To learn about future study/work, have you: I researched the internet for information about [ISCED 3-7] programmes."
+ST351Q05JA,1.0524222729788515,-0.41990273852098586,5,4,"During COVID closures, how often use: Learning material my teachers sent via SMS or WhatsApp™"
+ST330Q04WA,1.0474729085419783,0.6412134763392949,4,3,"To learn about future study/work, have you: I spoke to a [career advisor] at my school."
+RELATST,1.039525596851901,-0.12070713825109793,9,8,Quality of student-teacher relationships (WLE)
+EXPWB,1.030798163914591,-0.9389780826803209,9,5,Experienced Well-being (Previous Day) (WLE)
+ST330Q11WA,1.0121235758557985,0.7859500542021017,4,3,"To learn about future study/work, have you: I researched information on student financing (e.g. student loans or grants)."
+ST324Q11JA,1.003162239118501,0.9798772040926188,5,4,Agree/disagree: School has been a waste of time.
+IC176Q05JA,0.9918741785625408,0.9241885282907922,6,5,How often used [digital resources] to: Upload my work (e.g. documents or presentations) to a school portal or another platform to share materials with my teacher and/or students
+ST351Q03JA x ST348Q05JA,0.9854273287684703,,1,1,
+MATHMOT,0.9651965557719079,1.0,3,2,Motivation to do well in mathematics
+ST276Q07JA,0.9502122380439645,0.9818003943920343,5,4,How often at school: Evaluating the significance of observed patterns in data
+ST261Q06JA,0.946862124319494,1.0,3,2,"Why miss school for 3+ months: I had to help with work at home, the family business, or on the family land."
+ST261Q05JA,0.9418834003179154,0.9999999999999993,3,2,Why miss school for 3+ months: I had to take care of a family member.
+ST324Q12JA,0.9318437196567828,-0.8421957575709136,5,4,Agree/disagree: School has helped give me confidence to make decisions.
+ST292Q02JA,0.9192118051875274,0.9173165699110111,5,4,Agree/disagree: I get very tense when I have to do mathematics homework.
+ST330Q03WA,0.9161953878894671,0.7476345109811992,4,3,"To learn about future study/work, have you: I visited a [job fair]."
+ST297Q09JA,0.9130693062093683,1.0,3,1,[Additional math instruction] received: I do not participate in [additional mathematics instruction]
+WB171Q03HA,0.900278661053412,-0.030195132554194253,5,4,Now think of the last time you had a break between classes at school: How did you feel: Nervous or tense
+ST337Q06JA,0.9002097622520775,-0.6328541908005033,7,6,"In your school, how often participate in: Publications (e.g. newspaper, [yearbooks], literary magazine)"
+ST285Q09JA,0.8916166348573055,0.13658099233752913,6,5,How often: The teacher taught us to memorize rules and apply them to solve mathematics problems.
+ST330Q07WA,0.88328099845666,0.3724027019418122,4,3,"To learn about future study/work, have you: I researched the internet for information about careers."
+ANXMAT x CREATAS,0.8781948011676151,,1,1,
+ST285Q08JA,0.8770869588500225,0.22526632591588489,6,5,How often: The teacher told us to keep trying even when we face difficulties with a mathematics task.
+ST352Q01JA,0.8689047058751345,-0.8689527952539228,5,4,"During COVID closures, how often problems with: Problems with access to a digital device when I needed it"
+ST293Q09JA,0.8610855701912914,-0.8238292417111694,6,5,"This school year, how often: I started my work on mathematics assignments right away."
+IC172Q01JA,0.8602751479747122,0.8911893591502762,5,3,Agree/disagree: There are enough [digital resources] for every student at my school.
+ST293Q03JA,0.8582842532926166,0.8309506186576726,6,5,"This school year, how often: I put effort into my assignments for mathematics class."
+GRADE x ST292Q03JA,0.8566219995609351,,1,1,
+ST324Q13JA,0.8553247934511922,-0.6644134981930303,5,4,Agree/disagree: School has taught me things which could be useful in a job.
+ST337Q05JA,0.8549679889735387,-0.3246161165859298,7,6,"In your school, how often participate in: Dramatics, theatre class/activities"
+ST276Q02JA,0.8351483978861658,0.6028148117020801,5,3,How often at school: Interpreting mathematical solutions in the context of a real-life challenge
+FL164Q06HA,0.8309650779443015,0.9877610777847388,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Return on investment"
+FAMCON x ST293Q02JA,0.8308123897968285,,1,1,
+ST297Q06JA,0.8308017977099535,-0.9999999999999993,3,1,[Additional math instruction] received: Small group study or practice (2 to 7 students)
+ST292Q05JA,0.8251896341757379,0.5404372280816865,5,4,Agree/disagree: I worry that I will get poor [marks] in mathematics.
+ST275Q04WA,0.7931592437461994,0.8036258967911939,5,4,How often at school: Understanding scientific tables presented in an article
+ST337Q04JA,0.7839241047794292,0.8223480885749932,7,6,"In your school, how often participate in: Debate [club]"
+ST354Q08JA,0.77768096674007,-0.9943442376199062,5,4,"During COVID closures, agree/disagree: My teachers were well prepared to provide instruction remotely."
+ST352Q04JA,0.772247379093517,0.9227408027123745,5,4,"During COVID closures, how often problems with: Problems with finding a quiet place to study"
+IC172Q09JA,0.7678315087415126,0.8883655159539139,5,4,Agree/disagree: Teachers at my school are willing to use [digital resources] for teaching.
+ST059Q02JA x REPEAT,0.7671636108143014,,1,1,
+ST293Q02JA,0.7666527314224828,-0.010594402588544037,6,5,"This school year, how often: I paid attention when my mathematics teacher was speaking."
+ST261Q09JA,0.7661831656131011,1.0,3,2,Why miss school for 3+ months: I did not feel safe at school.
+ST261Q11JA,0.7649648107837426,-1.0,3,2,"Why miss school for 3+ months: School was closed because of a natural disaster (e.g. flood, earthquake)."
+ST293Q06JA,0.7644657654023821,-0.4956910614254561,6,5,"This school year, how often: I asked questions when I did not understand the mathematics material that was being taught."
+ST324Q10JA,0.7455373737028123,0.9051886677365708,5,4,Agree/disagree: School has done little to prepare me for adult life when I leave school.
+ST275Q02WA,0.7444121656225973,-0.17870566777753738,5,4,How often at school: Calculating how much more expensive a computer would be after adding tax
+ST276Q09JA,0.7367685183580799,0.6250997714543373,5,4,"How often at school: Working with computer mathematics systems (e.g. spreadsheets, programming software, graphing calculators)"
+ST285Q03JA,0.7315230942808207,-0.760928920824389,6,5,How often: The teacher asked us to explain what assumptions we were making when solving a mathematics problem.
+ST292Q03JA x ST292Q02JA,0.716438374706022,,1,1,
+FL164Q13HA,0.7134728028782393,0.5900925982200456,4,3,"In school lessons in last 12 months, have you heard of or learnt about: Wage"
+ST276Q06JA,0.7092289150356339,-0.9670699238607043,5,4,"How often at school: Representing a situation mathematically using variables, symbols, or diagrams"
+IC172Q06JA,0.7082870116737402,-0.3945327762805559,5,4,Agree/disagree: Digital learning resources available at my school make learning interesting.
+ST285Q05JA,0.7074497253998365,-0.5374818100010942,6,5,How often: The teacher asked us to defend our answer to a mathematics problem.
+ANXMAT x ST293Q02JA,0.69958304268818,,1,1,
+ST261Q07JA,0.6786745167596693,0.9999999999999966,3,2,Why miss school for 3+ months: I had to get work to bring money home.
+IC174Q04JA,0.6745920004674297,0.10604512484084219,6,4,"How often used [digital resources] to: Collect and record data (e.g. using data loggers, [Microsoft® Access™], [Google® Forms], spreadsheets)"
+ST273Q01JA,0.6683201201519057,-0.47587088002588507,5,3,How often: Students do not listen to what the teacher said.
+WB155Q10HA,0.6677754651885532,0.9014317578657945,5,4,How satisfied are you with each of the following: Your life at school
+WB166Q04HA,0.6668859379327935,-0.8341945923159982,5,4,How did you feel the last time you attended a mathematics class at school: Motivated or inspired
+FAMCON x REPEAT,0.6585250084554358,,1,1,
+ST352Q03JA,0.6331552177400512,-0.9631138384118274,5,4,"During COVID closures, how often problems with: Problems with access to school supplies (e.g. paper, pencil)"
+ST273Q07JA,0.6073911982228746,0.8926765852375965,5,4,"How often: Students get distracted by other students who are using [digital resources] (e.g. smartphones, websites, apps)."
+ANXMAT x ST348Q05JA,0.601552084491581,,1,1,
+IC172Q08JA,0.5992278476889434,-0.9538232104482872,5,3,Agree/disagree: Teachers at my school have the necessary skills to use digital devices during instruction.
+IC175Q05JA,0.5920223481818857,0.7029881240225312,6,5,How often used [digital resources] to: Work on drill and practice exercises using an educational software or app
+ST276Q04JA,0.591263117387572,0.8206273285261387,5,4,How often at school: Identifying mathematical aspects of a real-world problem
+ST289Q06JA x ST292Q01JA,0.5869293626811821,,1,1,
+ST261Q03JA,0.5790419080731658,-0.9999999999999989,3,2,Why miss school for 3+ months: I was pregnant.
+WB166Q01HA,0.5772510284139775,0.7958270639832115,5,4,How did you feel the last time you attended a mathematics class at school: Bored
+ST059Q02JA x ST293Q02JA,0.5627399699189518,,1,1,
+GRADE x ST292Q04JA,0.5624824858790702,,1,1,
+ST354Q04JA,0.5621550633565949,0.9176466906960491,5,4,"During COVID closures, agree/disagree: I felt anxious about school work."
+ST285Q06JA,0.5594861836421754,-0.6700729348131985,6,5,How often: The teacher asked us to think about how new and old mathematics topics were related.
+ST330Q08WA,0.5514274855388223,-0.949079973201193,4,3,"To learn about future study/work, have you: I went to an organised tour in an [ISCED 3-7] institution."
+ST292Q01JA x ST292Q04JA,0.5501949358548794,,1,1,
+FL164Q02HA,0.5469901294602386,0.9873550520476966,4,2,"In school lessons in last 12 months, have you heard of or learnt about: Compound interest"
+MISSSC x ST292Q03JA,0.5426814266615675,,1,1,
+FAMCON x ST292Q02JA,0.5397975008952707,,1,1,
+ST297Q05JA,0.535833009291743,0.9999999999999969,3,1,[Additional math instruction] received: Video-recorded instruction by a person
+FAMCON x ANXMAT,0.5356473858869937,,1,1,
+FL164Q16HA,0.5182247160758626,-0.9059095921935532,4,2,"In school lessons in last 12 months, have you heard of or learnt about: Income tax"
+ST289Q02JA x ANXMAT,0.5086143289956209,,1,1,
+FAMCON x MATHPREF,0.5027927008262523,,1,1,
+ST273Q02JA,0.4987814995333904,-0.48368477315037955,5,4,How often: There is noise and disorder.
+ST261Q10JA,0.49635552229468255,0.9999999999999906,3,2,Why miss school for 3+ months: I could not pay [school fees].
+REPEAT x MISSSC,0.49515056260519436,,1,1,
+ST059Q02JA x ST292Q03JA,0.4935951966996188,,1,1,
+ST330Q02WA,0.4905172365873207,0.38382586560775944,4,3,"To learn about future study/work, have you: I attended [job shadowing or work-site visits]."
+ST352Q07JA,0.4753529070600158,-0.3644301681333916,5,4,"During COVID closures, how often problems with: Problems with understanding my school assignments"
+ST293Q05JA,0.46863256674811427,-0.6173318033410891,6,4,"This school year, how often: I made time to learn the material for mathematics class."
+FAMCON x ST292Q03JA,0.43515158260183845,,1,1,
+ST352Q02JA,0.4201168200793229,0.1896886689544272,5,4,"During COVID closures, how often problems with: Problems with Internet access"
+ST354Q06JA,0.4199694918297751,0.6319294332594689,5,4,"During COVID closures, agree/disagree: I fell behind in my school work."
+ST354Q02JA,0.4103565993595182,0.7021693602347842,5,4,"During COVID closures, agree/disagree: I enjoyed learning by myself."
+ST289Q05WA x MATHPREF,0.4055705573958181,,1,1,
+ST289Q02JA x CREATAS,0.38601752876506024,,1,1,
+ST289Q06JA x ST289Q02JA,0.3848273276974896,,1,1,
+ST289Q02JA x MATHPREF,0.36991646144724755,,1,1,
+ST292Q02JA x ST293Q02JA,0.3682615387720142,,1,1,
+ST292Q01JA x ST292Q03JA,0.36545300310884266,,1,1,
+GRADE x ST348Q05JA,0.36387205019990404,,1,1,
+ST059Q02JA x ST292Q04JA,0.3559250160012768,,1,1,
+FAMCON x ST289Q05WA,0.3465507256191997,,1,1,
+ST276Q01JA,0.3426431413111848,0.005628857324062796,5,4,"How often at school: Extracting mathematical information from diagrams, graphs, or simulations"
+ST354Q03JA,0.3360917640057249,0.8691291812653194,5,4,"During COVID closures, agree/disagree: My teachers were available when I needed help (e.g. through virtual office hours, email, chat)."
+ST289Q06JA x ST351Q03JA,0.3270490802348486,,1,1,
+ST059Q02JA x GRADE,0.325001006715571,,1,1,
+ST059Q02JA x ST289Q05WA,0.3208521938054367,,1,1,
+ST059Q02JA x ST348Q05JA,0.3202573236463902,,1,1,
+FAMCON x GRADE,0.318941482294423,,1,1,
+ST059Q02JA x ST289Q06JA,0.31799036761543453,,1,1,
+REPEAT x ST348Q05JA,0.3169035622089443,,1,1,
+ST289Q06JA x REPEAT,0.3165759365380044,,1,1,
+ST297Q07JA,0.31502740140243907,-0.9999999999999953,3,1,[Additional math instruction] received: Large group study or practice (8 or more students)
+FAMCON x ST292Q01JA,0.31403150488267867,,1,1,
+REPEAT x ST289Q10WA,0.3084331199538669,,1,1,
+ST349Q01JA x ANXMAT,0.30397307970855786,,1,1,
+ST292Q01JA x ST351Q03JA,0.3018090829391788,,1,1,
+FAMCON x ST351Q03JA,0.2970318945206222,,1,1,
+ST059Q02JA x ST351Q03JA,0.29512647616649423,,1,1,
+ST289Q06JA x CREATAS,0.29232611062886377,,1,1,
+ST349Q01JA x CREATAS,0.29127962773438465,,1,1,
+ST059Q02JA x ST292Q01JA,0.29051004805447145,,1,1,
+ST059Q02JA x ST289Q10WA,0.2897767057847853,,1,1,
+MISSSC x ST292Q02JA,0.28886115236944715,,1,1,
+ST354Q07JA,0.2886751528817719,0.6806464736415327,5,4,"During COVID closures, agree/disagree: I improved my skills in using digital devices for learning purposes."
+ST349Q01JA x ST292Q01JA,0.2884462349955636,,1,1,
+ST292Q01JA x ST293Q02JA,0.28825906045717115,,1,1,
+ANXMAT x ST292Q01JA,0.28743432849360406,,1,1,
+ST289Q06JA x GRADE,0.28204598686329685,,1,1,
+GRADE x ST292Q02JA,0.276807234021117,,1,1,
+ST059Q02JA x CREATAS,0.272701165883819,,1,1,
+ST289Q02JA x ST289Q10WA,0.26507936227650175,,1,1,
+CREATAS x MISSSC,0.2649096752855584,,1,1,
+ST289Q02JA x ST351Q03JA,0.26065590368428465,,1,1,
+REPEAT x ST349Q01JA,0.25427749077530126,,1,1,
+REPEAT x ANXMAT,0.25289330992331044,,1,1,
+ST292Q02JA x ST292Q04JA,0.25010528279946304,,1,1,
+ST059Q02JA x MISSSC,0.2501032350447745,,1,1,
+ST292Q01JA x ST289Q10WA,0.24476264590557342,,1,1,
+ST289Q06JA x ST349Q01JA,0.24442079081706614,,1,1,
+ST292Q03JA x ST348Q05JA,0.24237788473634347,,1,1,
+ST292Q03JA x ST293Q02JA,0.24130440899845604,,1,1,
+REPEAT x ST289Q02JA,0.23783289579331038,,1,1,
+REPEAT x ST292Q04JA,0.23767380479516,,1,1,
+CREATAS x ST292Q01JA,0.23514436278087206,,1,1,
+IC172Q07JA,0.23332897522506027,0.8073954161464626,5,4,Agree/disagree: The school provides sufficient technical support to help students in their use of [digital resources].
+ST059Q02JA x ST289Q02JA,0.23154764359316032,,1,1,
+ST292Q03JA x ST351Q03JA,0.22789578450307132,,1,1,
+ST354Q09JA,0.22357638105829,0.08154723569138386,5,4,"During COVID closures, agree/disagree: I was well prepared to learn on my own."
+REPEAT x ST289Q05WA,0.22067283732276208,,1,1,
+REPEAT x ST293Q02JA,0.22046417542625915,,1,1,
+ST289Q06JA x ST289Q10WA,0.21978032431165875,,1,1,
+ST349Q01JA x ST348Q05JA,0.21803596648864987,,1,1,
+ST059Q02JA x ST292Q02JA,0.2152822371176634,,1,1,
+ANXMAT x ST289Q05WA,0.21454096407358605,,1,1,
+MISSSC x MATHPREF,0.21195678679198618,,1,1,
+FAMCON x CREATAS,0.20855247314213127,,1,1,
+ST349Q01JA x MISSSC,0.2066362148151792,,1,1,
+ST289Q02JA x ST349Q01JA,0.20636644602326165,,1,1,
+REPEAT x CREATAS,0.2059117309840093,,1,1,
+GRADE x ST293Q02JA,0.19771362320892993,,1,1,
+CREATAS x ST348Q05JA,0.1959300101251263,,1,1,
+ST289Q05WA x ST289Q10WA,0.19580540718970366,,1,1,
+ANXMAT x ST292Q02JA,0.19432914080882782,,1,1,
+ST289Q05WA x ST292Q02JA,0.19307430675934484,,1,1,
+ST289Q10WA x MATHPREF,0.19274980977574963,,1,1,
+ST292Q04JA x ST348Q05JA,0.19064937286737466,,1,1,
+FAMCON x ST289Q06JA,0.1905766422325674,,1,1,
+ST289Q02JA x ST348Q05JA,0.1762476475659021,,1,1,
+ST349Q01JA x ST289Q05WA,0.17451042818779405,,1,1,
+ST351Q03JA x ST292Q04JA,0.17442653632863075,,1,1,
+ST289Q02JA x GRADE,0.17198963927823407,,1,1,
+ANXMAT x MISSSC,0.17111563151013037,,1,1,
+ST289Q02JA x MISSSC,0.1630598954748434,,1,1,
+ST348Q05JA x ST293Q02JA,0.15993817697205612,,1,1,
+ST059Q02JA x FAMCON,0.15805967773951715,,1,1,
+ST289Q05WA x ST348Q05JA,0.15773522104075807,,1,1,
+ST289Q06JA x ST293Q02JA,0.15750094856059824,,1,1,
+MATHPREF x ST293Q02JA,0.15738153985543268,,1,1,
+ST059Q02JA x ANXMAT,0.15662915080293835,,1,1,
+ST289Q06JA x ST292Q02JA,0.1541022954290396,,1,1,
+ST292Q03JA x ST289Q10WA,0.15383871999736992,,1,1,
+GRADE x ST289Q05WA,0.15245941686067144,,1,1,
+ST289Q02JA x ST289Q05WA,0.15241079387388806,,1,1,
+FAMCON x MISSSC,0.15135659794839038,,1,1,
+ST289Q10WA x ST348Q05JA,0.1472208674568052,,1,1,
+FAMCON x ST292Q04JA,0.14634337273622455,,1,1,
+ST059Q02JA x ST349Q01JA,0.14535233330302358,,1,1,
+REPEAT x ST351Q03JA,0.14046870967700095,,1,1,
+CREATAS x ST293Q02JA,0.13690506796647295,,1,1,
+CREATAS x ST351Q03JA,0.133677775542027,,1,1,
+ST349Q01JA x MATHPREF,0.1315792158630674,,1,1,
+ANXMAT x MATHPREF,0.13143039287429623,,1,1,
+ST292Q01JA x MISSSC,0.13079503690723532,,1,1,
+ST289Q10WA x ST292Q04JA,0.12990933422838408,,1,1,
+ST292Q02JA x MATHPREF,0.12624455287015365,,1,1,
+FAMCON x ST349Q01JA,0.1257734154647869,,1,1,
+CREATAS x ST289Q10WA,0.12133301691251015,,1,1,
+MATHPREF x ST348Q05JA,0.12127746940193647,,1,1,
+ST292Q01JA x ST348Q05JA,0.11828971667814052,,1,1,
+FAMCON x ST348Q05JA,0.11443472681150266,,1,1,
+MISSSC x ST348Q05JA,0.11391024205969091,,1,1,
+MISSSC x ST289Q05WA,0.11105875643036058,,1,1,
+CREATAS x ST292Q02JA,0.11082708456063622,,1,1,
+ST289Q10WA x ST351Q03JA,0.10913020045082461,,1,1,
+ST289Q06JA x ST348Q05JA,0.10632491813234107,,1,1,
+ANXMAT x ST289Q10WA,0.10612930981012211,,1,1,
+ST289Q05WA x ST292Q04JA,0.1057253085586145,,1,1,
+ST351Q03JA x MATHPREF,0.0999526331827,,1,1,
+ST292Q01JA x MATHPREF,0.09549441446977447,,1,1,
+ST349Q01JA x GRADE,0.09432419165605617,,1,1,
+GRADE x ST351Q03JA,0.0938522655056983,,1,1,
+ST292Q01JA x ST289Q05WA,0.09280720468513992,,1,1,
+ST289Q02JA x ST292Q04JA,0.09094054750718647,,1,1,
+REPEAT x MATHPREF,0.09058550832224241,,1,1,
+ST289Q05WA x ST351Q03JA,0.08975837721518855,,1,1,
+ST289Q05WA x ST293Q02JA,0.08731272895980735,,1,1,
+ST292Q02JA x ST351Q03JA,0.08697995833744118,,1,1,
+ST349Q01JA x ST292Q02JA,0.08641966258973818,,1,1,
+ST289Q10WA x ST293Q02JA,0.08347408002842314,,1,1,
+ST289Q02JA x ST293Q02JA,0.08305917343481453,,1,1,
+ST292Q02JA x ST348Q05JA,0.081819903335903,,1,1,
+ST289Q02JA x ST292Q03JA,0.08116905316345918,,1,1,
+GRADE x ST292Q01JA,0.08110109766590146,,1,1,
+ST059Q02JA x MATHPREF,0.08073990526443757,,1,1,
+CREATAS x ST289Q05WA,0.0802059438407053,,1,1,
+FAMCON x ST289Q10WA,0.07719342771159508,,1,1,
+ST289Q06JA x ST292Q03JA,0.0743891840770664,,1,1,
+REPEAT x ST292Q02JA,0.07114421950128536,,1,1,
+ST289Q06JA x MISSSC,0.06992537205912,,1,1,
+CREATAS x MATHPREF,0.06929919078156413,,1,1,
+ST292Q03JA x MATHPREF,0.06637605447549025,,1,1,
+CREATAS x GRADE,0.06457861734217908,,1,1,
+ST349Q01JA x ST293Q02JA,0.06328905723211209,,1,1,
+ST289Q06JA x ANXMAT,0.06287612761683128,,1,1,
+MISSSC x ST351Q03JA,0.05669495795322296,,1,1,
+ST289Q06JA x ST292Q04JA,0.056448088864586375,,1,1,
+ST349Q01JA x ST292Q04JA,0.05439015773623363,,1,1,
+ST289Q05WA x ST292Q03JA,0.04593217642041949,,1,1,
+MISSSC x ST292Q04JA,0.04459506988251904,,1,1,
+ANXMAT x ST351Q03JA,0.04414774626784456,,1,1,
+REPEAT x ST292Q03JA,0.044044796783105425,,1,1,
+GRADE x MATHPREF,0.04135373571745877,,1,1,
+ST351Q03JA x ST293Q02JA,0.03910519288420145,,1,1,
+CREATAS x ST292Q03JA,0.03802114888624817,,1,1,
+ANXMAT x ST292Q04JA,0.03360388587284576,,1,1,
+ST292Q02JA x ST289Q10WA,0.03259600546813313,,1,1,
+ST292Q04JA x ST293Q02JA,0.027799020434594805,,1,1,
+MISSSC x ST289Q10WA,0.02761755045279889,,1,1,
+ST289Q06JA x MATHPREF,0.0263472016146507,,1,1,
+FAMCON x ST289Q02JA,0.0249380144544611,,1,1,
+GRADE x MISSSC,0.024194764410960697,,1,1,
+GRADE x ST289Q10WA,0.0219202179747926,,1,1,
+ST349Q01JA x ST351Q03JA,0.01981464619965865,,1,1,
+MISSSC x ST293Q02JA,0.013765145710071432,,1,1,
+REPEAT x ST292Q01JA,0.008869881845339024,,1,1,
+ST349Q01JA x ST289Q10WA,0.0053002465793427185,,1,1,
+ST289Q06JA x ST289Q05WA,0.004848253487922671,,1,1,
+ST289Q02JA x ST292Q02JA,0.0017228745202243323,,1,1,
+ST292Q04JA x MATHPREF,0.001409412664248315,,1,1,
+CREATAS x ST292Q04JA,0.0008816539796179843,,1,1,
+ST289Q02JA x ST292Q01JA,0.0,,1,0,
+ST349Q01JA x ST292Q03JA,0.0,,1,0,
+ST292Q01JA x ST292Q02JA,0.0,,1,0,
